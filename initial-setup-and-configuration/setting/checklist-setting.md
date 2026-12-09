@@ -1,96 +1,100 @@
 ---
-
 label: Checklist Setting
 order: 7
 ---
-Checklists are powerful tools in ATLAS CMMS for standardizing processes, ensuring compliance, and driving consistent execution of maintenance tasks. The Checklist Setting allows you to create and manage these reusable task lists.
 
-To access the Checklist Setting, navigate to Settings > Checklists from the main menu, as shown in the below image.
+# Checklist Setting
 
-![](../../static/img/image23.jpeg)
+A **checklist** is a reusable list of **tasks** that technicians fill in when they carry out a work order: checks, measurements, notes, meter readings… Create a checklist once, then add it to as many work orders or preventive maintenance schedules as you need. Every technician then follows the same steps, in the same order.
 
-This will display the Checklist Management screen, listing any existing checklists.
+**To open the checklists:** click **Settings** in the side menu, then the **Checklists** tab.
 
-#### Creating a New Checklist
+[!badge variant="warning" text="Administrators only"]
 
-To create a new checklist, click the "\+ Create Checklist" button in the top left. This will opens the checklist creation form, as seen in the second image.2
+The **Checklists** tab lists the checklists of your company, with their **Name**, **Description**, **Category** and number of **Tasks**. If there are none yet, the table shows *No Content*.
 
-![](../../static/img/image24.jpeg)
+![The Checklists tab](../../static/img/image23.png)
 
-Here are the initial steps:
+!!!info Plan required
+Checklists depend on your subscription plan. If your plan doesn't include them, Atlas shows *Please Upgrade to use Checklists*.
+!!!
 
-1. Enter a descriptive "Name" for the new checklist in the provided field. This is a required step.
-2. Optionally, you can provide a "Description" with more details about the checklist's purpose.
-3. Select the appropriate "Category" from the dropdown to classify the checklist type \(e.g. Safety, Preventive Maintenance, Quality Control\).
+## Create a checklist
 
-Once you've specified the basic checklist details, you can start adding tasks to build out the actual checklist content.
+1. Click **Create Checklist**. The **Create Checklist** window opens on the **Edit** tab.
+2. In **Name**, type the name of the checklist, for example *Monthly pump inspection*. This field is required.
+3. In **Description**, explain what the checklist is for, for example *Monthly checks on centrifugal pumps*.
+4. In **Category**, type a category, for example *Preventive inspection*. This is free text, to help you sort your checklists. It is not linked to the **Categories** menu.
+5. Add the tasks with **+ Task** (see below).
+6. Click **Save Checklist**.
 
-#### Adding Tasks to a Checklist
+![The Create Checklist window](../../static/img/image24.png)
 
-To add tasks or steps to the checklist, click the "\+ Task" button, as highlighted in the third image.3 This will allow you to define the specific actions, inspections, or data points that need to be captured as part of the checklist.
+## Add tasks
 
-![](../../static/img/image25.png)
+1. Click **+ Task**. A new task line appears.
+2. Type the name of the task, for example *Check for leaks*.
+3. In the list on the right, choose the **task type**: it defines what the technician enters.
 
-Now, we will choose the method of how data will be collected. Our options are:
+![The list of task types](../../static/img/image25.png)
 
-- __Sub\-Task Status__ to give our step a status of open, in progress, on hold, or complete.
-- __Text Field__: Create a free\-text or Alpha\-Numeric field for technicians to enter notes, observations or other details.
-- __Number Field__: Add a numeric field to capture measurements, counts or quantitative data points.
-- __Inspection Check__: Include a simple pass/fail or flag check item.
-- __Multiple Choices__: Define a list of multiple choice options for the technician to select from.
-- __Meter Reading__: Meter Reading, which allows us to update one or multiple meters \(which we will cover in a later section\) from one or more work orders.
+| Task type | What the technician enters | Example |
+|---|---|---|
+| **Sub-task Status** | A status: **Open**, **In Progress**, **On Hold** or **Complete** | *Replace the filter* |
+| **Text Field** | Free text | *Notes* |
+| **Number Field** | A number | *Bearing temperature (°C)* |
+| **Inspection Check** | **Pass**, **Flag** or **Fail** | *Check for leaks* |
+| **Multiple Choices** | One option from a list you define. Type each option on its own line. | *Vibration level*: Normal / High / Critical |
+| **Meter Reading** | A new reading for a meter that you select | *Compressor running hours* |
 
-You can mix and match these task types within a single checklist to comprehensively document all required maintenance activities.
+You can mix task types in the same checklist. To **reorder** the tasks, drag them by their handle (⋮⋮). To **remove** a task, click the red **–** button next to it.
 
-Once you save, you are now ready to apply your checklist to either a preventive maintenance trigger, or directly to a work order.
+!!!tip Blank tasks
+When you save, Atlas can offer to **remove blank tasks** (tasks without a name) and **blank options** (empty choices of a Multiple Choices task).
+!!!
 
-__Tip:__
+### Assign a user or an asset to a task
 
-Additionally, ATLAS provides the ability to nest checklists within each other. For example, you could create a parent "Monthly Inspection" checklist that includes a child "Lubrication Checks" sub\-checklist, ensuring all lubrication points are properly inspected as part of the larger process.
+For some tasks, you may want to name the person responsible or the equipment concerned.
 
-![](../../static/img/image26.png)
+1. Click the **⋮** button at the end of the task line.
+2. Choose **Assign User** to assign the task to a specific user, or **Assign Asset** to link it to a specific asset.
 
-__Assigning Users or Assets \(Optional\)__
+![The task menu, with Assign User and Assign Asset](../../static/img/image27.png)
 
-![](../../static/img/image27.png)
+For example, assign the task *Lubricate the bearings* to the technician trained for it, or link *Check the motor* to the motor asset.
 
-For certain tasks within the checklist, you may want to assign a specific user or asset for accountability.  To assign users or assets to specific Tasks, the user needs to click on the three vertical dots icon as shown above.
+### Reuse an existing checklist
 
-Clicking this icon reveals a small popup menu with two options \- "Assign User" and "Assign Asset".
+To add the tasks of an existing checklist to the one you are editing:
 
-By selecting "Assign User", the user can assign that particular checklist task or sub\-task to a specific user within the system.
+1. Click **+ Checklist**. A **Select Checklist** list appears.
+2. Choose the checklist to reuse. Its tasks are added to the current checklist.
 
-Similarly, choosing "Assign Asset" allows the user to link that checklist item directly to an asset or piece of equipment tracked in the CMMS.
+![The Select Checklist list](../../static/img/image26.png)
 
-For instance, you could assign a "Lubrication" task to a specific technician skilled in that procedure, or link an "Engine Inspection" task directly to the associated engine asset. This helps streamline task routing and enables detailed reporting on asset history.
+For example, build a *Quarterly pump overhaul* checklist that starts with all the tasks of *Monthly pump inspection*, then add the quarterly tasks.
 
-__Previewing the Checklist__
+## Preview a checklist
 
-![](../../static/img/image28.png)
+Click the **Preview** tab to see the checklist as technicians will see it in a work order. Each task shows its input (list, number, text…) and buttons to **add notes** and **add files**.
 
-Before finalizing and saving a new or edited checklist, ATLAS CMMS provides a convenient "Preview" feature to ensure the checklist looks and functions as intended.
+The preview is only a display: what you enter there is not saved. Click **Edit** to go back to editing.
 
-As shown in the image, there is a blue "Preview" button located in the top\-right corner of the checklist editing interface. 1Clicking this "Preview" button will open a new window or panel that displays a read\-only preview version of the checklist you are working on. This allows you to review the checklist flow, task order, formatting, and overall presentation without making any further changes.The preview mode is particularly useful for:
+![The Preview tab](../../static/img/image28.png)
 
-- Verifying the checklist instructions are clear and easy to understand
-- Ensuring all required tasks and sub\-checklists are included in the proper sequence
-- Checking that any conditional logic or branching is working correctly
-- Confirming the visual layout and formatting meets your standards
+## Edit or delete a checklist
 
-During the preview, you can scroll through the entire checklist and even test out any interactions like expanding sections or selecting options from dropdown menus. However, no actual data input or changes can be made in this read\-only preview mode.
+- **Edit**: click the checklist's line in the list. The **Edit Checklist** window opens, with the same tabs and buttons. Make your changes, then click **Save Checklist**.
+- **Delete**: click the red bin icon in the **Actions** column, then confirm.
 
-If you notice any issues or have changes during the preview, simply close the preview window and you'll be returned to the checklist editing interface to make the necessary adjustments.
+![A saved checklist in the list](../../static/img/image29.png)
 
-Once you have reviewed and confirmed the checklist looks correct in the preview, you can then click the "Save Checklist" button to commit your new or updated checklist.
+## Use a checklist
 
-The checklist can then be attached to work orders, preventive maintenance schedules, or used as a standalone process reference.
+Once saved, a checklist can be added to:
 
-__Visualize or modify the details of an existing checklist__
+- a **work order**, so the technician fills in the tasks while doing the job;
+- a **preventive maintenance** schedule, so every work order it creates comes with the checklist.
 
-Additionally, to visualize or modify the details of an existing checklist, you can simply click on the checklist entry itself. This will open up the checklist in a view or edit mode, allowing you to see the individual tasks or steps within that checklist. If you want to modify the checklist, Click "Edit" option once you have the checklist open, which will enable you to make changes to the tasks, descriptions, or other details of that particular checklist.
-
-![](../../static/img/image29.png)
-
-you can delete a pre\-existing checklist by clicking on the red icon on the right side of each checklist entry
-
-By leveraging the Checklist Setting, you can drive standardization, ensure regulatory compliance, reduce human error, and improve overall quality and consistency of maintenance operations. The flexibility to customize checklist structures, tasks types, and assignments allows ATLAS to adapt to your organization's unique processes and requirements.
+A workflow can also add a checklist automatically, with the **Add checklist** action. See [Workflows](features/workflows.md).

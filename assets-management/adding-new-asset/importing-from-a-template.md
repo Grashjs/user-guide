@@ -1,47 +1,86 @@
 ---
-
 label: Importing From A Template
 order: 9
 ---
-Download the Assets template from the Atlas CMMS website under ["Import Templates".](https://atlas-cmms.com/app/imports/work-orders)
 
-![](../../static/img/image86.png)
+# Importing assets from a spreadsheet
 
-Fill out the template with your Assets details, ensuring parent Assets are listed before child Assets.
+**Path:** left sidebar › **Assets** › **▾** (arrow next to **+ Asset**) › **Import from a spreadsheet or CSV**
 
-In the CMMS application, click the three vertical dots on the right side and select "Import".
+To create or update many assets at once, import them from a spreadsheet (**CSV** or **Excel** file) instead of creating them one by one.
 
-![](../../static/img/image87.png)
+!!!info Availability
+The import is available only if your role can view the **Settings** and your plan includes spreadsheet import.
+!!!
 
-Then:
+## 1. Open the import page
 
-![](../../static/img/image88.png)
+On the **Assets** page, click the **▾** arrow next to **+ Asset**, then **Import from a spreadsheet or CSV**.
 
-Then Click: “Start Import Process”
+![The Import from a spreadsheet or CSV option](../../static/img/image244.png)
 
-![](../../static/img/image89.png)
+The **Import Data** page opens with **Assets** already selected in the list. The same page imports work orders, locations, parts, meters and preventive maintenance: change the type in the list if needed.
 
-Either drag and drop the filled template file or select it from your device.
+## 2. Download and fill in the template
 
-Follow the prompts to complete the import process successfully.
+1. Click **Download template**. Atlas downloads a CSV file with one column per asset field.
 
-After importing, click the refresh button near the three vertical dots to view the imported Assets.
+![The Import Data page: type of data, Start Import Process and Download template](../../static/img/image86.png)
 
-![](../../static/img/image90.png)
+2. Open it with Excel, Google Sheets or LibreOffice and add one row per asset. The columns are described in the table [below](#columns-of-the-template).
+3. Save the file (CSV or Excel).
 
-__Note 1__: It is crucial to start with parent Assets before listing child Assets when filling out the template. This is because the CMMS system relies on a hierarchical structure to organize and manage Assets effectively.
+## 3. Import the file
 
-By defining parent Assets first, you establish the top\-level Asset in the hierarchy. Child Assets can then be nested under their respective parent Assets, reflecting the real\-world relationships and dependencies between different Assets.
+1. Click **Start Import Process**. The import window opens with four steps: **Upload**, **Match Columns**, **Review** and **Done**.
+2. **Upload**: drag and drop your file, or click to choose it on your computer. Atlas reads the first sheet of the file.
 
-Maintaining this hierarchical structure ensures proper data organization, enables efficient navigation and filtering of Assets, and supports accurate reporting and analysis based on Assets hierarchies. It also allows for easier maintenance and updates, as changes to a parent Asset can be propagated to its child Asset as needed.
+![The Import window: the four steps and the Upload area](../../static/img/image89.png)
 
-__Note 2__: the "Archived" column when importing assets into  Atlas CMMS indicates whether the asset being imported is currently active and in use, or if it has been archived or decommissioned. Specifically:
+3. **Match Columns**: Atlas links each column of your file to an asset field. It matches the columns automatically when their names are close to the field names. Check the matches and correct them if needed, then click **Next**. At least one column must be matched.
 
-- Assets marked as "Archived = Yes" are assets that are no longer actively used or maintained. They have been archived or removed from the active inventory, and will not impact KPIs calculations but are still retained in the system for historical records or reference purposes.
-- Assets marked as "Archived = No" or Empty are assets that are currently active and in operational use within the organization.
+4. **Review**: check the data that will be imported. Click **Go back** to correct the matches, or **Import** to start.
 
-Some key points about the "Archived" column when importing assets:
+5. **Done**: a message tells you how many assets were created and how many were updated, for example *5 Assets have been created and 2 have been updated*.
 
-- It helps maintain an organized and up\-to\-date view of the active asset inventory, separating it from archived/legacy assets.
-- Archived assets can still be accessed for reporting, auditing, or analyzing historical asset data and maintenance records.
-- This column allows for better data management, preventing the active asset list from becoming cluttered with outdated or decommissioned equipment.
+Back on the **Assets** page, click the **refresh** button to see the imported assets.
+
+## Columns of the template
+
+Only **Name** is required. Leave a cell empty when you have no value.
+
+| Column | What to write | Example |
+|---|---|---|
+| **ID** | Leave **empty to create** a new asset. Write the ID of an existing asset to **update** it (get the IDs with [Export](../viewing-assets.md#export)). | *(empty)* |
+| **Name** * | Name or code of the asset. Required. | `GEN-001` |
+| **Archived** | `Yes` for an old or decommissioned asset (see below). Empty or `No` for an active asset. | `No` |
+| **Description** | Free text. | `Backup Generator` |
+| **Location name** | Name of an **existing** location. If no location has this name, the asset is created without location. | `Production Floor` |
+| **Parent Asset** | Name of the parent asset: an asset of the same file or an existing one. | `TRUCK-01` |
+| **Area** | Precise place inside the location. | `Bay 3` |
+| **Barcode** | Must be unique: two assets with the same barcode stop the import. | `GEN-001-BC` |
+| **Model**, **Power**, **Manufacturer**, **Serial Number** | Free text. | `F-150` |
+| **Category** | Category name. If it does not exist, Atlas **creates** it. | `Generator` |
+| **Primary Worker** | **Email** of the user responsible for the asset. | `tech@company.com` |
+| **Assigned To** | **Emails** of the additional workers, separated by commas. | `a@company.com,b@company.com` |
+| **Teams**, **Contractors**, **Vendors**, **Parts** | **Names** of existing teams, contractors, vendors or parts, separated by commas. | `Electrical Team` |
+| **Warranty Expiration date** | End of the warranty. Enter it as a **date cell** of your spreadsheet (not as text). | `12/31/2027` |
+| **Additional Information** | Free text. | |
+| **Status** | One of the [statuses](../asset-status-and-downtimes.md#the-statuses), written as in Atlas. Empty or unknown: **Operational**. | `Down` |
+| **Acquisition Cost** | Number, without currency symbol. | `12000` |
+
+!!!warning Names and emails must match exactly
+Atlas looks for locations, parents, teams, vendors, contractors and parts **by their name**, and for users **by their email**. A value that matches nothing is ignored without error. In lists, write the commas **without spaces**: `Team A,Team B`.
+!!!
+
+## Parent and child assets in the same file
+
+You can put parent and child assets in the same file, in any order: Atlas creates the parents first, then their children. The **Parent Asset** column must contain the exact **Name** of the parent.
+
+## Archived assets
+
+Write `Yes` in the **Archived** column for assets that are no longer used (sold, scrapped, replaced) but whose history you want to keep.
+
+- Archived assets are **hidden** from the list of assets. To see them, use the **Archived** filter. See [Filter](../viewing-assets.md#filter).
+- Their data (work orders, costs, downtimes) is kept.
+- Leave the column empty or write `No` for the assets in use.

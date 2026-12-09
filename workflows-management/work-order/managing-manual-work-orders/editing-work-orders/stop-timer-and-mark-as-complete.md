@@ -1,26 +1,21 @@
 ---
-
+label: Stop Timer And Mark As Complete
 order: 40
 ---
 
-In the workflow of managing a work order within Atlas CMMS, an essential step before finalizing the order is to stop the timer and mark the task as complete. This step is crucial for several reasons:
+# Stopping the timer and completing a work order
 
-- __Accurate Time Tracking:__ Stopping the timer ensures that the time recorded is precise and reflects the actual time spent on the maintenance task. This accuracy is vital for labor cost calculations and efficiency assessments.
-- __Resource Management:__ By marking a task as complete, you free up resources, allowing maintenance personnel to move on to other tasks without delay. This helps in optimizing the workflow and increasing productivity.
-- __Data Integrity__: Completing this step accurately ensures that the data entered into the CMMS is reliable and up\-to\-date, which is crucial for reporting and analytics.
+**Path:** left sidebar › **Work Orders** › click a work order › **Timer running** / status › **Complete**
 
-__Process for Stopping the Timer and Marking as Complete__
+When the job is finished:
 
-To effectively stop the timer and mark a work order as complete in Atlas CMMS, follow these steps:
+1. **Stop the timer**: click **Timer running** (top right of the **Details** tab). The time counted is added to **Labors**. See [The timer](using-timer-effectively.md#the-timer).
+2. **Check the time**: in **Labors**, check that the time matches the real time spent. Correct it or add the missing time if needed. See [Add Labor Information](add-labor-information.md).
+3. **Check the records**: all tasks filled in, parts used added, additional costs added, photos or files attached.
+4. **Complete the work order**: click the status and choose **Complete**. See [Work Order Completion and Feedback](work-order-completion-and-feedback.md).
 
-- __Navigate to the Active Work Order:__ Access the work order that is currently in progress.
+!!!tip You can skip step 1
+Setting the status to **Complete** stops the timer automatically. Stopping it yourself first lets you check the time before closing.
+!!!
 
-![](../../../../static/img/rev6/image126.png)
-
-- __Stop the Timer:__ Locate the timer function within the work order interface displayed as a running timer counter indicating the time spent on the current task. Click the “Timer Running” button to halt the timer at the current time. 
-- __Review the Recorded Time:__ Quickly review the time recorded to ensure it matches the actual time spent. Adjustments should be made if there were any discrepancies or if the timer was not stopped at the right moment. See “[Add Timer](../../managing-manual-work-orders/editing-work-orders/fill-out-checklists.md#add-labor-information)” in case of need for Timer adjustement.
-- __Final Checks:__ Ensure that all necessary documentation, such as completed task lists, used parts, and any customer or internal feedback, have been properly recorded in the CMMS. This step is crucial for maintaining comprehensive records of maintenance activities.
-
-By meticulously following these steps, you ensure that the work order is accurately concluded, reflecting the real\-time spent and tasks completed. This practice not only enhances the reliability of the CMMS data but also supports effective maintenance management and operational efficiency.
-
-After stopping the timer and marking the work order as complete, the technician proceeds to the final step of providing feedback and closing out the work order, as described in the next section, "Work Order Completion and Feedback."
+Accurate time and records make the reports reliable: labor costs, repair times ([MTTR](../../../../assets-management/asset-details.md#statistics-tab)) and the history of each asset.

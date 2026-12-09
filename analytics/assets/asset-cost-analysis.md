@@ -1,39 +1,39 @@
 ---
-
-label: Asset Cost Analysis
+label: Total Maintenance Cost
 order: 10
 ---
 
-The `Total Maintenance Cost` sub-dashboard provides a comprehensive view of the financial implications associated with maintaining and operating an asset over its lifecycle. This information is crucial for making informed decisions about asset replacement, budgeting, and optimizing maintenance strategies.
+# Total Maintenance Cost
 
-Total cost as **%** of asset's purchase price.
+**Path:** left sidebar › **Statistics** › **Assets** › **Total Maintenance Cost**
 
-This metric represents the total maintenance cost as a percentage of the asset's purchase price.
+The **Total Maintenance Cost** dashboard compares the maintenance cost of your assets with their purchase price, and with their downtime.
 
-In general, organizations aim to keep their maintenance cost as a lower percentage of purchase price. Tracking this metric guides decisions on repair-or-replace strategies and overall maintenance optimization efforts.
+![The Total Maintenance Cost dashboard](../../static/img/image294.png)
 
-##### Total Maintenance Cost:
+## Asset Lifecycle Cost Analysis
 
-This figure represents the cumulative cost of all maintenance activities, including labor, materials, and additional expenses, performed on the asset within the given time frame.
+| Figure | What it means |
+|---|---|
+| **Total Maintenance Cost** | Cost of the work orders on the assets during the period: parts, additional costs, and labor if **Include labor cost in the total cost** is on (see [Work Orders settings](../../initial-setup-and-configuration/setting/features/work-orders.md#preferences)). |
+| **Total Purchase Price** | Sum of the **Acquisition Cost** of the assets. |
+| **Total cost as Pct of RAV** | (maintenance cost of the assets ÷ their purchase price) × 100. *RAV* stands for *Replacement Asset Value*. |
 
-##### Downtime and Costs
-This section provides a visual representation of the asset's downtime and associated costs over time.
+!!!tip The 3 % benchmark
+The industry standard for **Total cost as Pct of RAV** is about **3 %** per year. Much higher: the assets are expensive to maintain; consider replacing the worst ones. Much lower: check that all costs are recorded in the work orders.
+!!!
 
-The bar chart displays the total downtime (hours) and the corresponding costs incurred during each downtime event.
+This figure needs the **Acquisition Cost** of the assets. Fill it in the asset form (see [Manual Creation](../../assets-management/adding-new-asset/manual-creation.md#asset-information)).
 
-This information can help identify patterns, trends, or anomalies in downtime events and their associated costs, enabling proactive maintenance planning and cost optimization.
+## The charts
 
-##### Downtime and Costs Trends
-The line graph titled "Downtime and Costs trends" displays the historical trends of total maintenance costs and total downtime hours over an extended period.
+| Chart | What it shows |
+|---|---|
+| **Downtime and Costs** | For each asset: its **total downtime in hours** (bars) and its **maintenance cost** (line). |
+| **Downtime and Costs trends** | For each date: the **total maintenance cost** and the **total downtime** in hours. |
 
-This visualization helps track the long-term trends of maintenance expenses and asset downtime, providing insights into the asset's reliability and the effectiveness of maintenance strategies.
+## How to use this dashboard
 
-##### Practical Use Cases
-***Budgeting and Forecasting***:
-By analyzing the total maintenance costs, organizations can better budget for future maintenance activities and forecast potential financial impacts.
-
-***Trend Analysis***:
-The `Downtime and Costs trends` graph can be used to analyze the long-term reliability of the asset. A decreasing trend in downtime could indicate improved asset reliability or successful maintenance interventions.A large spike in `downtime and costs` could indicate a significant maintenance event, such as a major repair or overhaul, which may require further investigation to understand its cause and impact on the asset's performance.
-
-***Operational Decision Making***:
-Understanding the relationship between downtime and maintenance costs can inform decisions on whether to continue maintaining an asset or to invest in a new one.
+- An asset with both **high cost** and **high downtime** is a candidate for replacement.
+- An asset with **high cost but low downtime** is well maintained but expensive: check its parts and contractors.
+- Compare the trends before and after a change (new preventive plan, new contractor) to measure its effect.

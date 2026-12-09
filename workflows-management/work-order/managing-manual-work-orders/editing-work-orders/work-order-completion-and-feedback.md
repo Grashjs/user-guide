@@ -1,28 +1,49 @@
 ---
-
+label: Work Order Completion And Feedback
 order: 30
 ---
 
-Once the work order is set to complete, a prompt will be opened for the user to provide feedback or additional information about the task.
+# Completing a work order: feedback and signature
 
-![](../../../../static/img/rev6/image127.png)
+**Path:** left sidebar › **Work Orders** › click a work order › status › **Complete**
 
- This feedback can include details about the work performed, any issues encountered, 5Whys, Root Cause Analysis or recommendations for future maintenance.
+## Complete a work order
 
-If Timer kept running, upon submitting the feedback, the timer will automatically stop, and the work order status will be updated to "Complete," indicating that the asset is now back in service and ready for operation.
+1. Open the work order and click its status (under **Details**).
+2. Choose **Complete**.
+3. If a **Close Work Order** window opens, fill it in (see below) and click **Close**.
 
-Important: Once Work Order Status is set to “Complete”, Work Order can no longer be Edited Except from an Admin Account.
+![The Close Work Order window](../../../../static/img/rev6/image127.png)
 
-By following these guidelines, users can effectively utilize work orders and timers to accurately track maintenance activities, monitor asset downtime, and ensure that maintenance records are up\-to\-date and comprehensive.
+The **Close Work Order** window opens only when it is needed:
 
-###### Reassign Work Order
+| Field | When it appears |
+|---|---|
+| **Feedback** (required) | When **Ask for feedback when Work Order is closed** is on in the [Work Orders settings](../../../../initial-setup-and-configuration/setting/features/work-orders.md#preferences). Describe the work done, the problems met, the root cause, your recommendations for next time. |
+| **Signature** (required) | When the work order has **Requires Signature** on. Sign in the box. Signature requires a plan that includes it. |
 
-To reassign a work order, access the work order record, click on the pencil icon shown in the image, 
+## Completion requirements
 
-![](../../../../static/img/rev6/image128.png)
+Your administrator can require some information before a work order can be completed (see [Completing A Work Order](../../../../initial-setup-and-configuration/setting/features/work-orders.md#completing-a-work-order)):
 
-and navigate to 'Primary Worker' to assign a new primary worker, or 'Additional Workers' or ‘Team’ to add or change team members. 
+| Requirement | What must be done before **Complete** |
+|---|---|
+| **Files** | At least one file attached to the work order or to a comment. |
+| **Tasks** | Every task has an answer. |
+| **Time** | At least one time entry in **Labors**. |
+| **Parts** | At least one part added. |
+| **Cost** | At least one additional cost added. |
 
-![](../../../../static/img/rev6/image129.png)
+If something is missing, Atlas shows a message and the status does not change.
 
-Enter the name of the new assignee, and press 'Save.' The new assignee will then receive a notification about the work order assignment.
+## What happens when a work order is completed
+
+- The **timer stops** if it was running.
+- Atlas records **who** completed it (**Completed By**) and **when** (**Completed On**).
+- If the work order is linked to an **asset** and it was the last work order not complete on this asset, the asset's **downtime stops** and the asset goes back to **Operational**. See [Asset Status and Downtimes](../../../../assets-management/asset-status-and-downtimes.md).
+- If the work order comes from a **preventive maintenance**, the next occurrence is scheduled.
+- If it comes from a **request**, the requester can be notified of the status change.
+- The administrators (users who can view the **Settings**) receive a notification.
+- [Workflows](../../../../initial-setup-and-configuration/setting/features/workflows.md) that start *when a work order is closed* run.
+
+By default, complete work orders are hidden from the list. To see them, check **Complete** in the [status filter](../viewing-work-orders.md#priority-and-status-filters).

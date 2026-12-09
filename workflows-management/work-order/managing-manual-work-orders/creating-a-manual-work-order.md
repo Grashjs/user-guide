@@ -1,63 +1,110 @@
 ---
-
+label: Creating A Manual Work Order
 order: 90
 ---
 
-To create a new manual work order, there are 2 Options: 
+# Creating a work order
 
-1\-click on the "\+ Work Order" button located at the top right corner of the interface.
+**Path:** left sidebar › **Work Orders** › **+ Work Order**
 
-![](../../../static/img/rev6/image102.png)
+## Where to create a work order
 
-2\-Click on desired Due date on Calendar View.
+| From | How |
+|---|---|
+| **Work Orders** page | Click **+ Work Order** (top right). See the [toolbar](viewing-work-orders.md#toolbar). |
+| **Calendar View** | Click a day or a time slot: the form opens with this date as **Due Date**. See [Calendar View](viewing-work-orders.md#calendar-view). |
+| An **asset** | On the asset page, click **+ Work Order**: the asset is already filled in. See [Asset Details](../../../assets-management/asset-details.md). |
+| A **location** | In the **Work Orders** tab of a location, click **+ Work Order**: the location is already filled in. See [Location details](../../../locations-management/viewing-locations/views.md#location-details). |
 
-3\-Creating Work Order from Locations Menu after choosing the Location where Work Order will be executed.
+All open the same **Add Work Order** form.
 
-All above options will open the "Add Work Order" form, where you can enter all the necessary details for the new work order:
+## Fill in the form
 
-![](../../../static/img/rev6/image103.png)
+Only **Title** is required, but the more you fill in, the easier the job is for the technician.
 
-Let's go through each field in this form:
+![The Add Work Order form, top: Title, Location, Asset, Asset status, dates](../../../static/img/rev6/image103.png)
 
-1. __Title__: Enter a brief but descriptive title for the work order, summarizing the task or issue to be addressed.
-2. __Description__: Provide a detailed description of the work to be performed, including any specific instructions, requirements, or relevant background information.
-3. __Image Upload__: If applicable, you can upload images related to the work order by taking picture, dragging and dropping files or clicking the designated area to browse and select image files from your device.
-4. __Due Date__: Specify the due date for completing the work order. This helps prioritize and schedule the task accordingly. In the Calendar View, Work Orders will be shown by Due Date.
-5. __Estimated Duration \(hours\)__: Enter an estimate of the time required to complete the work order, which aids in resource planning and allocation.
-6. __Priority__: Assign a priority level \(e.g., High, Medium, Low\) to the work order based on its urgency and importance. See Tip1  [priority assignment.](../../../tips-annexes/tip-1-priority-assignment.md)
-7. __Category__: Select the appropriate category or type of work order from the provided options \(e.g., Corrective Maintenance, Inspection, Calibration, Emergency, Continuous Improvement, New Installation…\).
+### What and where
 
-__🖝__ For Work Orders Categories setting refer to  [“Work Order Categories”](../../../initial-setup-and-configuration/configurations/categories-configuration.md#work-order-categories) chapter under “Categories Configuration”.
+| Field | Description |
+|---|---|
+| **Title** * | Short summary of the job, for example *Fix leaking pipe*. Required. |
+| **Description** | Details of the work to do: instructions, symptoms, safety notes. |
+| **Image** | One picture, for example of the problem. |
+| **Location** | Where the work is done. |
+| **Asset** | The equipment concerned. If you chose a **Location** first, the list only shows the assets of this location. |
+| **Asset status** | New status to give to the asset, for example **Down**. The asset status changes as soon as the work order is created. See [Asset Status and Downtimes](../../../assets-management/asset-status-and-downtimes.md). |
 
-1. __Primary Worker: __
+### When and how urgent
 
-- This is the main technician responsible for executing the work order tasks and seeing it through to completion, or the one who will delegate or handover this work order to other peers
-- They have the overall accountability for the work order being completed satisfactorily, whether doing the work themselves or assigning it to others
-- The primary worker is the main point of contact for updates on the work order status and progress
-- They coordinate with additional workers and teams as needed to ensure all tasks are finished
-- Example: Assigning the most experienced HVAC technician as the primary worker on a complex air conditioning system repair work order. They assess the work required and involve other technicians for specific tasks, but remain responsible for the final outcome.__ __
+| Field | Description |
+|---|---|
+| **Due Date** | Date and time by which the work must be done. A work order not complete after this date is **overdue**. |
+| **Expected start date** | Date and time the work should start. It places the work order in the [Calendar View](viewing-work-orders.md#calendar-view) and the [Workload View](viewing-work-orders.md#workload-view). |
+| **Estimated Duration in Hours** | Time you expect the job to take, for example *1* or *2.5*. Used to plan the workload of each user. |
+| **Priority** | **None**, **Low**, **Medium** or **High**. See [Tip 1: Priority assignment](../../../tips-annexes/tip-1-priority-assignment.md). |
+| **Category** | Type of work, for example *Electrical*, *Plumbing*, *HVAC*. See [Work Order Categories](../../../initial-setup-and-configuration/configurations/categories-configuration.md#work-order-categories). |
 
-1. __Additional Workers__: If required, you can assign additional workers or technicians to participate with the work order:
+### Who
 
-- These are technicians who assist the primary worker in completing the work order, often with specialized skills
-- They may be assigned to handle specific subtasks within the overall maintenance job
-- Additional workers support the primary worker but are not directly accountable for the entire work order
-- Example: Assigning an electrician and a plumber to assist the primary HVAC technician with rewiring and drainage tasks on the air conditioning repair work order
+![The Add Work Order form, bottom: people, Tasks, Requires Signature and Add](../../../static/img/image262.png)
 
-1. __Team__: Assign the work order to a specific team or department within your organization.
+| Field | Description | Example |
+|---|---|---|
+| **Primary Worker** | The person responsible for the work order: they do it or organize it, and they are the main contact. | The senior HVAC technician on an air conditioning repair. |
+| **Additional Workers** | Other users who help, often for a specific part of the job. | An electrician and a plumber who help the HVAC technician. |
+| **Contractors** | External companies that take part in the job. | The company that maintains the elevators. |
+| **Team** | A team responsible for the work order. All its members can see and update it. | The *Facilities* team for a building-wide job. |
 
-- This refers to a group of maintenance staff with collective responsibility for the work order, rather than a single individual
-- Teams are often used for larger, multi\-disciplinary maintenance jobs that require coordination between different technicians and trades
-- The team as a whole is accountable for the successful completion of the work order, with tasks delegated among team members
-- Example: Assigning a facilities maintenance team consisting of HVAC, electrical, plumbing and carpentry technicians to handle a comprehensive building maintenance work order
+All the assigned users (primary worker, additional workers and team members) receive a notification. See [Work Order Permissions and Notifications](work-order-permissions-and-notifications.md).
 
-1. __Contractors__: If the work order involves external contractors, you can specify their details in this field. 
-2. __Location__: Select the location or facility where the work needs to be performed.
-3. __Asset__: If the work order is related to a specific asset or equipment, you can associate it with the work order by selecting it from the list. By Choosing the Location first, the Asset dropdown will show only Assets related to the already chosen location.
-4. __Tasks/Checklists__: Optionally, you can create a checklist of tasks or tasks to be followed as part of the work order or you can choose among pre\-established checklists.\( See [Checklist Setting](../../../initial-setup-and-configuration//setting/checklist-setting.md)\).
-5. __Files Upload__: Similar to the image upload section, you can attach relevant files, documents, or manuals to the work order by dragging and dropping or browsing for the files.
-6. __Requires Signature__: If the work order requires a signature upon completion, you can check this box and the related Work Order will not be set Complete before the Assigned User attach the Signature.
+### Tasks, files and signature
 
-Once you have filled in all the necessary information, click the "Add" button to create the new manual work order in the system.
+| Field | Description |
+|---|---|
+| **Tasks** | A list of steps for the technician to fill in. See [Add tasks](#add-tasks). |
+| **Files** | Documents: manual, plan, procedure… |
+| **Requires Signature** | When it is on, the work order can only be completed with a **signature**. See [Work Order Completion and Feedback](editing-work-orders/work-order-completion-and-feedback.md). |
 
-By following this process, you can ensure that all critical details are captured for the work order, facilitating efficient task assignment, scheduling, and execution within the maintenance management workflow.
+If your administrator added [custom fields](../../../initial-setup-and-configuration/setting/features/work-orders.md#custom-fields) or made some fields **required** or **hidden** (see [Configure fields](../../../initial-setup-and-configuration/setting/features/work-orders.md#configure-fields)), the form may look slightly different.
+
+Click **Add** at the bottom of the form. The work order appears in the list.
+
+## Add tasks
+
+Tasks are the steps the technician must follow and fill in, for example *Check the oil level* or *Read the pressure*.
+
+1. In the form, click the **+** on the **Tasks** line (*Assign Custom Tasks for technicians to fill out*).
+2. The **Add Tasks** window opens on the **Edit** tab.
+
+![The Add Tasks window, Edit tab](../../../static/img/image263.png)
+
+3. Add tasks in one of two ways:
+    - click **+ Task** to add an empty task, type its name and choose its type in the list next to it (by default **Sub-task Status**);
+    - click **+ Checklist**, then choose a ready-made checklist in **Select Checklist**: all its tasks are added at once. See [Checklist Setting](../../../initial-setup-and-configuration/setting/checklist-setting.md).
+4. For each task, you can:
+    - drag the **⠿** handle to change the order;
+    - click the red **−** to remove the task;
+    - click **⋮** to **assign a user** or **assign an asset** to this task.
+5. Click **Preview** to see the tasks as the technician will see them.
+
+![The Add Tasks window, Preview tab](../../../static/img/image264.png)
+
+6. Click **Add Tasks**.
+
+The **Tasks** line of the form now shows the number of tasks, for example *1 Tasks*.
+
+### Task types
+
+| Type | What the technician fills in |
+|---|---|
+| **Sub-task Status** | A status: **Open**, **In Progress**, **On Hold** or **Complete**. |
+| **Text Field** | Free text. |
+| **Number Field** | A number, for example a temperature. |
+| **Inspection Check** | **Pass**, **Flag** or **Fail**. |
+| **Multiple Choices** | One of the options you define. |
+| **Meter Reading** | A reading of the [meter](../../meters/managing-meters.md) you choose. |
+
+!!!info Availability
+The **+ Checklist** button works only if your plan includes checklists. Otherwise it shows *Please Upgrade to use Checklists*.
+!!!

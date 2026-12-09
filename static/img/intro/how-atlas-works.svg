@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#223354" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5569ff"/>
+    </marker>
+  </defs>
+
+  <!-- Panel -->
+  <rect x="0" y="0" width="960" height="380" rx="16" fill="#f2f5fa"/>
+
+  <!-- Column labels -->
+  <g font-size="11" font-weight="600" fill="#8a94a6" letter-spacing="1.2">
+    <text x="32" y="38">1 · WHERE IT COMES FROM</text>
+    <text x="340" y="38">2 · EXECUTION</text>
+    <text x="688" y="38">3 · RESULTS</text>
+  </g>
+
+  <!-- Connectors sources -> work order -->
+  <g fill="none" stroke="#b8c1ff" stroke-width="2">
+    <path d="M272,96 C306,96 306,191 338,191"/>
+    <path d="M272,190 L338,191"/>
+    <path d="M272,284 C306,284 306,191 338,191"/>
+  </g>
+  <circle cx="338" cy="191" r="4" fill="#5569ff"/>
+
+  <!-- Source cards -->
+  <g filter="url(#shadow)">
+    <rect x="32" y="60" width="240" height="72" rx="10" fill="#fff" stroke="#e3e8f1"/>
+    <rect x="32" y="154" width="240" height="72" rx="10" fill="#fff" stroke="#e3e8f1"/>
+    <rect x="32" y="248" width="240" height="72" rx="10" fill="#fff" stroke="#e3e8f1"/>
+  </g>
+  <!-- icon: request (speech bubble) -->
+  <circle cx="68" cy="96" r="18" fill="#eef0ff"/>
+  <path d="M60,89 h16 a2,2 0 0 1 2,2 v8 a2,2 0 0 1 -2,2 h-9 l-5,4 v-4 h-2 a2,2 0 0 1 -2,-2 v-8 a2,2 0 0 1 2,-2 z" fill="none" stroke="#5569ff" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- icon: manual (plus) -->
+  <circle cx="68" cy="190" r="18" fill="#eef0ff"/>
+  <path d="M68,182 v16 M60,190 h16" stroke="#5569ff" stroke-width="2" stroke-linecap="round"/>
+  <!-- icon: PM (calendar) -->
+  <circle cx="68" cy="284" r="18" fill="#eef0ff"/>
+  <rect x="60" y="277" width="16" height="15" rx="2" fill="none" stroke="#5569ff" stroke-width="1.8"/>
+  <path d="M60,282 h16 M64,274 v5 M72,274 v5" stroke="#5569ff" stroke-width="1.8" stroke-linecap="round"/>
+
+  <g fill="#223354" font-size="14" font-weight="600">
+    <text x="98" y="92">Work request</text>
+    <text x="98" y="186">Manual creation</text>
+    <text x="98" y="280">Preventive maintenance</text>
+  </g>
+  <g fill="#6b7a99" font-size="12">
+    <text x="98" y="110">Submitted by a requester</text>
+    <text x="98" y="204">By an admin or technician</text>
+    <text x="98" y="298">Schedule or meter trigger</text>
+  </g>
+
+  <!-- Work order card -->
+  <rect x="340" y="52" width="280" height="282" rx="12" fill="#fff" stroke="#e3e8f1" filter="url(#shadow)"/>
+  <text x="362" y="80" font-size="11" fill="#8a94a6" font-weight="600" letter-spacing="0.6">WORK ORDER #1042</text>
+  <text x="362" y="102" font-size="15" font-weight="700" fill="#223354">Replace conveyor motor</text>
+  <!-- chips -->
+  <rect x="362" y="114" width="46" height="20" rx="10" fill="#fdecec"/>
+  <text x="385" y="128" font-size="11" font-weight="600" fill="#d0342c" text-anchor="middle">High</text>
+  <rect x="414" y="114" width="74" height="20" rx="10" fill="#eef0ff"/>
+  <text x="451" y="128" font-size="11" font-weight="600" fill="#5569ff" text-anchor="middle">Corrective</text>
+  <!-- avatars -->
+  <circle cx="572" cy="124" r="12" fill="#223354"/>
+  <text x="572" y="128" font-size="10" font-weight="600" fill="#fff" text-anchor="middle">JD</text>
+  <circle cx="598" cy="124" r="12" fill="#5569ff" stroke="#fff" stroke-width="2"/>
+  <text x="598" y="128" font-size="10" font-weight="600" fill="#fff" text-anchor="middle">AK</text>
+
+  <line x1="362" y1="150" x2="598" y2="150" stroke="#eef1f6"/>
+  <!-- rows -->
+  <g font-size="12">
+    <text x="362" y="176" fill="#6b7a99">Labor</text>
+    <text x="598" y="176" fill="#223354" font-weight="600" text-anchor="end">2h 30m</text>
+    <text x="362" y="202" fill="#6b7a99">Parts</text>
+    <text x="598" y="202" fill="#223354" font-weight="600" text-anchor="end">3 items</text>
+    <text x="362" y="228" fill="#6b7a99">Checklist</text>
+    <text x="598" y="228" fill="#223354" font-weight="600" text-anchor="end">5 / 5</text>
+  </g>
+  <rect x="362" y="236" width="236" height="5" rx="2.5" fill="#eef1f6"/>
+  <rect x="362" y="236" width="236" height="5" rx="2.5" fill="#5569ff"/>
+
+  <line x1="362" y1="258" x2="598" y2="258" stroke="#eef1f6"/>
+  <!-- status stepper -->
+  <line x1="380" y1="286" x2="580" y2="286" stroke="#5569ff" stroke-width="2"/>
+  <circle cx="380" cy="286" r="7" fill="#5569ff"/>
+  <circle cx="480" cy="286" r="7" fill="#5569ff"/>
+  <circle cx="580" cy="286" r="10" fill="#2e9e5b"/>
+  <path d="M575,286 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-size="11" text-anchor="middle">
+    <text x="380" y="314" fill="#6b7a99">Open</text>
+    <text x="480" y="314" fill="#6b7a99">In progress</text>
+    <text x="580" y="314" fill="#2e9e5b" font-weight="700">Complete</text>
+  </g>
+
+  <!-- Arrow WO -> analytics -->
+  <path d="M624,191 L682,191" stroke="#5569ff" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Analytics card -->
+  <rect x="688" y="92" width="240" height="198" rx="12" fill="#fff" stroke="#e3e8f1" filter="url(#shadow)"/>
+  <text x="710" y="122" font-size="14" font-weight="600" fill="#223354">Analytics</text>
+  <text x="710" y="140" font-size="12" fill="#6b7a99">Every completed work order counts</text>
+  <!-- bars -->
+  <line x1="710" y1="236" x2="906" y2="236" stroke="#e3e8f1"/>
+  <g fill="#5569ff">
+    <rect x="716" y="206" width="20" height="30" rx="3" opacity="0.35"/>
+    <rect x="748" y="194" width="20" height="42" rx="3" opacity="0.45"/>
+    <rect x="780" y="198" width="20" height="38" rx="3" opacity="0.55"/>
+    <rect x="812" y="182" width="20" height="54" rx="3" opacity="0.7"/>
+    <rect x="844" y="172" width="20" height="64" rx="3" opacity="0.85"/>
+    <rect x="876" y="160" width="20" height="76" rx="3"/>
+  </g>
+  <!-- metric chips -->
+  <g font-size="11" font-weight="600" fill="#223354" text-anchor="middle">
+    <rect x="710" y="252" width="56" height="22" rx="11" fill="#f2f5fa"/>
+    <text x="738" y="267">Costs</text>
+    <rect x="772" y="252" width="50" height="22" rx="11" fill="#f2f5fa"/>
+    <text x="797" y="267">Time</text>
+    <rect x="828" y="252" width="78" height="22" rx="11" fill="#f2f5fa"/>
+    <text x="867" y="267">Reliability</text>
+  </g>
+</svg>

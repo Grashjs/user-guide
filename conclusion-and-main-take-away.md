@@ -4,22 +4,31 @@ icon: trophy
 order: 990
 ---
 
-We appreciate you choosing ATLAS CMMS and Congratulations on completing the user guide! You now have the knowledge and skills to fully leverage Africa's premier maintenance management system.
+# Conclusion and main takeaways
 
-Let's recap some of the key points:
+Thank you for choosing Atlas CMMS, and congratulations on completing this user guide.
 
-- ATLAS provides a centralized platform to efficiently manage all your assets, work orders, materials, and maintenance data
-- The system is organized around key user roles like admins, technicians, and requesters to provide the right capabilities to each team member
-- Powerful features like preventive maintenance, mobile access, analytics, and integrations enable more proactive and data-driven maintenance
-- Achieving success requires not just software, but also following maintenance best practices and building a culture of continuous improvement
+## What to remember
 
-With ATLAS, you have a strong digital foundation to support your maintenance excellence journey. But the technology is just one part of the equation. To realize the full benefits, make sure to:
+| Topic | Key idea | Where to read |
+|---|---|---|
+| **Set up first** | Create your locations, parts and assets before your work orders, with clear categories, people and teams. | [Initial setup and configuration](initial-setup-and-configuration/setting/general-settings.md) |
+| **Everything is a work order** | Requests, preventive maintenance and meters all lead to work orders, where the work is done and recorded. | [Workflows management](workflows-management/general-overview.md) |
+| **Prevent, don't only repair** | Preventive maintenance and meter triggers reduce breakdowns and downtime. | [Preventive maintenance](workflows-management/preventive-maintenance-pm/definition.md), [Meters](workflows-management/meters/definition.md) |
+| **Good data, good decisions** | Time, parts, costs and downtimes entered in the work orders feed the dashboards. | [Statistics](analytics/index.md) |
+| **The right access for each person** | Roles give each user the features they need. | [User Roles And Benefits](getting-started/user-roles-and-benefits.md) |
 
-- Engage your team in the ATLAS rollout and get their input on processes
-- Invest in training and change management to drive system adoption
-- Establish KPIs and governance to measure and sustain progress
-- Continuously capture lessons learned and implement improvements
+## Make it work in your company
 
-ATLAS CMMS Team is here to support you every step of the way as your maintenance program advances. Be sure to take advantage of our online help resources.
+The software is one part of success. To get the full benefit:
 
-Thank you once again for choosing ATLAS CMMS. We are excited to be part of your maintenance excellence journey and look forward to supporting your success every step of the way.
+1. **Involve your team** in the rollout and in the choice of processes.
+2. **Train the users** of each role, with the [Training Matrix](atlas-cmms-training-matrix.md).
+3. **Set a few KPIs** (for example compliance rate, MTTR, backlog age) and review them regularly.
+4. **Improve continuously**: learn from each breakdown and adjust your preventive maintenance.
+
+## Need help?
+
+If you meet an error or a question not covered by this guide, see [Annex 3: Error handling](tips-annexes/annex-3-error-handling.md) to contact the support team.
+
+We are glad to be part of your maintenance journey.

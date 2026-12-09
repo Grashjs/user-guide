@@ -1,61 +1,87 @@
 ---
-
 label: First Time Atlas Implementation
 order: 9
 ---
-#### Create User account
 
-If this is your company's first time using ATLAS CMMS, the initial subscription will start with creating an organizational account. Follow these steps:
+# First time using Atlas CMMS
 
-1. Go to the ATLAS CMMS website or application.
-2. You will see a login page. Click on the "Sign up here" or "Create account" link/button.
-3. This will take you to the "Create account" form as seen below:
+This page is for the **first person in your company** to sign up for Atlas CMMS. By creating the account, you also create your company's workspace, and you become its **administrator**: the user with full access to settings, users and data.
 
-![](../../static/img/image11.png)
+If your company already uses Atlas and a colleague invited you, see [Company already using Atlas CMMS](company-already-using-atlas-cmms.md) instead.
 
-1. In the "Create account" form, fill in the required fields:
-    - First Name
-    - Last Name
-    - Email address
-    - Choose a country from the dropdown
-    - Enter your phone number
-    - Create a secure Password
-2. Additionally, you may need to provide:
-    - Company Name
-    - Number of Employees
-3. Review and accept the terms and conditions by checking the box.
-4. Once all required fields are filled, click the "Create your account" button to submit the form.
-5. Then a verification email will been sent to you. Check the spams if you don't see it in your inbox.
+## Create your account
 
-![](../../static/img/image12.png)             ![](../../static/img/image13.png)
+1. Go to the Atlas CMMS sign-in page and click **Sign up here**.
+2. Fill in the **Create account** form.
+3. Click **Create your account**.
 
-1. Click “Verify Account”, then you will be directed to AtlasCMMS Login Page where you can use your email and password to access your Atlas CMMS account as Administrator/Creator.
-2. Then you can access “My Account” to edit and manage information related to your profile \(see Edit Profile on case 1 above\).
-3. Now as a Company Creator, you have the ability to edit and manage information related to you account by accessing “My Account” and your company.
+![The sign-up form](../../static/img/image11.png)
 
-#### Edit Company Profile
+| Field | Required | Notes |
+|---|:---:|---|
+| First Name | Yes | |
+| Last Name | Yes | |
+| Email address | Yes | You will use it to sign in. A verification email is sent to this address. |
+| Phone | No | |
+| Password | Yes | At least **12 characters**. Click the eye icon to show or hide it. |
+| Company Name | Yes | The name of your organization. You can change it later. |
 
-To access the company details page, you need to click on the user icon located at the top right corner of the interface, and then select the "My company" option from the dropdown menu.
+If a required field is empty when you click **Create your account**, it is highlighted in red with a message, as in the screenshot above.
 
-![](../../static/img/image14.png)                          ![](../../static/img/image15.png)
+By creating your account, you accept the [terms and conditions](https://atlas-cmms.com/en/terms-of-service).
 
-Once you've navigated to the "My company" section, you will be presented with the company details page. On this page, you can modify various aspects of your company's profile, including: Company Name, Company Address, Company Website and company Phone Number.
+## Verify your email address
 
-Additionally you can change your Company Cover Image:
+After you submit the form, Atlas displays a **Verify Email** message and sends you an email.
 
-As company creator, You have the option to change the cover image or logo displayed at the top of the company details page. This can be done by clicking on the "Change cover" button, which will prompt you to upload a new image file or select an existing one from your device or Just Drag it on are of Company cover.
+![The Verify Email message](../../static/img/image12.png)
 
-#### Edit User Profile : See [Edit User Profile Case 1](../../getting-started/subscription-process/company-already-using-atlas-cmms.md#edit-user-profile)
+1. Open the email sent by **Atlas CMMS** (*notifications@atlas-cmms.com*).
+2. Click **Verify Account**.
+3. You are redirected to the sign-in page. Sign in with your email address and password.
 
-#### Notifications Settings [Notifications Setting Case 1](../../getting-started/subscription-process/company-already-using-atlas-cmms.md#notifications-settings)
+![The verification email](../../static/img/image13.png)
 
-This process establishes your company's presence within the ATLAS CMMS platform for the first time. As the initial admin user\(company creator\), you have full control to set up the system according to your organization's needs before rolling it out to other users like technicians, managers, and requesters.
+!!!warning Didn't receive the email?
+Check your **spam** or **junk** folder. If it is not there either, make sure you typed your email address correctly in the sign-up form.
+!!!
 
-Whether joining an existing implementation or starting new, ATLAS provides a straightforward subscription process to get your maintenance team up and running quickly on the software
+## Your free trial
 
-Now, from the admin account, you can start configuring the system, as we will see in next chapter, by:
+Your account starts with a **15-day free trial** of the **Business plan**, which includes all features. No credit card is required.
 
-1. Customizing system settings and preferences
-2. Adding other user accounts and assigning roles
-3. Setting up locations, equipment, and asset hierarchies
-4. Defining maintenance workflows and schedules
+The banner at the top of the side menu shows how many days are left. Click **Upgrade** to choose a subscription plan at any time.
+
+![The trial banner in the side menu](../../static/img/image175.png)
+
+## Set up your company profile
+
+Your company profile holds the general information about your organization.
+
+1. Click your user icon at the top right of the screen.
+2. Select **My company**.
+
+![The user menu](../../static/img/image14.png)
+
+3. On the **Company** page, click **Edit** to fill in or modify the company details:
+
+| Field | Description |
+|---|---|
+| Name | Your company name, as entered at sign-up |
+| Address | Your company's postal address |
+| Website | Your company's website |
+| Phone | Your company's phone number |
+
+4. To change the image at the top of the page, click **Change cover** and select an image from your device.
+
+![The company details page](../../static/img/image15.png)
+
+## Next steps
+
+Your company workspace is ready. Before inviting your team, we recommend you:
+
+- Complete your own profile: see [Edit User Profile](company-already-using-atlas-cmms.md#edit-user-profile).
+- Choose which notifications you receive: see [Notifications Settings](company-already-using-atlas-cmms.md#notifications-settings).
+- Configure Atlas for your organization: settings, users, locations and assets.
+
+[!button variant="primary" text="Start the initial setup →"](/initial-setup-and-configuration/setting/general-settings.md)

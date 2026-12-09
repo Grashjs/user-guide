@@ -51,7 +51,7 @@ body {
 #docs-app main {
   max-width: 600px !important;
   margin: auto;
- 
+
 }
 
 #docs-app main,
@@ -179,12 +179,12 @@ aside .docs-powered-by {
   font-size: 0.8rem !important;
 }
 
-.simplebar-content > ul > li > a {
+.simplebar-content>ul>li>a {
   font-weight: 600 !important;
   font-size: 0.95em;
 }
 
-.simplebar-content > ul > li > a.pl-10 {
+.simplebar-content>ul>li>a.pl-10 {
   padding-left: 30px;
   font-weight: 500 !important;
   font-size: 0.9em;

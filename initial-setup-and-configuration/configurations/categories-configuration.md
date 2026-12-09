@@ -1,167 +1,106 @@
 ---
-
 label: Categories Configuration
 order: 1
 ---
-#### Overview of Categories
 
-Categories in a Computerized Maintenance Management System \(CMMS\) play a crucial role in organizing and classifying various aspects of maintenance operations. They provide a structured way to group and filter data, enabling efficient management, analysis, and reporting. Let's explore the different categories that ATLAS CMMS offers and their significance.
+# Categories
 
-Establishing relevant categories and train the team on their proper usage, benefits and implications is crucial for a more efficient maintenance management using Atlas CMMS.
+**Categories** let you classify the items of Atlas, for example *Electrical* or *Mechanical* for work orders, *Pumps* or *Vehicles* for assets. They make lists easier to filter and reports easier to read: the analytics can show, for example, the costs or the number of work orders per category.
 
-To configure or visualize Categories, click on Categories at bottom left side from Menu:
+Each module has its own list of categories, on its own tab.
 
-![](../../static/img/image32.png)
+**To open them:** click **Categories** in the side menu.
 
-Then you can visualize:
+![Categories in the side menu](../../static/img/image32.png)
 
-![](../../static/img/image33.png)
+## The Categories page
 
-For each of these areas or sets of categories  \(Work Orders, Assets, Meters, etc.\), the user has the ability to manage the corresponding categories. They can perform actions such as:
+The page has **seven tabs**, one per type of category. Each tab lists its categories. On each line, the **pencil** edits the category and the **red cross** deletes it. The **+ Category** button adds a category to the tab currently open.
 
-1. Deleting an existing category item.
-2. Modifying the details of an existing category items
-3. Adding a new category item that we will see by the end of this chapter
+![The Categories page](../../static/img/image33.png)
 
-#### Areas or Sets of categories
+| Tab | What these categories classify | Examples |
+|---|---|---|
+| **Work Orders** | Work orders and requests | Electrical · Mechanical · HVAC · Safety · Plumbing |
+| **Assets** | Assets (equipment) | HVAC Unit · Vehicle · Generator · Pump · Production Machine |
+| **Meters** | Meters | Hours · Mileage · Cycles |
+| **Timers** | The time logged on work orders (labor) | Inspection · Calibration |
+| **Costs** | The additional costs added to work orders | Labor · Parts · Subcontractor |
+| **Parts** | Spare parts | Filters · Belts · Electrical Components |
+| **Purchase Requests** | Purchase requests | Parts Purchase · Vendor Service |
 
-##### <a id="_1-Work_Order_Categories"></a><a id="_Work_Order_Categories"></a>Work Order Categories
+### Work Order Categories
 
-![](../../static/img/image34.png)
+Classify work orders, for example by trade. The same categories are used for requests.
 
-Work order categories help classify maintenance tasks based on their nature and purpose. Common categories include:
+![The Work Orders tab](../../static/img/image34.png)
 
-\- Preventive: Scheduled maintenance activities performed to prevent equipment failures.
+### Asset Categories
 
-\- Corrective: Unplanned repairs or actions taken to restore equipment to working condition after a failure.
+Classify your equipment by type.
 
-\- Predictive: Maintenance tasks based on condition monitoring and data analysis to predict potential issues.
+![The Assets tab](../../static/img/image35.png)
 
-\- Inspection: Routine checks and assessments of equipment condition.
+### Meter Categories
 
-\- Calibration: Activities to ensure equipment operates within specified parameters.
+Classify meters by what they measure.
 
-Categorizing work orders allows for better prioritization, resource allocation, and tracking of maintenance efforts.
+![The Meters tab](../../static/img/image36.png)
 
-##### Asset Categories
+### Timer Categories
 
-![](../../static/img/image35.png)
+Classify the time logged on work orders, to see how labor time is spent.
 
-Asset categories enable the organization of equipment, machinery, and other physical assets based on their type, function, or location. Some examples include:
+![The Timers tab](../../static/img/image37.png)
 
-\- Buildings & Structures: Administrative buildings, storage facilities, etc.
+### Cost Categories
 
-\- HVAC Systems: Heating, ventilation, air conditioning, and air quality control systems.
+Classify the additional costs added to work orders.
 
-\- Production Machinery & Equipment: Conveyors, watering systems, processing equipment, etc.
+![The Costs tab](../../static/img/image38.png)
 
-\- Utility Systems: Electrical distribution, plumbing, backup generators, renewable energy systems.
+### Parts Categories
 
-\- Waste Management Systems: Composting units, wastewater treatment systems, recycling systems.
+Classify spare parts.
 
-\- Feed Production Equipment: Pellet mills, mixers, grain handling systems, feed storage systems.
+![The Parts tab](../../static/img/image39.png)
 
-\- Monitoring & Control Systems: Sensors, control panels, and automation systems.
+### Purchase Request Categories
 
-Proper asset categorization facilitates maintenance planning, inventory management, and asset lifecycle tracking.
+Classify purchase requests.
 
-##### <a id="_Meter_Categories"></a>Meter Categories
+![The Purchase Requests tab](../../static/img/image231.png)
 
-![](../../static/img/image36.png)
+If a tab has no category yet, Atlas shows *Press the '+' button to add your first category.*
 
-Meter categories are used to classify various types of meters and gauges that measure and monitor equipment performance or environmental conditions. Examples include:
+## Add a category
 
-\- Temperature Meters: Thermometers, thermal imaging cameras, etc.
+1. Open the tab of the module, for example **Assets**.
+2. Click **+ Category**. The **Add new category** window opens.
+3. In **Name**, type the name of the category. This field is required.
+4. In **Description**, explain what the category covers. This field is optional.
+5. Click **Add new category**.
 
-\- Pressure Meters: Pressure gauges, manometers, etc.
+![The Add new category window](../../static/img/image40.png)
 
-\- Flow Meters: Flowmeters for liquids, gases, or solids.
+The category is added to the tab that was open. Make sure you are on the right tab before clicking **+ Category**.
 
-\- Vibration Meters: Vibration analyzers, accelerometers, etc.
+## Edit a category
 
-\- Electrical Meters: Voltmeters, ammeters, power meters, etc.
+1. Click the **pencil** on the category's line. The **Edit Category** window opens.
+2. Change the **Name** or the **Description**.
+3. Click **Save**.
 
-Categorizing meters helps in tracking and analyzing equipment condition, enabling predictive maintenance strategies.
+![The Edit Category window](../../static/img/image41.png)
 
-##### <a id="_4-Timer_Categories"></a>Timer Categories
+## Delete a category
 
-![](../../static/img/image37.png)
+Click the **red cross** on the category's line, then confirm: *Are you sure you want to delete this Category?*
 
-Timer categories are used to track and manage the time spent on various maintenance activities. Some common categories include:
+!!!tip Plan your categories before you start
+Define your main categories **before** creating your work orders and assets, and keep the list short. A few well-chosen categories give clear reports; too many make filters and analytics hard to read.
+!!!
 
-\- Response Time: The time from when a work order is issued until work begins.
-
-\- Wrench Time: The actual time spent on the physical work of repairing or maintaining equipment.
-
-\- Inspection/Diagnosis Time: Time taken to assess equipment, troubleshoot, and identify the root cause of the problem.
-
-\- Cleaning Time: Time required to clean the work area after the job is completed.
-
-\- Documentation Time: Time spent completing work orders, recording part\-time costs, and documenting the process.
-
-\- Administrative Time: Time spent on non\-maintenance activities, such as attending meetings or completing administrative duties.
-
-\- Calibration Time: Time spent calibrating equipment to ensure it operates within its intended parameters.
-
-\- Quality Control Time: Time devoted to inspecting and testing maintenance to ensure the work meets quality standards.
-
-Tracking time spent on maintenance activities helps in resource planning, cost analysis, and identifying areas for process improvement.
-
-##### Cost Categories
-
-![](../../static/img/image38.png)
-
-Cost categories in a CMMS allow for the tracking and analysis of various expenses associated with maintenance operations. Some common cost categories include:
-
-\- Contractor Cost: Payments made to external contractors for specialized maintenance work.
-
-\- Overtime Cost: Additional pay for maintenance personnel working beyond their regular hours.
-
-\- Emergency Cost: Additional costs incurred for urgent repairs, such as expedited shipping for parts or additional contractor fees.
-
-Proper cost categorization enables accurate budgeting, cost control, and financial reporting for maintenance operations.
-
-##### Parts Categories
-
-![](../../static/img/image39.png)
-
-Parts categories help organize and manage the inventory of spare parts and consumables used in maintenance activities. Examples include:
-
-\- Mechanical Parts: Bearings, gears, seals, springs, shafts, pulleys, belts, couplings.
-
-\- Electrical Parts: Fuses, relays, switches, circuit breakers, transformers, capacitors.
-
-\- Electronic Components: Sensors, printed circuit boards \(PCBs\), LEDs, diodes, integrated circuits.
-
-\- Pneumatic Components: Valves, cylinders, compressors, and other pneumatic components.
-
-\- Hydraulic Components: Pumps, motors, valves, and other hydraulic components.
-
-Categorizing parts enables efficient inventory management, procurement planning, and tracking of spare parts usage and costs.
-
-By leveraging these various categories within ATLAS CMMS, organizations can streamline their maintenance operations, improve data organization, and gain valuable insights for decision\-making and continuous improvement.
-
-#### Add new Category Item
-
-![](../../static/img/image40.png)
-
-To add a new category within any of these Sections, the user can
-
-1\-Choose the Set of categories where the new category should be added.
-
-2\-Click on the "\+ Category Item" button, which will open a form similar to the one shown in below picture.
-
-![](../../static/img/image41.png)
-
-The "Add new category item" form prompts the user to enter the following information:
-
-1. Name: This is a required field where the user must provide a name for the new category they want to create.
-2. Description: This is an optional field where the user can enter a brief description or additional details about the category.
-
-Once the user has filled in the necessary information, they can click the "Add new category" button to save and create the new category within the respective area \(Work Orders, Assets, Meters, etc.\).
-
-Alternatively, if the user decides not to create a new category, they can click the "Cancel" button to discard any entered information and close the form.
-
-This functionality allows users to customize and organize the various aspects of their maintenance operations by creating categories that align with their specific needs and workflows. For example, under the Assets area, a user could create categories for different types of equipment, such as "HVAC Systems," "Production Machinery," or "Utility Systems."
-
-By providing the ability to add, modify, and delete categories, the maintenance management software offers flexibility and adaptability to accommodate the unique requirements of different organizations and industries.
+!!!info Workflows and categories
+Workflows can use categories, for example to assign every *Electrical* work order to the electrical team automatically. See [Workflows](../setting/features/workflows.md).
+!!!

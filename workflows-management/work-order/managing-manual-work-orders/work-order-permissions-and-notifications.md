@@ -1,75 +1,44 @@
 ---
-
+label: Work Order Permissions And Notifications
 order: 80
 ---
 
+# Work order permissions and notifications
 
-##### Work Order Permissions and Notifications
+## Permissions
 
-Once a work order has been created, it is crucial to ensure that the right people are notified and have the appropriate permissions to act on the work order efficiently. This chapter will explain the various notifications and permissions associated with work orders, as well as the reasoning behind them.
+What a user can do with work orders depends on their **role**. See [Roles](../../../initial-setup-and-configuration/setting/roles-setting.md) for the default roles and how to create custom ones.
 
-![](../../../static/img/rev6/image104.png)
+| Action | Who can do it |
+|---|---|
+| **See** work orders | Users whose role can view work orders. Depending on the role, they see all the work orders, or only those they created or are assigned to. |
+| **Create** a work order | Users whose role can create work orders. |
+| **Edit** a work order (fields, status, timer, tasks, time, costs, parts) | Users whose role can edit the work orders of others, **plus** the creator of the work order, **plus** the users assigned to it (primary worker, additional workers, team members). |
+| **Delete** a work order | Users whose role can delete the work orders of others, **plus** the creator of the work order. |
 
-Outcomes Legend:
+So a technician can always update the work orders they are assigned to, even if their role cannot edit the work orders of others.
 
-- Permission: Permission to Do the Action.
-- Web Push Notification: Get Push notification on Web interface after Action is done.
-- Mobile Push Notification: Get Push notification on Web interface after Action is done.
-- Mail Notification: Get E\-Mail notification after Action is done.
-- Web interface: Get the immediate Web Interface View up\-date after Action is done.
-- Mobile interface: Get the immediate Mobile Interface View up\-date after Action is done.
+## Notifications
 
-Refer to the table provided above, which outlines the actions, outcomes, and permissions for different user roles throughout the work order lifecycle.
+| Event | Who is notified |
+|---|---|
+| A work order is **created** | Its primary worker, additional workers and the members of its team. |
+| A work order is **edited** and new people are assigned | Only the **newly** assigned users. |
+| A work order is **completed** | The administrators (users who can view the **Settings**). |
+| The status of a work order created from a **request** changes | The requester, if **Enable work order updates for Requesters** is on (see [Requests settings](../../../initial-setup-and-configuration/setting/features/requests.md)). |
 
-###### <a id="_Permissions"></a>Permissions
+### Where notifications appear
 
-The table outlines the permissions granted to different user roles for various actions related to work orders. These permissions are designed to maintain control, accountability, and security within the system.
+**In the app (bell icon).** A badge on the bell (top right) shows that new notifications are waiting. Click the bell to see the list: for example *WorkOrder Daily check Motor vibration has been assigned to you*, with the date. Click a notification to open the work order. **Mark all as seen** clears the badge.
 
-1. __Work Order Creation__: Roles such as Admin, Limited Admin or Technician have the permission to create work orders, ensuring that only authorized personnel can initiate maintenance requests.
-2. __Work Order Status update__: Technicians and limited technicians have the permission to change the status of work orders and \( In Progress, On Hold, Complete\).
-3. __Work Order Deletion__: Only Admins have the permission to delete work orders, preventing accidental or unauthorized deletions.
-4. __Work Order Assignment/Reassignment:__ Reassign Work Order refers to changing the assignment of the work order from one user \(Primary Worker, Team or any member the work order was Assigned To\) to another. This process is a fundamental aspect of managing maintenance operations dynamically, ensuring that tasks are completed efficiently and effectively. 
+![The notifications list](../../../static/img/rev6/image106.png)
 
-See more details in [\(Tip 2: Reassigning Work Order:\)](../../../tips-annexes/tip-2-reassigning-work-order.md)
+**On the mobile app.** The same notifications arrive as push notifications, even when the app is closed. Tap one to open the work order.
 
-Cases of Notifications:
+**By email.** Assigned users receive a *New Work Order* email with a **See more details** button that opens the work order in Atlas.
 
-Once a work order is created, it is received by users depending on their assigned roles. Technicians and Limited Technicians are typically the recipients of work orders, as they are responsible for carrying out the maintenance tasks. They receive notifications and can view work order details through the web and mobile interfaces.
+![A New Work Order email](../../../static/img/rev6/image107.png)
 
-1. __Work Order Creation__: When a work order is created, notifications are sent to the relevant parties, such as the Admin, Limited Admin and the assigned User. This ensures that everyone is aware of the new work order and can take appropriate actions.
-2. __Work Order Assignment/Reassignment__: When a work order is assigned or reassigned to a technician or team, notifications are sent to the assignee\(s\) and other relevant parties. This helps technicians stay informed about their workload and prioritize tasks accordingly.
-3. __Work Order Updates__: As the work order progresses, notifications are sent to keep stakeholders updated on any changes in status, comments, or resource assignments. This transparency helps maintain accountability and facilitates effective communication.
+Emails about work orders are sent only if, in the user's profile, both **Email notifications** and **Email Updates for Work Orders and Messages** are on. See [Notifications Settings](../../../getting-started/subscription-process/company-already-using-atlas-cmms.md#notifications-settings).
 
-Notifications are essential for maintaining a smooth workflow and ensuring that work orders are addressed promptly. They help minimize delays, miscommunications, and potential bottlenecks in the maintenance process.
-
-Forms of Notifications:
-
-In this chapter, we will explore the various forms of notifications that users can receive following the creation of a work order in Atlas CMMS. These notifications are designed to keep all relevant parties informed and up\-to\-date on the latest developments and assignments.
-
-__Push Notifications on Web Application__
-
-![](../../../static/img/rev6/image105.png)
-
-Upon the creation of a work order, relevant users will receive a push notification on their web application interface. An example of such a notification is shown above, where a small Green badge on the bell icon indicates that there are new notifications waiting to be reviewed. This visual cue prompts users to check their notifications for important updates.
-
-__Bell Notifications__
-
-![](../../../static/img/rev6/image106.png)
-
-When users click on the bell icon, as depicted above, they will see a list displaying their most recent notifications. This list includes details such as the type of notification \(e.g., work order assignments, status updates\), the subject of the notification \(e.g., "Daily check Motor vibration"\), and the time the notification was sent. Users can quickly scan through this list to get an overview of their pending tasks and any actions they need to take.
-
-__Push Notifications on Mobile App__
-
-Similar to web push notifications, mobile app notifications alert users to new work orders and updates. These notifications can appear even when the app is not actively in use, ensuring that users don't miss critical information. Tapping on the notification will typically take the user directly to the relevant work order or task within the app.
-
-__Email Notifications__
-
-![](../../../static/img/rev6/image107.png)
-
-The above shows an example of an email notification. Users will receive an email informing them of new work orders assigned to them, such as "Daily cleaning." The email includes a "See more details" button, which, when clicked, directs the user to the CMMS system where they can view the full work order details and take necessary action. 
-
-![](../../../static/img/rev6/image108.png)
-
-In addition to the various forms of notifications discussed earlier, another way for users to stay informed about the status of work orders is by viewing the number of open work orders in real\-time directly from the main menu of the application. As shown in the attached image, the "Work Orders" section displays a badge with the number "64," indicating that there are 64 open work orders currently in the system.
-
-By utilizing these various forms of notifications, the Atlas CMMS system ensures that users are kept informed about new work orders and updates in real\-time, allowing for prompt responses and efficient management of maintenance tasks. Whether through web or mobile push notifications, bell notifications, or email alerts, the system provides a robust communication framework to support the maintenance workflow.
+**In the sidebar.** The number next to **Work Orders** shows the urgent work orders: not complete, and overdue or due within 2 days. See [Accessing Work Orders](readme.md).

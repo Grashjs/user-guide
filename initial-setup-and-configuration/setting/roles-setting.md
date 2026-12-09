@@ -1,121 +1,112 @@
 ---
-
 label: Roles Setting
 order: 6
 ---
-Checklists are powerful tools in ATLAS CMMS for standardizing processes, ensuring compliance, and driving consistent execution of maintenance tasks. The Checklist Setting allows you to create and manage these reusable task lists.
 
-To access the Checklist Setting, navigate to Settings > Checklists from the main menu, as shown in the below image.
+# Roles Setting
 
-![](../../static/img/image23.jpeg)
+A **role** defines what a user can **see** and **do** in Atlas, module by module. Every user has one role.
 
-This will display the Checklist Management screen, listing any existing checklists.
+The **Roles** tab lists the roles of your company and lets an administrator create **custom roles**, for example *Maintenance Planner* or *Storekeeper*, when the six default roles don't match your organization.
 
-#### Creating a New Checklist
+**To open it:** click **Settings** in the side menu, then the **Roles** tab.
 
-To create a new checklist, click the "\+ Create Checklist" button in the top left. This will opens the checklist creation form, as seen in the second image.2
+[!badge variant="warning" text="Administrators only"]
 
-![](../../static/img/image24.jpeg)
+## Roles Management
 
-Here are the initial steps:
+The **Roles Management** page shows the number of roles and lists them in a table.
 
-1. Enter a descriptive "Name" for the new checklist in the provided field. This is a required step.
-2. Optionally, you can provide a "Description" with more details about the checklist's purpose.
-3. Select the appropriate "Category" from the dropdown to classify the checklist type \(e.g. Safety, Preventive Maintenance, Quality Control\).
+![The Roles Management page](../../static/img/image30.png)
 
-Once you've specified the basic checklist details, you can start adding tasks to build out the actual checklist content.
+| Column | What it shows |
+|---|---|
+| **Name** | The name of the role |
+| **Users** | The number of users who have this role |
+| **External ID** | An optional identifier, to match the role with another system of your company. Hidden by default. |
+| **Type** | **PAID**: users with this role count toward the user limit of your subscription. **FREE**: they don't. |
+| **Actions** | **Edit** and **Delete** buttons, only for custom roles |
 
-#### Adding Tasks to a Checklist
+## Default roles
 
-To add tasks or steps to the checklist, click the "\+ Task" button, as highlighted in the third image.3 This will allow you to define the specific actions, inspections, or data points that need to be captured as part of the checklist.
+Atlas comes with **six default roles**: **Administrator**, **Limited Administrator**, **Technician**, **Limited Technician** (all PAID), **View Only** and **Requester** (both FREE).
 
-![](../../static/img/image25.png)
+The default roles **can't be edited or deleted**: they have no action buttons. To know what each one can do, see [User Roles And Benefits](../../getting-started/user-roles-and-benefits.md).
 
-Now, we will choose the method of how data will be collected. Our options are:
+## Create a custom role
 
-- __Sub\-Task Status__ to give our step a status of open, in progress, on hold, or complete.
-- __Text Field__: Create a free\-text or Alpha\-Numeric field for technicians to enter notes, observations or other details.
-- __Number Field__: Add a numeric field to capture measurements, counts or quantitative data points.
-- __Inspection Check__: Include a simple pass/fail or flag check item.
-- __Multiple Choices__: Define a list of multiple choice options for the technician to select from.
-- __Meter Reading__: Meter Reading, which allows us to update one or multiple meters \(which we will cover in a later section\) from one or more work orders.
+1. On the **Roles Management** page, click **Create Role**. The **Add new role** window opens.
+2. In **Name**, type the name of the role, for example *Maintenance Planner*. This field is required.
+3. In **Description**, explain what the role is for, for example *Plans work orders and preventive maintenance, without deleting anything*.
+4. In **External ID**, type an identifier if you need one. Otherwise, leave it empty.
+5. Under **Permissions**, tick the boxes to grant the permissions, module by module (see below).
+6. Scroll down and click **Add new role**.
 
-You can mix and match these task types within a single checklist to comprehensively document all required maintenance activities.
+![The Add new role window](../../static/img/image31.png)
 
-Once you save, you are now ready to apply your checklist to either a preventive maintenance trigger, or directly to a work order.
+![The end of the window, with the Add new role button](../../static/img/image214.png)
 
-__Tip:__
+!!!warning Custom roles are paid
+A custom role is always **PAID**: its users count toward the user limit of your subscription.
+!!!
 
-Additionally, ATLAS provides the ability to nest checklists within each other. For example, you could create a parent "Monthly Inspection" checklist that includes a child "Lubrication Checks" sub\-checklist, ensuring all lubrication points are properly inspected as part of the larger process.
+!!!info Plan required
+Creating, editing and deleting custom roles depends on your subscription plan. If your plan doesn't include it, the button shows **Upgrade to create role**.
+!!!
 
-![](../../static/img/image26.png)
+### Permissions
 
-__Assigning Users or Assets \(Optional\)__
+The **Permissions** table has one line per module and five columns. Tick a box to grant the permission.
 
-![](../../static/img/image27.png)
+| Column | The user can… |
+|---|---|
+| **View** | Open the module and see the items they created or that concern them |
+| **View other** | See the items **created by someone else**, for example all the work orders of the company |
+| **Create** | Create new items in the module |
+| **Edit** | Modify the items created by someone else. Users can always edit what they created themselves. |
+| **Delete** | Delete the items created by someone else |
 
-For certain tasks within the checklist, you may want to assign a specific user or asset for accountability.  To assign users or assets to specific Tasks, the user needs to click on the three vertical dots icon as shown above.
+The modules of the table are: **People & Teams**, **Categories**, **Work Orders**, **Preventative Maintenance Trigger**, **Assets**, **Parts & Sets of Parts**, **Purchase Requests**, **Meters**, **Vendors & Contractors**, **Files**, **Locations**, **Settings**, **Requests** and **Analytics**.
 
-Clicking this icon reveals a small popup menu with two options \- "Assign User" and "Assign Asset".
+!!!tip You can only grant what you have
+You can't give a role a permission that your own role doesn't have. For example, a Limited Administrator can't create a role with access to **Settings**.
+!!!
 
-By selecting "Assign User", the user can assign that particular checklist task or sub\-task to a specific user within the system.
+### Example: a Maintenance Planner role
 
-Similarly, choosing "Assign Asset" allows the user to link that checklist item directly to an asset or piece of equipment tracked in the CMMS.
+A planner prepares the work but doesn't delete anything and doesn't change the company settings.
 
-For instance, you could assign a "Lubrication" task to a specific technician skilled in that procedure, or link an "Engine Inspection" task directly to the associated engine asset. This helps streamline task routing and enables detailed reporting on asset history.
+| Module | View | View other | Create | Edit | Delete |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Work Orders | ✅ | ✅ | ✅ | ✅ | |
+| Preventative Maintenance Trigger | ✅ | ✅ | ✅ | ✅ | |
+| Assets, Locations, Parts & Sets of Parts | ✅ | ✅ | | | |
+| Requests | ✅ | ✅ | | | |
+| Analytics | ✅ | ✅ | | | |
+| Settings | | | | | |
 
-__Previewing the Checklist__
+## Edit or delete a custom role
 
-![](../../static/img/image28.png)
+In the **Actions** column of a custom role:
 
-Before finalizing and saving a new or edited checklist, ATLAS CMMS provides a convenient "Preview" feature to ensure the checklist looks and functions as intended.
+- **Edit**: the **Edit role** window opens, with the same fields as when you created it. Change them, then click **Save**.
+- **Delete**: Atlas asks you to confirm.
 
-As shown in the image, there is a blue "Preview" button located in the top\-right corner of the checklist editing interface. 1Clicking this "Preview" button will open a new window or panel that displays a read\-only preview version of the checklist you are working on. This allows you to review the checklist flow, task order, formatting, and overall presentation without making any further changes.The preview mode is particularly useful for:
+## The table toolbar
 
-- Verifying the checklist instructions are clear and easy to understand
-- Ensuring all required tasks and sub\-checklists are included in the proper sequence
-- Checking that any conditional logic or branching is working correctly
-- Confirming the visual layout and formatting meets your standards
+Above the table, four buttons let you adapt the display. They work the same way in the other tables of Atlas.
 
-During the preview, you can scroll through the entire checklist and even test out any interactions like expanding sections or selecting options from dropdown menus. However, no actual data input or changes can be made in this read\-only preview mode.
+| Button | What it does |
+|---|---|
+| **Columns** | Show or hide columns, for example **External ID**. Use **Hide all** or **Show all** to change all of them at once. |
+| **Filters** | Show only some lines: choose a column, an operator (for example *contains*) and a value. |
+| **Density** | Change the height of the lines: **Compact**, **Standard** or **Comfortable**. |
+| **Export** | **Download as CSV** to get the table in a file, or **Print** it. |
 
-If you notice any issues or have changes during the preview, simply close the preview window and you'll be returned to the checklist editing interface to make the necessary adjustments.
+![The Columns menu](../../static/img/image215.png)
 
-Once you have reviewed and confirmed the checklist looks correct in the preview, you can then click the "Save Checklist" button to commit your new or updated checklist.
+![The Filters menu](../../static/img/image216.png)
 
-The checklist can then be attached to work orders, preventive maintenance schedules, or used as a standalone process reference.
+![The Density menu](../../static/img/image217.png)
 
-__Visualize or modify the details of an existing checklist__
-
-Additionally, to visualize or modify the details of an existing checklist, you can simply click on the checklist entry itself. This will open up the checklist in a view or edit mode, allowing you to see the individual tasks or steps within that checklist. If you want to modify the checklist, Click "Edit" option once you have the checklist open, which will enable you to make changes to the tasks, descriptions, or other details of that particular checklist.
-
-![](../../static/img/image29.png)
-
-you can delete a pre\-existing checklist by clicking on the red icon on the right side of each checklist entry
-
-By leveraging the Checklist Setting, you can drive standardization, ensure regulatory compliance, reduce human error, and improve overall quality and consistency of maintenance operations. The flexibility to customize checklist structures, tasks types, and assignments allows ATLAS to adapt to your organization's unique processes and requirements.
-
-### <a id="_Toc164308546"></a>Roles Setting
-
-#### Atlas CMMS Default Roles
-
-In addition to the pre\-configured default roles like Admin, Technician, Requester etc., explained in previous chapter xxx, ATLAS CMMS provides a robust roles management system that allows administrators to define and customize user roles according to their organization's specific requirements. The Roles Management screen, accessible from Settings > Roles, displays all currently configured roles within the system.
-
-![](../../static/img/image30.png)
-
-As shown in the image, the default roles like Admin, Technician, Limited Technician, Limited Administrator, and Requester are pre\-configured.
-
-#### <a id="_New_Role_Setting"></a>New Role Setting
-
-However, ATLAS offers the flexibility to create additional customized roles tailored to your needs.To create a new role, click on the "\+Create Role" button in the top right corner of the Roles Management screen. This will open a form where you can specify the new role's details.
-
-![](../../static/img/image31.jpeg)
-
-1. Enter a descriptive "Name" for the new role you want to create.
-2. Under "Permissions", you can selectively enable or disable access to various CMMS modules and capabilities for this role. This granular control allows you to construct highly specialized roles.
-
-For example, you could create a "Maintenance Planner" role with permissions to create work orders, view/edit the preventive maintenance program, manage assets, but restrict access to financial reports.
-
-An other example: you could create a "Reliability Engineer" role with permissions to analyze system reliability, participate in maintenance planning, and access failure analysis reports, but restrict their ability to create or modify work orders.
-
-By leveraging the customized roles functionality, you can implement role\-based access control \(RBAC\) that aligns with your team's responsibilities, compliance requirements, and maintenance processes. This ensures each user has just the right level of system access to be productive while maintaining proper controls and segregation of duties.
+![The Export menu](../../static/img/image218.png)

@@ -1,48 +1,111 @@
 ---
-
 label: General navigation tips
 order: 9
 ---
 
-### <a id="_Toc164308535"></a>Using the Main Menu
+# Navigating Atlas CMMS
 
-![](../static/img/image16.png)The main menu in the Atlas CMMS application provides quick access to all the major features and functionalities. It is designed to be intuitive and user\-friendly, allowing you to navigate seamlessly between different areas of the application.
+This page explains how the Atlas CMMS screen is organized and gives a few tips to move around efficiently.
 
-Accessing the Main Menu
+## The side menu
 
-The main menu is prominently displayed on the left side of the application interface. It is available from any screen within the application, ensuring easy access to all the available options.
+The **side menu**, on the left of the screen, gives access to every module of Atlas. It stays visible on every screen.
 
-Menu Structure
+![The side menu](../static/img/image16.png)
 
-The main menu is organized into several sections, each containing related menu items. The sections are:
+| Menu item | What you find there | Learn more |
+|---|---|---|
+| **Work Orders** | All work orders, in list, calendar, column or workload view | [Work orders](../workflows-management/work-order/definition.md) |
+| **Preventive Maintenance** | Scheduled maintenance tasks that create work orders automatically | [Preventive maintenance](../workflows-management/preventive-maintenance-pm/definition.md) |
+| **Statistics** ▾ | Dashboards to analyze your maintenance activity | [Statistics](../analytics/index.md) |
+| › Work Orders › Status Report | Work orders by status | [Status report](../analytics/work-orders/status-report.md) |
+| › Work Orders › Work Order analysis | Work order trends and breakdowns | [Work order analysis](../analytics/work-orders/work-order-analysis-dashboard.md) |
+| › Work Orders › Work Order Aging | How long work orders stay open | [Work order aging](../analytics/work-orders/work-order-aging-dashboard.md) |
+| › Work Orders › Time and Cost | Time spent and costs of work orders | [Time and cost](../analytics/work-orders/time-and-cost-dashboard.md) |
+| › Assets › Reliability Dashboard | Downtime and reliability of your assets | [Reliability dashboard](../analytics/assets/reliability-dashboard.md) |
+| › Assets › Total Maintenance Cost | Maintenance costs per asset | [Total maintenance cost](../analytics/assets/asset-cost-analysis.md) |
+| › Parts › Parts Consumption | Parts used and their cost | [Parts consumption](../analytics/parts/parts-consumption.md) |
+| › Requests › Request Analysis | Volume, priority and trends of requests | [Request analysis](../analytics/request-analysis-dashboard/request-analysis.md) |
+| **Requests** | Requests submitted by users | [Requests](../workflows-management/work-requests/introduction.md) |
+| **Assets** | Your equipment and machines | [Assets](../assets-management/introduction-to-assets/definition.md) |
+| **Locations** | Your sites, buildings and areas | [Locations](../locations-management/introduction-to-locations/definition.md) |
+| **Parts/Inventory** ▾ | Your spare parts stock | |
+| › Parts | Individual spare parts and their quantities | [Viewing parts inventory](../parts-inventory-management/parts/viewing-parts-inventory.md) |
+| › Sets of Parts | Groups of parts often used together | [Sets of parts](../parts-inventory-management/sets-of-parts.md) |
+| **Purchase Requests** | Requests to buy parts from a vendor | [Purchase Requests](../purchase-requests.md) |
+| **Meters** | Readings such as hours of use, temperature or mileage | [Meters](../workflows-management/meters/definition.md) |
+| **People & Teams** ▾ | The users of your company | |
+| › People | Users, their roles and invitations | [People configuration](../initial-setup-and-configuration/people-and-teams-configuration/people-configuration.md) |
+| › Teams | Groups of users who work together | [Teams configuration](../initial-setup-and-configuration/people-and-teams-configuration/teams-configuration.md) |
+| **Vendors & Contractors** ▾ | Your external partners | |
+| › Vendors | Your suppliers | [Vendor configuration](../initial-setup-and-configuration/vendors-contractors-records/vendor-configuration.md) |
+| › Contractors | External companies doing maintenance work | [Contractor configuration](../initial-setup-and-configuration/vendors-contractors-records/contractor-configuration.md) |
+| **Categories** | Categories used to classify work orders, assets, parts, meters and more | [Categories](../initial-setup-and-configuration/configurations/categories-configuration.md) |
+| **Files** | All the files uploaded in Atlas | *Coming soon* |
+| **Settings** | Company-wide configuration | [Settings](../initial-setup-and-configuration/setting/general-settings.md) |
 
-- Work Management \(Work Orders, Preventive Maintenance, Requests\)
-- Asset Management \(Assets, Locations, Parts/Inventory, Meters\)
-- Analytics and Reporting \(Analytics\)
-- Administration \(People & Teams, Vendors & Contractors, Categories, Files, Settings\)
+Items with an arrow (▾) contain a sub-menu: click the item to open it, then select a sub-item. Sub-items are shown above with a **›**.
 
-Navigating the Menu
+!!!info Tabs inside a page
+Some pages also have **tabs** at the top instead of a sub-menu: for example the **Work Orders** views (List, Calendar, Column, Workload) and the **Settings** tabs (General, Features, Roles, Checklists, Integrations). They are described in the chapter of each module.
+!!!
 
-To access a specific area of the application, simply click or tap on the corresponding menu item. For example, to access the Work Orders section, click or tap on the "Work Orders" menu item.If a menu item has a dropdown arrow next to it, it indicates the presence of additional sub\-menu items. Click or tap on the main menu item to expand the sub\-menu, and then select the desired sub\-menu item.
+!!!info You don't see every item?
+The menu only shows what your **role** allows you to see. Some items also depend on your **subscription plan** or on your company's settings. See [User Roles And Benefits](user-roles-and-benefits.md).
+!!!
 
-![](../static/img/image17.png)
+### Counters
 
-For each Menu item opened, and at the bottom right, the interface provides users with the ability to control the number of product rows displayed per page. A dropdown menu labeled "Rows per page" offers several options, up to 50 rows per page. By selecting a different value from this dropdown, users can adjust the density of the product grid, displaying more or fewer items simultaneously
+A number next to a menu item tells you that something needs your attention:
 
-### <a id="_Toc164295635"></a><a id="_Toc164308536"></a>Returning to the Previous Screen
+| Counter next to… | Shows the number of… |
+|---|---|
+| **Work Orders** | Work orders not completed and due within the next 2 days, or already overdue |
+| **Requests** | Requests waiting for approval (not shown to Requesters) |
 
-![](../static/img/image18.png)
+### Shortcuts at the bottom of the menu
 
-Atlas CMMS provides an intuitive navigation experience. However, it's important to note that clicking the browser's back button may not always take you to the previous screen within the application.To consistently navigate back to the last window or screen you were viewing in Atlas CMMS, use the application's built\-in return or back button, typically located in the top\-left corner of the interface. Clicking this button will reliably take you to the previous screen within the Atlas CMMS application.
+The bar at the bottom of the side menu contains four buttons, from left to right:
 
-### <a id="_Toc164308537"></a>Contextual Help
+| Button | Action |
+|---|---|
+| Arrow | **Upgrade Now**: opens the subscription plans |
+| Question mark | **Documentation**: opens this user guide |
+| Calendar | **Work Orders Calendar**: opens the work orders in calendar view |
+| Power | **Sign out** |
 
-Throughout the application, you will find contextual help and guidance specific to the area you are currently working in. This includes tooltips, in\-app tutorials, and detailed explanations of various features and functionalities.
+## The top bar
 
-### <a id="_Toc164308538"></a>Cancelling Actions
+At the top of the screen, you find:
 
-At any point, if you need to cancel the current action you are performing, simply click outside the open window or dialog box. This will close the window without saving any changes, allowing you to exit the process without modifying any data.
+- on the left, a **back arrow** and the **name of the current page**;
+- on the right, the **notifications** bell and your **user icon**, which opens the user menu (My account, My company, Documentation, Get Mobile App, Sign out).
 
-### <a id="_Toc164308539"></a>Updating and Refreshing Data:
+![The back arrow and the page name](../static/img/image18.png)
 
-In the Atlas CMMS application, data is constantly being updated, imported, and synchronized across various modules and components. To ensure that you are always working with the most current and accurate information, it is crucial to refresh your browser or specific application pages regularly, especially after data imports.
+!!!warning Use the back arrow, not your browser's
+Your browser's **Back** button does not always take you to the previous screen in Atlas. To go back reliably, use the **back arrow** at the top left of the page.
+!!!
+
+## Lists
+
+Most modules display their items in a list (a table). In every list:
+
+- **Rows per page**: at the bottom right, choose how many items to display per page: 10, 20 or 50.
+- **Columns**: drag the edge of a column header to make it wider or narrower.
+- **Filters**: in Work Orders, Preventive Maintenance and Requests, the filters you set are kept when you leave the page and come back.
+
+![The Rows per page selector](../static/img/image17.png)
+
+## Leaving a form without saving
+
+If you close a work order, asset, location or meter form while it contains unsaved changes, Atlas asks you to confirm: **Discard unsaved changes?** Choose **Discard changes** to leave without saving, or stay on the form to keep your changes.
+
+## Refreshing data
+
+After a large change, such as an [import](../assets-management/adding-new-asset/importing-from-a-template.md), refresh the page in your browser to make sure you see the latest data.
+
+## Getting help
+
+- **Documentation**: available from the user menu and from the bottom of the side menu.
+- **Mobile app**: select **Get Mobile App** in the user menu and scan the QR code with your phone.

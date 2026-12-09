@@ -1,34 +1,29 @@
 ---
-
-label: Tip 3 Linking Work Orders
-order: 1
+label: "Tip 3: Linking Work Orders"
+order: 4
 ---
 
-#### Utilizing the Link Work Orders Feature
+# Tip 3: When to link work orders
 
-The `Link Work Orders` feature in Atlas CMMS is a powerful tool designed to create and manage relationships between various work orders. This functionality is essential for organizing and streamlining maintenance workflows, ensuring that all related tasks are coordinated effectively. Here's how to use this feature, along with pertinent examples:
+**Links** show how work orders depend on each other. To create one, open a work order and use **⋮** › **Link**, or **Link Work Orders** in the **Links** block. The steps and the list of link types are in [Link Work Order](../workflows-management/work-order/managing-manual-work-orders/editing-work-orders/link-work-order.md).
 
-##### How to Link Several Work Orders
-![](../static/img/image154.png)
-or
-![](../static/img/image155.png)
+![The menu of a work order, with Link](../static/img/rev6/image130.png)
 
-##### Understanding Link Work Orders Options
+The links appear in the **Links** block of both work orders, with the status of the other one.
 
-When you access the "Link Work Orders" interface, you are presented with several options to define the relationship between work orders
+![A link shown in the Links block](../static/img/image154.png)
 
-- `Blocked by`: Use this option when a work order cannot proceed until another work order is completed. For example, if Work Order A involves shutting down the power, and Work Order B cannot start without power, then Work Order B is "Blocked by" Work Order A.
-- `Blocks`: This is the inverse of "Blocked by" and is used to indicate that the current work order is preventing another from proceeding. In the previous example, Work Order A "Blocks" Work Order B.
-- `Duplicate of`: If a work order has been mistakenly created more than once, use this option to link it to the original work order. This helps avoid redundant work and confusion.
-- `Duplicated by`: This indicates that the current work order has been duplicated, and another work order exists with the same tasks.
-- `Related to`: This option is used to link work orders that are not dependent on each other but are related in context or location. For instance, if Work Order C involves repairing a leak in a pipeline and Work Order D involves inspecting the same pipeline, they are "Related to" each other.
-- `Split to`: If a work order is too large or complex and needs to be divided into smaller, more manageable tasks, use this option to link the original work order to the new, smaller work orders.
-- `Split from`: This indicates that the current work order has been created as a result of splitting a larger work order into more manageable parts.
+## Which link for which situation
 
-##### Practical Examples of Linking Work Orders
+| Situation | Link | Example |
+|---|---|---|
+| A job cannot start before another one is done | **Blocked by** / **Blocks** | *Replace the motor* is **blocked by** *Cut the power* (and *Cut the power* **blocks** *Replace the motor*). |
+| The same problem was reported twice | **Duplicate of** / **Duplicated by** | Two operators report the same leak: link the second work order as a **duplicate of** the first, then archive it. |
+| A large job is divided into smaller ones | **Split to** / **Split from** | A *Line overhaul* is **split to** *Mechanical part* and *Electrical part*. |
+| Jobs are connected without dependency | **Related to** | *Repair the leak* and *Inspect the pipeline* on the same pipe. |
 
-- **Scheduled Maintenance**: During a scheduled maintenance shutdown, multiple work orders may be created for different tasks. Linking these work orders using "Related to" can help teams coordinate their efforts without duplicating work.
-- **Emergency Repairs**: If an emergency repair work order is created due to an equipment breakdown, it may block other work orders that require the equipment to be operational. Using the "Blocked by" option can help reschedule those affected work orders.
-- **Project Management**: For complex projects that involve multiple stages or phases, work orders can be linked using "Split to" and "Split from" to manage the project in smaller, sequential tasks.
+## Good practices
 
-By effectively using the "Link Work Orders" feature, maintenance managers can ensure that all related maintenance activities are accounted for and organized logically. This leads to better resource allocation, clearer communication among team members, and a more efficient maintenance process overall.
+- **Shutdowns**: during a planned shutdown, link the work orders with **Related to** to coordinate the teams.
+- **Emergencies**: when a breakdown blocks other jobs, use **Blocked by** and reschedule them.
+- **Projects**: use **Split to** / **Split from** to follow a large project step by step.

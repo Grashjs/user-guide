@@ -1,36 +1,32 @@
 ---
-
-label: Annexe 3 Error Handling
+label: "Annex 3: Error Handling"
 order: 1
 ---
 
-While the Atlas CMMS application is designed to be robust and user-friendly, you may occasionally encounter errors or unexpected behavior. In such situations, it's important to follow proper error handling procedures to ensure that the issue is addressed promptly and effectively.
+# Annex 3: What to do when you meet an error
 
-1. **Taking a Screenshot**
+If Atlas shows an error message or does not behave as expected:
 
-If you encounter an error message or unexpected behavior, the first step is to take a screenshot. A screenshot captures the exact error message or state of the application at the time of the issue, providing valuable information for the support team to diagnose and resolve the problem.
+## 1. Take a screenshot
 
-2. **Noting the Action**
+Capture the whole screen, with the error message and the page you were on.
 
-In addition to the screenshot, make a note of the specific action you were performing when the error occurred. This could include:
+## 2. Note what you were doing
 
-- The page or section of the application you were working in
-- The data you were trying to input or modify
-- The sequence of steps you followed before the error appeared
-- Providing this context helps the support team understand the circumstances surrounding the issue, enabling them to better diagnose and resolve the problem.
+- the page or module (for example *Work Orders › Edit*);
+- the data you were entering or changing;
+- the steps you followed just before the error;
+- the date and time, and your browser or device (web or mobile app).
 
-3. **Contacting Support**
+## 3. Contact the support
 
-After capturing the screenshot and noting the relevant details, the next step is to contact the Atlas CMMS support team. You can reach out to them through the following channels:
+| Channel | How |
+|---|---|
+| **Live chat** | Click the chat bubble at the bottom right of the application. |
+| **Email** | Write to [contact@atlas-cmms.com](mailto:contact@atlas-cmms.com). |
 
-- Live Chat: Access the live chat feature within the application by clicking on the chat icon in the bottom-right corner.
-- Email: [contact@atlas-cmms.com]
+Send the screenshot, the description of what you were doing and any other useful information. The more precise you are, the faster the problem is solved.
 
-When contacting support, be sure to include the following information:
-a. The screenshot of the error message or unexpected behavior
-b. A detailed description of the action you were performing when the issue occurred
-c. Any additional context or information that may be relevant to the issue
-
-The support team will review the provided information and work with you to resolve the error or issue as quickly as possible.
-
-By following these error handling procedures, you can ensure that any issues you encounter are addressed efficiently, minimizing disruptions to your workflow and enabling you to continue using the Atlas CMMS application effectively.
+!!!tip Before contacting the support
+Many messages explain themselves, for example *The update frequency has not been respected* on a meter, or *There is not enough of this part* on a work order. Search the message in this guide: the page of the feature usually explains it.
+!!!

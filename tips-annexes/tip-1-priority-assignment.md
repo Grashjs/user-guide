@@ -1,24 +1,39 @@
 ---
-
-label: Tip 1 Priority Assignment
-order: 1
+label: "Tip 1: Priority Assignment"
+order: 6
 ---
 
-To assign priority levels to work orders based on their urgency and importance, a structured approach can be very effective. One common method is to use a matrix that categorizes tasks according to these two dimensions. This allows for a clear, organized, and rational basis for prioritization.
+# Tip 1: Choosing the priority of a work order
 
-Below is a table that outlines how work orders can be classified into High, Medium, Low and None priorities based on their levels of urgency and importance:
+Atlas has four priorities: **None**, **Low**, **Medium** and **High**. To choose consistently, look at two questions:
 
-![](../static/img/image153.png)
+- **Importance**: what happens if the job is not done? (safety, compliance, production, comfort)
+- **Urgency**: how soon does it need to be done?
 
-### Priority Definitions:
-- **None**: Indicates no action required at this time. These are typically not entered into the work order system.
-- **Low Priority**: Tasks that are not critical and can be addressed in due course without immediate urgency.
-- **Medium Priority**: Important tasks that should be addressed to avoid potential escalation in urgency or impact.
-- **High Priority**: Critical tasks that require immediate attention to prevent significant impact on safety, compliance, or operational continuity.
+## The priority matrix
 
-### Usage Notes:
-- **Assessment**: It's vital to assess both the urgency and importance of each task accurately to ensure correct prioritization.
-- **Flexibility and Adaptation**: The definitions of "low," "medium," and "high" might need adjustment based on specific organizational needs and operational contexts.
-- **Dynamic Nature**: Priorities might need to be adjusted as situations evolve. Regular review of the prioritization against current operational needs is advisable.
+| Importance ↓ / Urgency → | None | Low urgency | Medium urgency | High urgency |
+|---|---|---|---|---|
+| **None** | None | None | None | None |
+| **Low importance** | None | Low | Low | Medium |
+| **Medium importance** | None | Low | Medium | High |
+| **High importance** | None | Medium | High | High |
 
-This adjusted matrix allows for a straightforward approach to prioritizing work orders, ensuring that the focus remains on the most urgent and important tasks while still allowing for flexibility based on the specific context and needs of the organization.
+Example: a leaking pipe in the main building (**medium importance**, **high urgency**) → **High**.
+
+## What each priority means
+
+| Priority | Meaning | Example |
+|---|---|---|
+| **High** | Critical: act now to protect safety, compliance or production. | Emergency stop button out of order. |
+| **Medium** | Important: do it soon, before it gets worse. | Unusual noise on a pump. |
+| **Low** | Not critical: do it when possible. | Faded floor marking. |
+| **None** | No priority set. | Information or follow-up task. |
+
+## Good practices
+
+- **Agree on the rules** in your team, and adapt the matrix to your context.
+- **Review the priorities** when the situation changes: a *Low* job can become *High*.
+- **Don't make everything High**: if all jobs are urgent, none is. Check the share of High work orders in the [Status Report](../analytics/work-orders/status-report.md#work-remaining).
+
+The priority is shown in color in the lists and the calendar (red for High, orange for Medium, blue for Low). See [Viewing Work Orders](../workflows-management/work-order/managing-manual-work-orders/viewing-work-orders.md).

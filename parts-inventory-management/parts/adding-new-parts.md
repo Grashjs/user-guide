@@ -1,60 +1,66 @@
 ---
-
 label: Adding New Parts
 order: 9
 ---
-To add a new part to the CMMS system, click on the "\+ Part" button .
 
-![](../../static/img/image69.png)This will open the "Add Part", where you can enter the part's details.
+# Adding new parts
 
-#### Manual Creation
+**Path:** left sidebar › **Parts/Inventory** › **Parts** › **+ Parts**
 
-In the "Add Part" form, fill in the required fields such as: Name, Description, Category, Cost, Quantity, Minimum Quantity, Barcode, Area, Additional Part Details \(if applicable\)…
+## Create a part
 
-![](../../static/img/image70.png)
+1. On the **Parts** tab, click **+ Parts** (top right). See the button in the [toolbar](viewing-parts-inventory.md#toolbar).
+2. The **Add Part** form opens. Fill in the fields (see the table below). Only **Name** is required.
 
-You can also assign the part to specific workers, teams, vendors, or contractors using the respective dropdown menus. Additionally, you have the option to upload an image of the part and any relevant files or documents \(e.g., manuals, specifications\) by dragging and dropping or browsing for the files.
+![The Add Part form, top](../../static/img/image70.png)
 
-Once all the necessary information is provided, click the "Create Part" button to add the new part to the Atlas CMMS system.
+3. Scroll down and click **Create Part**.
 
-![](../../static/img/image71.png)
+![The Create Part button, bottom of the form](../../static/img/image71.png)
 
-#### Importing from Template
+The part appears in the list.
 
-If you have a large number of parts to add, ATLAS CMMS system also provides an import option. To use this feature:
+## Fields of the part form
 
-1\-Downloading and Populating the Template
+| Field | Description |
+|---|---|
+| **Name** * | Name of the part, for example *Air Filter*. Required. |
+| **Description** | Free text describing the part. |
+| **Category** | Category of the part, for example *Filters* or *Belts*. Part categories are managed in [Categories](../../initial-setup-and-configuration/configurations/categories-configuration.md#parts-categories). |
+| **Cost** | Cost of one unit, in your company currency. Used to calculate the cost of work orders. |
+| **Quantity** | Number of units in stock today. |
+| **Unit** | Unit of the quantity, for example *pcs*, *liters* or *meters*. Shown next to the quantity and the cost. |
+| **Minimum Quantity** | Stock level under which Atlas sends a low stock alert. See [Low stock alerts](#low-stock-alerts). |
+| **Non Stock** | Check it for a part whose stock you don't track (consumables bought when needed, for example). Atlas then never changes its quantity. |
+| **Barcode** | Barcode or reference of the part, for example *AF-001*. |
+| **Area** | Where the part is stored, for example *Shelf B3*. Free text. |
+| **Additional Part Details** | Any other information (supplier reference, compatible models…). |
+| **Workers** | Users responsible for this part. They also receive the low stock alerts. |
+| **Teams** | Teams responsible for this part. |
+| **Vendors** | Vendors who sell this part. |
+| **Contractors** | Contractors linked to this part. |
+| **Image** | One picture of the part, shown in the **Card View**. |
+| **Files** | Documents about the part: datasheet, manual, safety sheet… |
 
-The template for Parts import can be downloaded from the Atlas CMMS website or directly from the CMMS interface. To download the template:
+## Low stock alerts
 
-![](../../static/img/image72.png)
+When a work order uses a part and its quantity goes **below the Minimum Quantity**, Atlas sends a notification and an email to:
 
-\*Click on the three vertical dots at the right side of the Parts management interface.
+- the users whose role can view the **Settings** (administrators);
+- the users chosen in the **Workers** field of the part.
 
-\*Select the "Export" option to save the file to your device.
+The email links directly to the part. Then [restock](../updating-inventory-quantities/manual-update.md) the part or create a purchase request.
 
-Once the file is downloaded, populate it with the necessary information for each part, following the format provided in the table below:
+To choose a good minimum quantity, think about:
 
-![](../../static/img/image73.png)
+- **how fast the part is used**: how many units per week or per month;
+- **the delivery time** of your supplier: the longer it is, the higher the minimum;
+- **the minimum order quantity** of your supplier.
 
-1. In ATLAS CMMS application, navigate to the Parts/Inventory module and click on the import option![](../../static/img/image74.png)
-2. Follow the prompts to select and upload the filled template file.
-3. The system will process the file and import the parts into the CMMS database.
+!!!info Self-hosted installations
+Low stock alerts depend on the licence of your Atlas installation. If you don't receive them, contact your administrator.
+!!!
 
-By leveraging the Parts/Inventory module, you can maintain an accurate and up\-to\-date record of your organization's parts and inventory. This information is crucial for efficient maintenance planning, inventory management, and ensuring that the necessary parts are available when needed, minimizing downtime and maximizing productivity.
+## Import many parts at once
 
-__Recommendation for Recording Parts__
-
-It is recommended to record parts in the CMMS before recording assets which we will see in next Chapter. This is because, in the Assets section, you may need to assign specific parts to particular assets or equipment. By having a detailed and accurate parts inventory recorded first, you can ensure that the correct parts are associated with the appropriate assets, which is essential for effective maintenance and inventory management.
-
-__Running Low Flag:__
-
-![](../../static/img/image75.png)
-
-The Atlas CMMS system includes a feature that allows users to filter and identify parts that are running low in inventory. This feature is particularly useful for maintaining optimal stock levels and ensuring that maintenance operations are not disrupted due to a lack of necessary parts. This alert system helps users to proactively reorder parts before they run out completely, maintaining a seamless supply chain and avoiding potential downtime.To effectively set the minimum quantity for parts, it is important to consider several factors:
-
-- __Consumption Rate__: The average rate at which a part is used over a given period. This helps determine how quickly stock is depleted.
-- __Minimum Order Quantity \(MOQ\)__: The smallest amount that can be ordered from the supplier, which may affect how many parts you keep on hand.
-- __Order\-to\-Delivery Cycle Time__: The time it takes from placing an order to receiving the parts. Longer cycle times may require higher minimum quantities to prevent stockouts.
-
-Atlas CMMS likely provides a template or tool that can be downloaded from their website to assist users in calculating the appropriate minimum quantity for parts. This template would use the factors mentioned above to suggest a minimum stock level that balances the need to have parts available when needed with the desire to minimize carrying costs associated with excess inventory.
+To create many parts from a spreadsheet, click the **▾** arrow next to **+ Parts**, then **Import from a spreadsheet or CSV**, and follow the steps of the import page.

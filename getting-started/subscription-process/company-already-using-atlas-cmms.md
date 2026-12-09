@@ -1,61 +1,113 @@
 ---
-
 label: Company Already Using Atlas Cmms
 order: 10
 ---
-#### Create User account
 
-If your organization has an existing ATLAS CMMS account, the subscription process will involve the admin assigning you a user role and permissions. Here are the steps:
+# Joining your company on Atlas CMMS
 
-1. The admin will add you to the "People & Teams" module, assigning you a specific user role like Technician, Manager, etc.
-2. You will receive an email invitation from "[admin@atlas-cmms.com](mailto:admin@atlas-cmms.com)" with the subject "Invitation to use Atlas CMMS".
-3. Open the email, which will look like this:
+This page is for users whose company **already uses Atlas CMMS**. You don't create a company: an administrator adds you to the existing one, with a **role** (for example Technician or Requester) that defines what you can see and do.
 
-![](../../static/img/image4.png)
+If you are the first person in your company to use Atlas, see [First Time Atlas Implementation](first-time-atlas-implementation.md) instead.
 
-The email contains an "Invitation to use Atlas CMMS" message stating that you have been invited to join the company's team on Atlas with your assigned role. There is a green "Join Company" button to accept the invitation.
+## Accept your invitation
 
-1. Click the "Join Company" button in the email.
-2. This will open a "Create account" form in your web browser, which looks like:
+When an administrator invites you from the **People & Teams** menu, you receive an email titled **Invitation to use Atlas CMMS**. It tells you who invited you and which company you are joining.
 
-![](../../static/img/image5.png)
+![The invitation email](../../static/img/image4.png)
 
-1. Fill out the "Create account" form with your details like First Name, Last Name, Email, Country, Phone, and choose a secure Password.
-2. Check the box to accept the terms and conditions.
-3. Click the "Create your account" button to submit the form.
-4. Your ATLAS CMMS account is now created, and you can log in using your email and password to start using the software based on your assigned role permissions. To log in, access the Atlas Landing page Or Atlas Mobile App and click the "Login" button.
+1. Open the invitation email.
+2. Click **Join Company**. The **Create account** form opens in your browser.
+3. Fill in the form. Your **email address is already filled in**: it is the address the invitation was sent to.
+4. Click **Create your account**.
 
-![](../../static/img/image6.png)
+![The Create account form for an invited user](../../static/img/image5.png)
 
-then:
+| Field | Required | Notes |
+|---|:---:|---|
+| First Name | Yes | |
+| Last Name | Yes | |
+| Email address | Yes | Already filled in from the invitation. |
+| Phone | No | |
+| Password | Yes | At least **12 characters**. Click the eye icon to show or hide it. |
 
-![](../../static/img/image7.png)
+Unlike the first user of a company, you don't need to verify your email address: the invitation already proves it is yours. You are taken straight to the sign-in page.
 
-#### <a id="_Edit_User_Profile"></a>Edit User Profile
+!!!info Your administrator created your account?
+On some self-hosted installations that don't send emails, the administrator creates your account directly, without invitation. In that case, they give you your email address and password: go directly to [Sign in](#sign-in).
+!!!
 
-Once logged in, you can change your account details by clicking on the User Icon in the top\-right corner of the interface.
+!!!warning Didn't receive the invitation?
+Check your **spam** or **junk** folder, then ask your administrator to check the email address they used.
+!!!
 
-![](../../static/img/image8.png)
+## Sign in
 
-From the dropdown menu, select "My Account" to access your account settings.
+1. Go to the Atlas CMMS website and click **Log In**, at the top right of the page.
 
-![](../../static/img/image9.png)
+![The Log In link on the Atlas CMMS website](../../static/img/image6.png)
 
-You will then see a window similar to the one shown in below picture, which displays your current account information and provides options to update your details.
+2. Enter your **email address** and **password**.
+3. Click **Log In**.
 
-![](../../static/img/image10.png)
+![The Log In page](../../static/img/image7.png)
 
-In this window, you can make the following changes:
+You can also sign in from the **Atlas CMMS mobile app** with the same email address and password.
 
-__Personal Details__
+!!!tip Forgot your password?
+On the **Log In** page, click **Lost password ?** and follow the instructions. See also [Password reset](../../tips-annexes/annex-2-password-reset.md).
+!!!
 
-- Edit your Profile picture, First Name and Last Name by clicking on the "Edit" button next to the "Personal Details" section.
-- Update your Phone Number by entering the new number in the provided field.
-- Change your Job Title by modifying the text in the "Job Title" field.
-- Change Your Password.
+What you see after signing in depends on your role. To learn what each role can do, see [User Roles And Benefits](../user-roles-and-benefits.md).
 
-#### <a id="_Notifications_Settings"></a>Notifications Settings
+## Edit User Profile
 
-In the "Notifications Settings" section, you can manage your preferences for receiving email notifications related to various activities within the ATLAS CMMS system.
+Your profile holds your personal details and your notification preferences.
 
-After making any desired changes to your notification settings, click the "Save" button to apply the new preferences.
+1. Click your user icon at the top right of the screen.
+
+![The user icon](../../static/img/image8.png)
+
+2. Select **My account**.
+
+![The user menu](../../static/img/image9.png)
+
+The **Profile** page opens. It has three parts: your photo and **Recent Activity** at the top, **Personal Details** in the middle and **Notifications Settings** at the bottom.
+
+![The Profile page](../../static/img/image10.png)
+
+### Recent Activity
+
+This block shows how many work orders you have **created** and **completed**. It is read-only.
+
+### Personal Details
+
+| To… | Do this |
+|---|---|
+| Change your profile picture | Click the upload icon on your photo, then select an image from your device. |
+| Edit your details | Click **Edit**, change the fields, then click **Save**. You can edit your First Name, Last Name, Phone, Job Title and **Language**. |
+| Change your password | Click **Change password**, enter your current password, then your new password twice, and click **Save**. The new password must contain at least **12 characters**. |
+
+!!!tip Language
+The **Language** you choose applies to the whole Atlas interface, for your account only. Other users keep their own language.
+!!!
+
+## Notifications Settings
+
+In this section, you choose which **emails** Atlas sends you. Each setting is a switch: blue means on. Your choice is **saved immediately**, there is no button to click.
+
+| Setting | When it is on, you receive emails about… |
+|---|---|
+| Email notifications | Events such as a request being approved or rejected, or a work order being deleted |
+| Email Updates for Work Orders and Messages | Changes to the work orders you are involved in, and new messages |
+| Email Updates for Requested Work Orders | The progress of the requests you submitted |
+
+## Delete your account
+
+At the bottom of the **Profile** page, the red **Delete account** button lets you delete your account.
+
+1. Click **Delete account**, then confirm.
+2. Atlas sends you an email: open it and click the link to confirm the deletion.
+
+!!!warning
+Make sure you really want to delete your account before confirming: you will no longer be able to sign in with it.
+!!!
