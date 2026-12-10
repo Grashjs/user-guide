@@ -1,39 +1,38 @@
 ---
-
+label: Add Labor Information
 order: 60
 ---
-Labor costs refer to the expenses incurred for the time and effort of technicians or workers involved in executing a work order. Accurately tracking and accounting for labor costs is crucial for several reasons:
 
-1. __Realistic Cost Estimation__: By capturing all labor costs associated with a work order, organizations can develop more accurate cost estimates for future maintenance projects, leading to better budgeting and resource allocation.
-2. __Profitability Analysis__: Labor costs directly impact the profitability of a work order. Tracking these costs allows for better analysis of job profitability and identification of areas for process optimization.
-3. __Billing and Payroll__: For service providers, labor costs are directly tied to billing clients. For internal teams, they impact payroll calculations.
+# Adding time (labor)
 
-__Common Use Cases for Adding Labor__
+**Path:** left sidebar › **Work Orders** › click a work order › **Details** › **Labors** › **Add Time**
 
-Some common scenarios where labor costs may need to be added to a work order in Atlas CMMS include:
+The **Labors** block lists the time spent on the work order: the time counted by the [timer](using-timer-effectively.md#the-timer) and the time added by hand. When the user has an **hourly rate**, Atlas also calculates the **labor cost**.
 
-- Additional technician hours required due to unforeseen complications or scope changes
-- Overtime hours worked to complete a time\-sensitive task
-- Specialized labor or expertise needed for specific maintenance activities
-- Travel time for technicians to reach remote job sites
+Add time by hand when the timer was not used, for example:
 
-__Adding Labor to a Work Order__
+- extra hours because of an unexpected complication;
+- overtime to finish an urgent job;
+- travel time to a remote site.
 
-![](../../../../static/img/rev6/image124.png)
+![The Add Time button in the Labors block](../../../../static/img/rev6/image109.png)
 
-To add labor costs, the user would click on the "Add Time" button under the "Labors" section.
+1. In the **Labors** block, click **Add Time**.
+2. In the **Add Time** window, fill in:
 
-![](../../../../static/img/rev6/image125.png)
+| Field | Description |
+|---|---|
+| **Assigned To** | The user who did the work. |
+| **Hourly Rate** | Cost of one hour of this user. Labor cost = hourly rate × duration. |
+| **Include this time in the total time** | On: the time counts in the total time of the work order. Off: it is recorded for information only (for example administrative time). |
+| **Work Started At** | Date and time the work started. |
+| **Category** | Type of time, for example *Travel* or *Repair*. See [Timer Categories](../../../../initial-setup-and-configuration/configurations/categories-configuration.md#timer-categories). |
+| **Hours** * / **Minutes** * | Duration of the work. Required. |
 
-Here, the user can enter the following details:
+3. Click **Add**.
 
-- __Assigned To__: The technician or worker responsible for the labor hours being added.
-- __Hourly Rate__: The hourly rate or cost associated with the assigned technician or worker.
-- __Include this time in the total time__: This toggle switch determines whether the labor time should be included in the overall work order duration or not.
-	- __Use Case for Including__: If the labor time directly contributes to the completion of the work order, it should be included in the total time to accurately reflect the overall duration.
-	- __Use Case for Excluding__: If the labor time is for administrative or support tasks that do not directly contribute to the work order completion, it can be excluded from the total time.
-- __Work Started At__: The date and time when the labor effort began.
-- __Category__: The category or type of labor being added. Refer to the "Labor Categories" chapter for a list of predefined categories in Atlas CMMS.
-- __Duration__: The total duration of the labor effort, specified in hours and minutes.
+The time appears in the **Labors** block. Use the edit and delete icons of an entry to change or remove it.
 
-After entering all the relevant details, the user can click "Add" to save the labor cost.
+!!!info Labor cost in the total cost
+The labor cost is added to the total cost of the work order only if **Include labor cost in the total cost** is on. See [Work Orders settings](../../../../initial-setup-and-configuration/setting/features/work-orders.md#preferences).
+!!!

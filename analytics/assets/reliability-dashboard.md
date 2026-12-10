@@ -1,30 +1,44 @@
 ---
-
 label: Reliability Dashboard
 order: 20
 ---
 
-![](../../static/img/image149.png)
-Let's explore the **Asset Dashboard** within the specified period of time chosen by the user, focusing on the two sub-dashboards: ***Reliability Dashboard*** and ***Total Maintenance Cost***.
+# Reliability Dashboard
 
-Access the `Analytics`section from the main navigation menu and Click **Assets*.
+**Path:** left sidebar › **Statistics** › **Assets** › **Reliability Dashboard**
 
-The Reliability Dashboard provides insights into the performance and availability of assets within a specified date range. This dashboard is crucial for monitoring and analyzing asset reliability, identifying potential issues, and optimizing maintenance strategies.
+The **Reliability Dashboard** shows how long your assets were **down** during the period, and how reliable they are. It uses the **downtimes** of the assets: those created automatically when an asset goes **Down** or **Emergency Shutdown**, and those added by hand. See [Asset Status and Downtimes](../../assets-management/asset-status-and-downtimes.md).
 
-##### Downtime and Availability
-- ***Total Downtime (hours)***: represents the cumulative downtime, in hours, for all assets within the specified date range.
-- ***Availability percentage***: indicates the percentage of time the assets were in an operational state within the specified date range.
-- ***Downtime Events***: shows the total number of downtime events or instances that occurred during the selected date range.
+![The Reliability Dashboard](../../static/img/image149.png)
 
-The `Downtime and Availability` section provides a high-level overview of asset performance, highlighting the total downtime, availability percentage, and the frequency of downtime events. This information is valuable for assessing the overall reliability of the assets and identifying potential areas for improvement.
+## Downtime and availability
 
-##### Repair Time By Asset(MTTR)
-This bar chart displays the repair time for each asset within the specified date range. The bars represent the mean time to repair (MTTR) in hours, which means the Average age of complete work orders by assets, while the line plot shows the total repair time for each asset. This visualization allows maintenance teams to identify assets that require excessive repair time, which may indicate the need for preventive maintenance, equipment upgrades, re-training or process improvements.
+| Figure | What it means |
+|---|---|
+| **Total Downtime (hours)** | Total time the assets were down during the period. |
+| **Availability percentage** | Share of the time the assets were operational: (time − downtime) ÷ time × 100. **100** = no downtime. |
+| **Downtime Events** | Number of downtimes during the period. |
 
-##### Downtime By Asset
-This bar chart illustrates the downtime duration for each asset within the specified date range. The bars represent the total downtime in hours, while the line plot shows the downtime as a percentage of the total operational time within the specified date range. By analyzing this chart, maintenance teams can pinpoint assets with significant downtime, enabling them to prioritize maintenance efforts and implement strategies to minimize downtime and improve asset availability.
+## The charts
 
-##### Downtimes Trends
-The line graph titled "Downtimes Trends" displays the mean time between failures (MTBF) over a broader time range, typically spanning multiple months or years, which is the average time between all successive failures or downtimes within the specified period. This visualization helps identify patterns or trends in asset reliability, such as seasonal variations or the impact of maintenance initiatives.
+| Chart | What it shows |
+|---|---|
+| **Downtime By Asset** | For each asset: the number of **downtime events** (bars) and the **% of downtime** (line). |
+| **MTTR** | *Mean Time To Repair*, in hours, for each asset (bars), with the **average** of all assets (line). |
+| **MTBF** | *Mean Time Between Failures*, in hours, for each asset. |
+| **Downtimes trends** | The evolution of the mean time between failures over the period. |
 
-By leveraging the Reliability Dashboard, organizations can gain valuable insights into asset performance, downtime, and availability. This information can be used to optimize maintenance strategies, prioritize asset replacements or upgrades, and ultimately improve overall operational efficiency and productivity.
+| Indicator | Good sign | Bad sign |
+|---|---|---|
+| **MTTR** (how long a repair takes) | Low | High: repairs are long (missing parts, skills, procedures). |
+| **MTBF** (how long an asset works between two failures) | High | Low: the asset fails often. |
+
+!!!info Empty charts
+The charts stay empty until assets have **downtimes** in the period. Record them by changing the status of the assets when they break down.
+!!!
+
+## How to use this dashboard
+
+- Start with the assets at the top of **Downtime By Asset**: they cost the most production time.
+- An asset with a **low MTBF** needs more [preventive maintenance](../../workflows-management/preventive-maintenance-pm/definition.md) or a root cause analysis.
+- An asset with a **high MTTR** needs better preparation: spare parts in stock, [checklists](../../initial-setup-and-configuration/setting/checklist-setting.md), trained technicians.

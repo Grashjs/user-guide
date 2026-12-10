@@ -1,160 +1,195 @@
 ---
-
 label: Managing PM
 order: 1
 ---
-##### Accessing PM
 
-To access the preventive maintenance module in Atlas, users can navigate to the dedicated "Preventive Maintenance" section from the main menu.
+# Managing preventive maintenance
 
-![](../../static/img/image120.png)
+**Path:** left sidebar › **Preventive Maintenance**
 
-##### Viewing PM
+## Accessing Preventive Maintenance
 
-###### General View
+In the left sidebar, click **Preventive Maintenance**.
 
-Once in the preventive maintenance module, users are presented with a view that displays a list of scheduled preventive maintenance tasks or work orders.
+![The Preventive Maintenance entry in the left sidebar](../../static/img/image120.png)
 
-![](../../static/img/image121.png)
+## The list of preventive maintenances
 
-This view includes the following fields or columns:
+![The Preventive Maintenance page](../../static/img/image121.png)
 
-1. __Name:__ The name or description of the preventive maintenance task or trigger.
-2. __Work Order Title:__ The title of the associated work order. The "Work Order Title" serves as the official name that will appear on all documentation and records related to the specific preventive maintenance task.
+| Element | What it does |
+|---|---|
+| **None, Low, Medium, High** | Filters by priority of the work orders. |
+| **Search** | Searches by the text you type. |
+| **⋮** (three dots) | **Export**: downloads a CSV file of your preventive maintenances. |
+| **+ Create Trigger** | Creates a preventive maintenance. See [Create a preventive maintenance](#create-a-preventive-maintenance). |
+| **▾** (arrow next to + Create Trigger) | **Import from a spreadsheet or CSV**. The import works like the [import of assets](../../assets-management/adding-new-asset/importing-from-a-template.md). |
 
-PS:
+The table shows, for each preventive maintenance:
 
-The “Name” or "Trigger Name" or "PM \(Preventive Maintenance\) Name" typically refers to the name assigned to the maintenance schedule or the specific maintenance routine. It's used internally to track and trigger the maintenance workflow within a management system.
+| Column | Meaning |
+|---|---|
+| **ID** | Number of the preventive maintenance, for example *PM000001*. |
+| **Name** | Name of the trigger, used to recognize the schedule, for example *Weekly Generator Check*. |
+| **Work Order Title** | Title of the work orders it creates, for example *Generator Checkup*. |
+| **Priority** | Priority of the work orders. |
+| **Description** | Description of the work orders. |
+| **Next Work Order** | Date of the next work order. Click the header to sort by this date. |
+| **Worker**, **Assigned To** | Primary worker and other people of the work orders. |
+| **Location Name**, **Category**, **Asset Name** | Location, category and asset of the work orders. |
 
-On the other hand, the "Work Order Title" is more specific to the individual task or job that is being issued as a result of the trigger. This title often includes more detail and is what appears on the actual work
+!!!info Name or Work Order Title?
+The **Name** identifies the schedule in this list (*Quarterly HVAC Inspection*). The **Work Order Title** is what technicians see on each work order created (*HVAC Inspection*).
+!!!
 
-1. [__Priority__](../../tips-annexes/tip-1-priority-assignment.md)__:__ The priority level assigned to the work order \(e.g., High, Medium, Low, None\).
-2. __Description:__ A detailed description of the preventive maintenance task or work order.
-3. __Next Work Order:__ The scheduled date for the next occurrence of the preventive maintenance work order. The next work order date is calculated based on the PM frequency, last work order completion date, and current date \(today's date\).
-4. __Worker:__ The technician or maintenance personnel assigned to the work order.
-5. __Assigned To:__ The team, department, or group responsible for the preventive maintenance task.
-6. __Location Name:__ The location or facility where the asset or equipment is located.
-7. [__Category:__](../../initial-setup-and-configuration/configurations/categories-configuration.md) The category or type of preventive maintenance task \(e.g., inspection, lubrication, replacement\).
-8. __Asset:__ The specific asset or equipment associated with the preventive maintenance task.
+The priority filter works like the one of work orders:
 
-###### PM Task Specific View
+![The priority filter](../../static/img/image271.png)
 
-The user can know more details about the PM task by clicking on a specific PM task:
+The **⋮** and **▾** menus:
 
-![](../../static/img/image122.png)
+![The Export option](../../static/img/image269.png)
 
-##### Scheduling New PM Activity
+![The Import from a spreadsheet or CSV option](../../static/img/image270.png)
 
-To create a new scheduled maintenance task, follow these steps:
+## Create a preventive maintenance
 
-1. __Access the Schedule Work Order Form__  
-   Navigate to the Preventive Maintenance module and click on the "\+ Trigger". This will open the Schedule Work Order form.
+1. Click **+ Create Trigger** (top right).
+2. The **Schedule Work Order** form opens. It has two parts: **Trigger Configuration** (when) and **Work Order Configuration** (what).
 
-![](../../static/img/image123.jpeg)
+![The Schedule Work Order form: Trigger Configuration and first fields of the work order](../../static/img/image123.png)
 
-1. __Configure the Trigger__  
-   In the "Trigger Configuration" section, enter the following details:
+### Trigger Configuration
 
-- __Name:__ The Trigger Name should be descriptive and reflect the nature of the maintenance task. For example, "Monthly Conveyor Belt Inspection" clearly indicates the Frequency , the Asset and the maintenance activity.
-- __Starts On:__ This is the date and hour when the preventive maintenance schedule will begin.
-- __Ends On:__ If the PM task has a defined end period, specify it here. If it is an ongoing task without a foreseeable end, this can be left open or set far into the future.
-- __Frequency in days:__ Specify the frequency, in days, at which the PM task should recur. To learn more about PM Frequency definition see [Annexe](../../tips-annexes/annex-1-frequency-for-a-pm-task.md)
+| Field | Description |
+|---|---|
+| **Trigger Name** * | Name of the schedule. Make it say what, on what and how often, for example *Monthly Conveyor Belt Inspection*. |
+| **Based on** * | **Scheduled date**: the work orders are created at fixed dates, whether the previous one is finished or not. **Completed on**: the next work order is created a given time **after the previous one is completed**. See [Scheduled date or Completed on?](#scheduled-date-or-completed-on) |
+| **Starts On** * | Date and time of the first work order. The following ones keep the same time of day. |
+| **Ends On** | Date after which no more work orders are created. Leave it empty for a schedule without end. |
+| **Frequency** * and unit | Every how many **Days**, **Weeks**, **Months** or **Years**. The frequency must be greater than 0. See [Annex 1: Frequency for a PM task](../../tips-annexes/annex-1-frequency-for-a-pm-task.md). |
+| **On** | Only with **Weeks** and **Scheduled date**: the day(s) of the week, for example *Thursday*. Required in this case. |
 
-Important: Start On date will be the initial planned PM task start date and time. All subsequent occurrences of the work order will be based on the maintenance frequency set in days
+### Work Order Configuration
 
-1. __Set Up the PM related Work Order__
+These fields describe the work order that Atlas creates at each date. Most of them work like in a manual work order: see [Creating A Manual Work Order](../work-order/managing-manual-work-orders/creating-a-manual-work-order.md#fill-in-the-form).
 
-When establishing preventive maintenance scheduling using Atlas CMMS, it's important to understand that Each PM task will have an associated work order. The purpose of the PM work order is to ensure that the personnel have all the necessary information and resources ready by the scheduled date.
+![Work Order Configuration: Due Date delay, Asset, people](../../static/img/image272.png)
 
-In the "Work Order Configuration" section, fill out the following:
+| Field | Description |
+|---|---|
+| **Title** * | Title of each work order created. |
+| **Description** | Instructions for the technician. |
+| **Location** | Where the work is done. |
+| **Due Date delay** | Number of **days** between the creation of the work order and its due date. For example *4*: a work order created on June 1 is due on June 5. It is not the duration of the job. |
+| **Asset** * | The asset to maintain. **Required** for a preventive maintenance. |
+| **Priority**, **Estimated Duration in Hours**, **Category** | As in a manual work order. |
+| **Primary Worker**, **Team** | Who will receive the work orders. |
+| **Image**, **Files** | Pictures and documents copied on each work order. |
+| **Requires Signature** | Each work order will need a signature to be completed. |
+| **Tasks** | The steps to fill in at each occurrence, often a [checklist](../../initial-setup-and-configuration/setting/checklist-setting.md). The **Add Tasks** window is the same as for work orders: see [Add tasks](../work-order/managing-manual-work-orders/creating-a-manual-work-order.md#add-tasks). |
 
-1. __Title:__ The title of the work order should be concise and aligned with the Trigger Name. Continuing with our example, the title could be "Conveyor Belt Inspection \- May 2024." This title informs the maintenance team about the specific task and the scheduled month.
-2. __Description:__ Provide a detailed description of the maintenance task to be performed.
-3. __Priority:__ Assign a priority level \(e.g., High, Medium, Low\) to the work order.
-4. __Due Date Delay__: This specifies how many days after the work order is created so that the task must be completed. It is not about how long the task will take, but rather when the deadline for completion is set relative to the work order's creation date. It accounts for the time before the work needs to be completed, providing a buffer for planning, preparation, or delays.
-5. __Expected Start Date:__ This is the planned date and time when the work order should commence. It sets a timeline for when the assigned maintenance personnel are expected to start the task.
+Custom fields of work orders appear in the form only if they have the option **Copy the values of this field on repeating Work Orders**. See [Work Orders settings](../../initial-setup-and-configuration/setting/features/work-orders.md#custom-fields).
 
-Important: Expected Start Date should be set before or on the due date.
+3. Click **Add** at the bottom of the form.
 
-1. __Estimated Duration in Hours:__ Here, you will indicate the anticipated amount of time the work order will take to complete.
+![Requires Signature, Tasks and the Add button](../../static/img/image273.png)
 
-The last 3 fields help in different aspects of maintenance scheduling and should be accurately filled to ensure effective planning and resource management.
+### Scheduled date or Completed on?
 
-For the __remaining fields \(Category, Location, Asset, Primary Worker, Team, Image, File and Task\) __to complete the work order setup, please refer to the " [Creating a Manual Work Order](../../workflows-management/work-order/managing-manual-work-orders/creating-a-manual-work-order.md)" chapter which provides comprehensive instructions for each section.
+| | **Scheduled date** | **Completed on** |
+|---|---|---|
+| When is the next work order created? | At a fixed date: Starts On + frequency, + frequency… | Frequency after the **completion** of the previous work order. |
+| If a work order is late | The next one is created anyway, at its date. | The next one waits: it is created only once the previous one is completed. |
+| Choose it for | Legal or calendar inspections (every January, every Monday). | Work that depends on the last intervention (every 3 months after the last oil change). |
+| Example | Every 2 weeks on Thursday, starting Dec 5: Dec 5, Dec 19, Jan 2… | Every 30 days: completed on March 10 → next on April 9. |
 
-__Illustration Examples:__
+## Example
 
-A facility coordinator needs to schedule a preventive maintenance check on a critical conveyor system that requires regular alignment checks.
+A coordinator schedules an alignment check on a conveyor:
 
-1. Work Order Creation: On June 1st, 2024, at 12:00 PM, the coordinator generates a new PM work order in the CMMS for the conveyor system.
-2. PM Task Frequency: This particular PM is scheduled to occur every 9 days as part of the ongoing maintenance strategy
-3. Due Date Delay: The coordinator assigns a "Due Date Delay" of 4 days. This means the work order is due on June 5th, 2024 at 12:00, allowing for some preparation time following the creation of the work order.
-4. Expected Start Date: To ensure that the maintenance is completed on time, the "Expected Start Date" is set for June 4th, 2024, at 08:00 AM. This date is chosen so that the maintenance team has time to address the task within the due date window.
-5. Estimated Duration: The job is estimated to take 2 hours, indicating the task was expected to be completed by 10:00 AM on June 4th, 2024.
-6. Pre\-order Notifications: the CMMS is programmed to send out pre\-order notifications 2 days before the "Expected Start Date." Therefore, the technician receives a reminder on June 2nd, 2024, about the preventive maintenance task scheduled for June 4th.
-7. __CMMS Actions:__
+| Setting | Value |
+|---|---|
+| Based on | Scheduled date |
+| Starts On | June 1, 2024, 12:00 |
+| Frequency | 9 Days |
+| Due Date delay | 4 |
+| Estimated Duration in Hours | 2 |
+| *Pre-work order notifications* (General settings) | 2 days |
 
-- June 1st, 2024, __12:00 PM__: The PM Work Order for the conveyor system is entered into the CMMS.
-- June 2nd, 2024, __08:00 AM__: The system sends out a notification to the assigned technician. This is 2 days ahead of the "Expected Start Date," providing ample time for the technician to prepare.
-- June 4th, 2024, __08:00 AM__: The technician is expected to start the preventive maintenance task.
-- June 4th, 2024, 10:00 AM: The task is expected to be complete after 2 hours of work.
-- June 5th, 2024 at __12:00 PM__: The due date for the work order, based on the set "Due Date Delay" of 4 days.
-- Passing June 5th, 2024 at 12:00 PM and Work Order is not yet set to “Complete”, the CMMS will consider  the task as “Overdue”
+What happens:
 
-In this scenario, the timeline allows for proper notification and a logical sequence of work order creation, start date, and due date. This helps ensure that maintenance tasks are planned and completed efficiently without overlapping notifications and work order generation.
+| Date | Event |
+|---|---|
+| May 30, 12:00 | The assigned technician and the administrators receive a reminder email: a work order is coming in 2 days. |
+| June 1, 12:00 | Atlas creates the work order. |
+| June 5, 12:00 | Due date (June 1 + 4 days). Not complete after this date, the work order is **overdue**. |
+| June 10, 12:00 | Atlas creates the next work order (June 1 + 9 days). |
 
-Importance for CMMS Users:
+The number of days of the reminder is set by an administrator in **Pre-work order notifications for scheduled ones**. See [General Settings](../../initial-setup-and-configuration/setting/general-settings.md#the-settings).
 
-As a CMMS user, when you input the preventive maintenance schedule into the system, it's crucial to provide comprehensive details. This ensures that each generated work order is accurate and actionable
+## Preventive maintenance details
 
-By following this process, you can effectively schedule preventive maintenance tasks within the Atlas CMMS. The system will automatically generate work orders based on the configured Schedule and Frequency, ensuring that maintenance activities are performed at the appropriate intervals. This proactive approach helps minimize unplanned downtime, extend asset lifespan, and maintain operational efficiency.
+Click a preventive maintenance in the list to open its panel.
 
-##### PM Permissions and Notifications
+![The panel of a preventive maintenance](../../static/img/image122.png)
 
-Once a preventive maintenance \(PM\) task has been created, it is crucial to ensure that the right people are notified and have the appropriate permissions to act on the task efficiently. This chapter will explain the various notifications and permissions associated with PM tasks, as well as the reasoning behind them.
+| Element | What it shows or does |
+|---|---|
+| Name and **Paused** | The name of the trigger. **Paused** appears when the schedule is stopped (see [Paused preventive maintenance](#paused-preventive-maintenance)). |
+| **Details** tab | **Trigger details** (Based on, Starts On, Frequency, for example *Every 2 weeks on Thursday*, Created By) and **Work Order details** (Title, Description, Priority, Due Date delay, Estimated Duration, Category, Asset, Assigned To…). |
+| **Recent Work Orders** tab | The work orders already created by this preventive maintenance. Click one to open it. |
+| **⋮** | **Copy** and **Trigger Work Order**. |
+| Pencil | Edits the preventive maintenance. |
+| Trash | Deletes the preventive maintenance. |
 
-![](../../static/img/image124.png)
+### The ⋮ menu
 
-###### Permissions:
+![The menu: Copy and Trigger Work Order](../../static/img/image274.png)
 
-The table outlines the permissions granted to different user roles for various actions related to PM tasks. These permissions are designed to maintain control, accountability, and security within the system.
+| Action | What it does |
+|---|---|
+| **Copy** | Opens the form filled in with this preventive maintenance, to create a similar one (another asset, another frequency…). |
+| **Trigger Work Order** | Creates a work order **now**, without waiting for the next date. Useful to do the maintenance earlier. |
 
-1. __PM Task Creation__: Roles such as Admin, Limited Admin, or Technician have the permission to create PM tasks, ensuring that only authorized personnel can initiate preventive maintenance activities.
-2. __Edit PM Task__: Technicians and Limited Technicians have the permission to edit PM tasks assigned to them, allowing them to update task details or make necessary adjustments.
-3. __Reschedule/Delete PM Task__: Only Admins and Limited Admins have the permission to reschedule or delete PM tasks, preventing accidental or unauthorized modifications.
-4. __Change Work Order Status__: Technicians and Limited Technicians have the permission to change the status of the associated work order, such as marking it as complete or on hold, reflecting the progress of the PM task.
-5. __Receive Assigned/Reassigned PM Work Order__: Technicians and Limited Technicians have the permission to receive and view PM work orders assigned or reassigned to them, ensuring they are aware of their maintenance responsibilities.
+## Edit a preventive maintenance
 
-###### Notifications:
+1. Open the preventive maintenance and click the **pencil**.
+2. The **Edit Work Order Trigger** form opens with the current values. Change the schedule (for example the frequency, or the days in **On**) or the work order template.
 
-Similar to work orders, notifications play a crucial role in keeping stakeholders informed about the status and progress of PM tasks. The table indicates that notifications are sent through various channels, such as web push notifications, mobile push notifications, and email notifications.
+![The Edit Work Order Trigger form: Frequency and On](../../static/img/image275.png)
 
-1. __PM Task Creation__: When a PM task is created, notifications are sent to the relevant parties, such as the Admin, Limited Admin, and the assigned Technician or Limited Technician. This ensures that everyone is aware of the new PM task and can take appropriate actions.
-2. __PM Task Assignment/Reassignment__: When a PM task is assigned or reassigned to a technician or team, notifications are sent to the assignee\(s\) and other relevant parties. This helps seamless PM Work Order handover between technicians and Team.
-3. __PM Task Updates__: As the PM task progresses, notifications are sent to keep stakeholders updated on any changes in status, comments, or resource assignments. This transparency helps maintain accountability and facilitates effective communication.
+3. Click **Save**.
 
-Notifications are essential for maintaining a smooth workflow and ensuring that PM tasks are addressed promptly. They help minimize delays, miscommunications, and potential bottlenecks in the preventive maintenance process.
+![The Tasks line and the Save button](../../static/img/image276.png)
 
-The forms of notifications for PM tasks are similar to those described in the chapter on Work Order Permissions and Notifications, including web push notifications, mobile push notifications, bell notifications, and email notifications.
+The changes apply to the **next** work orders. The work orders already created are not changed: edit them one by one if needed (see [Editing and reassigning a work order](../work-order/managing-manual-work-orders/editing-work-orders/reassign-work-order.md)).
 
-##### Viewing a PM Work Orders
+## Paused preventive maintenance
 
-Users can also view PM Work Orders Scheduling from the main menu under “Work Orders” Refer to:  “[Viewing Work Orders](../../workflows-management/work-order/managing-manual-work-orders/viewing-work-orders.md)” and setting “[More Filters](../../workflows-management/work-order/managing-manual-work-orders/viewing-work-orders.md/#more-filters)” for more fine-tuning.
+Atlas **pauses** a preventive maintenance automatically when its **last 5 work orders** were all left untouched (nobody changed their status or worked on them). This avoids filling the list with work orders that nobody handles. **Paused** then appears under its name, and no more work orders are created.
 
-By understanding the permissions and notifications associated with PM tasks, users of different roles within Atlas CMMS can effectively collaborate to ensure that preventive maintenance activities are executed efficiently and effectively, contributing to improved asset reliability and operational performance.
+**To restart it:** open it, click the **pencil**, check the settings, and click **Save**. Saving reactivates the schedule.
 
-##### <a id="_Hlk164214364"></a>Editing a PM
+A preventive maintenance also stops after its **Ends On** date.
 
-###### Editing a PM Trigger
+## Work orders created by a preventive maintenance
 
-Users with Admin or Limited Admin profiles have the capability to modify the details of a PM task. This is done by navigating to "Preventive Maintenance" in the Main Menu, selecting the desired PM task, and then clicking on the edit icon represented by a pencil. In this section, both the Work Order \(WO\) Trigger settings and the associated PM Work Order details can be updated.
+The work orders created by a preventive maintenance are normal work orders: carry them out, print or archive them as described in [Managing Manual Work Orders](../work-order/managing-manual-work-orders/readme.md).
 
-###### Editing a PM Work Order
+- In the list of work orders, filter them with **More Filters** › **Type** › **Preventive**. See [More Filters](../work-order/managing-manual-work-orders/viewing-work-orders.md#more-filters).
+- The next occurrences also appear in the [Calendar View](../work-order/managing-manual-work-orders/viewing-work-orders.md#calendar-view).
+- When such a work order is completed and the PM is based on **Completed on**, Atlas schedules the next one.
 
-For By clicking on a PM task, the user will be presented by the specific PM task view
+## Permissions and notifications
 
-Refer to [Editing Work Order](../../workflows-management/work-order/managing-manual-work-orders/editing-work-orders/using-timer-effectively.md) Chapter.
+**Permissions.** Creating, editing and deleting preventive maintenances depends on the user's **role** (see [Roles](../../initial-setup-and-configuration/setting/roles-setting.md)). The work orders created follow the rules of work orders: see [Work Order Permissions and Notifications](../work-order/managing-manual-work-orders/work-order-permissions-and-notifications.md).
 
-##### Printing and Archiving a PM Work Order
+**Notifications.** The assigned users are notified:
 
-Refer to Printing and Archiving [Work](../../workflows-management/work-order/managing-manual-work-orders/printing-and-archiving-a-work-order.md) Order Chapter.
+- a few days **before** each work order, by email, if **Pre-work order notifications for scheduled ones** is set (see [Example](#example)). The administrators (users who can view the **Settings**) receive this reminder too;
+- when each work order is **created**, like for any new work order (in the app, on mobile and by email).
+
+!!!info Availability
+Preventive maintenance requires a plan that includes it.
+!!!

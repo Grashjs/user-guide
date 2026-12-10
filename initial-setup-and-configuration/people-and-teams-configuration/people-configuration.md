@@ -1,40 +1,84 @@
 ---
-
 label: People Configuration
 order: 1
 ---
-Understanding how to properly configure user roles, permissions, and access levels is crucial for ensuring the secure and efficient operation of such systems.
 
-Here are the steps to configure people and teams in the CMMS application:
+# People
 
-![](../../static/img/image42.png)
+The **People** page lists all the users of your company. From there, an administrator invites new users, changes their role, hourly rate and working hours, and disables the users who no longer work with the company.
 
-1. Access the "People & Teams" section from the main navigation menu and Click People.
-2. This will display the current company team members with columns showing their name, email, phone, job title, role, hourly rate, and last login details
+**To open it:** in the side menu, click **People & Teams**, then **People**.
 
-![](../../static/img/image43.png)
+![People & Teams in the side menu](../../static/img/image42.png)
 
-1. To add new team members, click the blue "\+ People" button located at the top right corner of the screen.
-2. This will open a new window or interface to "Invite Users" .
+## The list of users
 
-![](../../static/img/image44.jpeg)
+![The People page](../../static/img/image43.png)
 
-1. In the "Invite Users" window, select the appropriate user role from the list by checking the corresponding checkbox. The roles include Admin, Limited Admin, Technician, Limited Technician, Viewer, and others configured Roles as per previous chapter “Customized Roles”
-2. After selecting the role, enter the email address of the person you want to invite in the provided field.
-3. Click the "Invite" button to send the invitation.
+| Column | What it shows |
+|---|---|
+| **Name** | First and last name |
+| **Email address** | The address used to sign in |
+| **Phone** | Phone number |
+| **Job Title** | The user's job, for example *Technician* or *Engineer* |
+| **Role** | The role, which defines what the user can see and do. See [User Roles And Benefits](../../getting-started/user-roles-and-benefits.md). |
+| **Hourly Rate** | The cost of one hour of work. It is used to calculate labor costs in work orders. |
+| **Scheduled** | **Yes** if working hours have been set for the user, otherwise **No** |
+| **Last Login** | The date and time of the last sign-in |
+| **Actions** | **Edit** (pencil) and **Working hours** (clock) |
 
-The invited user will receive a subscription email or invitation to join the team/organization on the platform. Once the invited user completes his configuration steps by following the instructions in the chapter Case 1: Company Already Using ATLAS CMMS, their account will be properly set up within the application. They can then log in using their new credentials and start using the platform based on the role/permissions granted by the admin who sent the invitation.
+Use the **Search** field to find a user by name. The **Enabled Only** switch hides the disabled users; turn it off to see them too.
 
-Some additional notes:
+Click a user's line to open the **User Details** panel, with two tabs: **Overview** (the user's information) and **Activity**.
 
-1. You can add up to 20 users with same role at a time by pressing 'Tab' or 'Enter' after each email entry. Any duplicate or already registered emails will be automatically removed during the registration process.
-2. The admin has the ability to modify information related to other users within the system. By accessing the "Edit" under “Action”, the admin can update the user Hourly rate and role assignment.
+![The User Details panel](../../static/img/image227.png)
 
-![](../../static/img/image45.png)           ![](../../static/img/image46.png)
+## Invite users
 
-1. As an admin, you have the ability to delete users from the system. This might be necessary if a user is no longer part of the maintenance team or has left the organization. For example, if a technician resigns, you can remove his user account from the CMMS.
-2. However, if you need to recreate a user account with the same email address that was previously deleted, you cannot do so directly. In this case, you will need to contact the Atlas CMMS support team to unblock the situation and allow the email address to be reused.
+1. Click **+ People**. The **Invite Users** window opens.
+2. Under **Select user role**, choose the role of the new users. A short description under each role explains what it can do.
+3. In **Enter email address**, type the email address of a user, then press **Tab** or **Enter**. Repeat for each user: you can invite up to **20 users** at a time, all with the same role.
+4. Click **Invite**.
 
-By following these steps, you can efficiently manage the people and teams within your CMMS application, ensuring that only authorized personnel have access to the system and their roles are properly assigned.
+![The Invite Users window: choosing the role](../../static/img/image44.png)
 
-A well\-designed user management system allows organizations to control who can access sensitive data and perform critical functions within the application. By assigning appropriate roles and permissions, companies can maintain data integrity, comply with regulatory requirements, and prevent unauthorized actions that could lead to costly errors or security breaches.
+![The Invite Users window: entering the email addresses](../../static/img/image45.png)
+
+Duplicate addresses and addresses already registered in Atlas are removed automatically.
+
+Each user receives an email titled **Invitation to use Atlas CMMS**, with a **Join Company** button. They click it, create their account, then sign in. See [Company already using Atlas CMMS](../../getting-started/subscription-process/company-already-using-atlas-cmms.md).
+
+![The invitation email](../../static/img/image46.png)
+
+### Pending invitations
+
+When invitations sent during the last week have not been accepted yet, a banner at the top of the list shows them. Click **Resend invitations** to send the emails again.
+
+!!!info Installations without email
+On some self-hosted installations, Atlas doesn't send emails. In that case, the **Invite Users** window lets the administrator **create the account directly**, with a password, and give the sign-in details to the user.
+!!!
+
+## Edit a user
+
+Click the **pencil** icon on the user's line. In the **Edit user** window, you can change the user's details, **Role** and **Hourly Rate**, then click **Save**.
+
+!!!tip Hourly rate and labor costs
+When a user logs time on a work order, Atlas multiplies the time by their **Hourly Rate** to calculate the labor cost. Set an hourly rate for every technician if you want reliable costs. See [Work Orders settings](../setting/features/work-orders.md#preferences).
+!!!
+
+## Set working hours
+
+Click the **clock** icon on the user's line. In the **Customize Shift** window, choose the days the user works and how many hours per day:
+
+- **Default Schedule**: the same hours every week;
+- **Custom Capacity by Week**: different hours for specific weeks.
+
+The total weekly capacity is shown at the bottom. Click **Save**: the **Scheduled** column then shows **Yes**.
+
+Working hours are used by the **Workload** view of work orders, to compare each technician's planned work with their available time.
+
+## Disable a user
+
+When a user leaves the company, **disable** them instead of deleting them: they can no longer sign in, but their history (work orders, comments, time logged) is kept. Atlas asks you to confirm and shows *User disabled successfully*.
+
+Disabled users are hidden by the **Enabled Only** switch. You can **enable** them again at any time.

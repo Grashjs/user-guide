@@ -1,18 +1,26 @@
 ---
-
-label: Viewing Specific Request Status And Feedback
+label: Viewing Request Status And Feedback
 order: 4
 ---
-To view the status of an approved request or the feedback for a rejected request, the Requester can navigate to the Work Requests list, locate the specific request, and open its details.
 
-After a work request has been responded to by an Admin or Limited Admin, the Requester's role changes from editing to viewing the status and any relevant feedback:
+# Following a request after the decision
 
-1. __Approved Requests__:
+## Approved request
 
-If the work request is approved and a work order is assigned, the Requester can view the advanced status of the related work order. This allows them to track the progress of the maintenance task and stay informed about its completion.
+When a request is approved:
 
-1. __Rejected Requests__: If the work request is rejected by an Admin or Limited Admin, the Requester will get a notification and be able to see the feedback provided for the rejection. This feedback offers insights into why the request was not approved and helps the Requester understand the decision\-making process.
+- the requester receives a notification and an email *request approved*;
+- in the list of requests, its status is **Approved**;
+- clicking it opens the **work order** created from it: the requester can follow its progress (status, comments).
 
-![](../../static/img/image139.png) ![](../../static/img/image140.png)
+If **Enable work order updates for Requesters** is on (see [Requests settings](../../initial-setup-and-configuration/setting/features/requests.md#preferences)), the requester is also notified **each time the status of the work order changes** (In Progress, On Hold, Complete…). They receive these emails if **Email Updates for Requested Work Orders** is on in their [profile](../../getting-started/subscription-process/company-already-using-atlas-cmms.md#notifications-settings).
 
-By allowing Requesters to edit pending work requests, the Atlas CMMS ensures that maintenance needs can be accurately communicated and refined before they are reviewed by Admins or Limited Admins. This collaborative approach enhances the efficiency and effectiveness of the maintenance management process.Once a work request has been responded to, the Requester's role transitions to monitoring the progress of approved requests and understanding the reasons behind rejected requests. This transparency keeps Requesters informed and engaged throughout the maintenance lifecycle.
+## Rejected request
+
+When a request is rejected, the requester receives a notification and an email.
+
+![The notification of a rejected request](../../static/img/image139.png)
+
+In the list, the request is **Rejected**. Open it to read the **Feedback**: the reason of the rejection. The panel shows *Cancelled* under the title.
+
+![A rejected request with its feedback](../../static/img/image140.png)

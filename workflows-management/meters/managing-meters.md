@@ -1,256 +1,166 @@
 ---
-
 label: Managing Meters
 order: 1
 ---
-##### Accessing Meters
 
-To access the Meters module within Atlas, users simply need to navigate to the dedicated "Meters" section from the main menu.
+# Managing meters
 
-![](../../static/img/image125.png)
+**Path:** left sidebar › **Meters**
 
-##### Viewing Meters
+## Accessing Meters
 
-###### General View
+In the left sidebar, click **Meters**.
 
-![](../../static/img/image126.png)
+![The Meters entry in the left sidebar](../../static/img/image125.png)
 
-When a user clicks on the "Meters" section within the Atlas CMMS, they are presented with a comprehensive view that displays a list of meter records associated with various assets. The interface showcases key information in a tabular format, which includes the following columns:
+## The list of meters
 
-- __Name__: This column lists the names of the meters, which typically describe the type of reading or measurement the meter is tracking.
-- __Next Reading Due__: Indicates the scheduled date and time for the next meter reading to be taken. Meter with Past due reading will be highlighted with Red “Past Due” instead of Next reading view date, the responsible user need to make the reading.
-- __Unit of Measure__: Shows the unit in which the meter reading is measured.
-- __Last Reading__: Provides the date and time of the most recent meter reading entry, allowing users to see when the last data was captured.
-- __Location__: Specifies where the meter is located within the facility, aiding in quick identification and access for maintenance personnel.
-- __Asset__: Identifies the specific asset that the meter is associated with.
-- __Created By__: Displays the user who created the meter record.
-- __Date Created__: Indicates when the meter was initially set up in the system, giving users context for the lifespan and historical data of the meter.
+![The Meters page](../../static/img/image126.png)
 
-The interface also highlights meters with readings that are due or past due, alerting users to take immediate action.
+| Element | What it does |
+|---|---|
+| **Search** | Searches the meters by the text you type. |
+| **⋮** (three dots) | **Export** (a CSV file of your meters) and **Import**. |
+| **+ Meter** | Creates a meter. See [Create a meter](#create-a-meter). |
+| **▾** (arrow next to + Meter) | **Import from a spreadsheet or CSV**. The import works like the [import of assets](../../assets-management/adding-new-asset/importing-from-a-template.md). |
 
-###### Meter Specific View
+The table shows, for each meter:
 
-The user can know more details about the a Meter clicking the specific row:
+| Column | Meaning |
+|---|---|
+| **Name** | Name of the meter, for example *Generator Hours*. |
+| **Next Reading Due** | Date of the next reading. A red **PAST DUE** tag means a reading can be entered now: the meter has no reading yet, or the reading date has come. |
+| **Unit of Measurement** | Unit of the readings, for example *hours* or *km*. |
+| **Last Reading** | Date of the last reading. |
+| **Location**, **Asset** | Where the meter is and the asset it measures. |
+| **Created By**, **Date Created** | Who created the meter and when. |
 
-![](../../static/img/image127.png)
+Click a meter to open it. See [Meter details](#meter-details).
 
-users will see several fields that provide important information about the meter and its management:
+## Create a meter
 
-- __Reading__: In this field, users can enter the meter's reading value. To update it, tap on the meter value and click the "Add Reading" button.
-- __Meter Details__: This section includes several descriptive fields:
-    - __Location Name__: Indicates where the meter is physically located within the facility.
-    - __Asset Name__: Identifies the specific asset that the meter is monitoring.
-    - __Category__: Indicate the Meter category. Refer to “[Meter Categories](../../initial-setup-and-configuration/configurations/categories-configuration.md/#meter-categories)”
-    - __Reading Frequency__: Shows how often readings should be taken \(e.g., every 1 day\).
+1. Click **+ Meter** (top right).
+2. Fill in the **Add Meter** form.
 
-The frequency of reading determines the frequency of associated work order submissions.
+![The Add Meter form](../../static/img/image129.png)
 
--
-    - __Assigned To__: Lists the technician or team responsible for taking the meter readings.
-- __Work Order Triggers__: Here, users can see a list of work orders that are automatically generated when readings satisfy the conditions set for the Meter.
-- __History__:
+| Field | Description |
+|---|---|
+| **Name** * | Name of the meter. Say what it measures and on what, for example *Pump 3 Flow* or *Boiler Temperature*. |
+| **Unit** * | Unit of the readings: *hours*, *km*, *liters*, *°C*, *bar*, *kWh*, *cycles*… |
+| **Update Frequency** * | Every how many **days** a reading must be taken. For example *4*: one reading every 4 days. |
+| **Category** | Category of the meter. See [Meter Categories](../../initial-setup-and-configuration/configurations/categories-configuration.md#meter-categories). |
+| **Image** | A picture of the meter, to find it easily. |
+| **Location** | Where the meter is installed. |
+| **Asset** * | The asset the meter measures. Required. |
+| **Workers** | The users who take the readings. They receive a notification when the meter is assigned to them, and when a trigger creates a work order. |
 
-![](../../static/img/image128.png)
+3. Click **Add**.
 
-When users click on the "History" tab, a log of all the past readings for the meter will be displayed. This historical data is essential for tracking trends over time and can help in identifying any anomalies or changes in the asset's performance. Each entry in the history log typically includes:
+A new meter shows **PAST DUE** until its first reading.
 
-- The recorded value of the meter at the time of the reading.
-- The date and time when the reading was taken.
+## Meter details
 
-This historical information is crucial for maintenance and facility managers to analyze the performance and condition of their assets, and to make informed decisions based on actual usage and wear data.
+Click a meter in the list to open its panel.
 
-##### <a id="_Setting_up_a"></a>Setting up a meter
+![The panel of a meter](../../static/img/image127.png)
 
-To set up a meter in Atlas CMMS:
+| Element | What it shows or does |
+|---|---|
+| **Details** / **History** | The meter information, or the list of all its readings. See [History of readings](#history-of-readings). |
+| Date range (for example *Dec 02, 2026 to Dec 09, 2026*) | Period of the chart of readings shown below. Click it to change the period. *No data* means no reading in this period. |
+| **Reading** and **Add Reading** | Enter a new reading. See [Enter a reading](#enter-a-reading). |
+| **Meter details** | **Asset name**, **Reading Frequency** (for example *Every 4 days*), **Category**, and the location and assigned workers when filled in. |
+| **Work Order Triggers** and **+ Add Trigger** | The rules that create work orders from the readings. See [Create a work order trigger](#create-a-work-order-trigger). |
+| Pencil / copy / trash icons | Edit, copy or delete the meter. |
 
-- Navigate to the Meters module and click "\+ Meter"
+## Enter a reading
 
-![](../../static/img/image129.png)
+1. Open the meter.
+2. In **Reading**, type the value read on the counter, for example *1250*.
+3. Click **Add Reading**.
 
-Here is a user guide for creating a new meter using the "Add Meter" form in AtlasCMMS:
+The reading is saved with the date and the user who entered it. It also appears in the **Meters** tab of the asset (see [Asset Details](../../assets-management/asset-details.md#meters-tab)).
 
-__Name:__ Enter a unique and descriptive name for the meter you are adding. This could indicate the type of measurement \(e.g. "Boiler Temperature Meter"\), the asset it is associated with \(e.g. "Pump 3 Flow Meter"\), or its location \(e.g. "East Wing Air Particle Meter"\).
+!!!warning One reading per period
+You cannot enter a new reading before the end of the **Update Frequency**. For example, with a frequency of 4 days and a last reading on Monday, the next reading is possible from Friday. Before that, Atlas refuses the reading with *The update frequency has not been respected*.
+!!!
 
-__Unit__: Specify the unit of measurement that this meter will record readings in. Common units include:
+The next reading date is the date of the last reading plus the **Update Frequency**. For example: last reading on January 1, frequency 30 days → next reading due on January 31.
 
-- Length/Distance: feet, meters, miles, etc.
-- Volume: gallons, liters, cubic feet
-- Weight: pounds, kilograms, tons
-- Temperature: Fahrenheit, Celsius
-- Pressure: PSI, bar, Pascals
-- Power: kilowatts, horsepower
-- Speed: RPM, MPH
+### History of readings
 
-__Update Frequency__: Set how often you want to capture readings from this meter. This can be:
+Click the **History** tab to see all the readings of the meter: value, date and author. You can **edit** a reading (to correct a typo) or **delete** it.
 
-- Time\-based: Every hour, day, week, month, etc.
-- Usage\-based: Every X miles, hours, cycles, etc.
-- Meter reading based: Whenever the value increases by X
+## Create a work order trigger
 
-__Category:__ If applicable, select a category that this meter belongs to for easier organization and filtering. Refer to “[Meter Categories](../../initial-setup-and-configuration/configurations/categories-configuration.md/#meter-categories)”
+A trigger creates a work order **automatically** when a reading is above or below a value. For example: when *Generator Hours* is greater than *250*, create a *Generator oil change* work order.
 
-Optionally, you can upload a photo or document related to this meter by dragging the file into the box or clicking to browse files.
+1. Open the meter and click **+ Add Trigger** (under **Work Order Triggers**).
+2. Fill in the **Add Work Order Trigger** form.
 
-__Location:__ Choose the physical location where this meter is installed from the dropdown list of locations in your facility.
+![The Add Work Order Trigger form: Trigger Name, condition and value, work order](../../static/img/image131.png)
 
-__Asset:__ Select the specific asset, equipment or machine that this meter is associated with and measuring.
+| Field | Description |
+|---|---|
+| **Trigger Name** * | Name of the rule, for example *Oil change at 250 h*. |
+| **When Meter Reading is** * | **Greater than** or **Lower than**. |
+| **Value** * | The threshold, in the unit of the meter (here *hours*). |
+| **Work Order Configuration** | The work order to create: **Title** *, Description, Location, **Asset** *, Priority, Due Date, Expected start date, Estimated Duration, Category, Primary Worker, Team, Image, Files. These fields work like in a [manual work order](../work-order/managing-manual-work-orders/creating-a-manual-work-order.md#fill-in-the-form). |
 
-__Workers:__ Assign one or more workers/technicians who will be responsible for taking readings from this meter.
+3. Click **Add** at the bottom of the form.
 
-Once all applicable fields are filled out, click "Add" to create the new meter in Atlas CMMS. The meter will now be available for capturing readings, setting up preventive maintenance schedules, and monitoring asset conditions.
+![The Add button of the trigger form](../../static/img/image279.png)
 
-##### <a id="_Creating__a"></a>Creating a Meter triggered Work Order
+The trigger appears under **Work Order Triggers**. You can add several triggers to the same meter (for example one at *Greater than 250* and one at *Lower than 10*).
 
-To create a meter\-triggered work order, you first need to ensure that the relevant meter is properly configured in your CMMS. If the meter has not been set up yet, follow the steps outlined in the "[Setting up a meter](#setting-up-a-meter)" section to create and configure the meter. Once the meter is in place, you can proceed with creating the meter\-triggered work order using these steps:
+### What happens when a reading meets the condition
 
-1. Navigate to the "Meters" section and open the details view for the specific meter you want to set up a trigger for.
-2. In the meter details view, tap the "\+ Trigger" button.
+When a reading is entered and meets the condition of a trigger (for example a reading of *260* with *Greater than 250*):
 
-![](../../static/img/image130.png)
+1. Atlas **creates the work order** described in the trigger.
+2. The **workers** of the meter receive a notification, and the people assigned to the work order are notified like for any new work order.
 
-1. This will open the "Edit Work Order Trigger" form. Here you can configure the trigger condition:
+!!!info Every matching reading creates a work order
+The check is done at **each reading**. If the next reading is still above the threshold, Atlas creates **another** work order. After the maintenance, reset the counter if possible, or edit the trigger value (for example from 250 to 500).
+!!!
 
-![](../../static/img/image131.png)
+### Edit or delete a trigger
 
--
-    - enter a descriptive "__Trigger Name__" for this trigger condition.
-    - Under "__When Meter Reading is__", select the appropriate operator from the dropdown \- either "Greater than" or "Lower than". This sets the condition for evaluating the meter reading value.
-    - Enter the meter reading value that will trigger the work order generation
+Under **Work Order Triggers**, use the pencil next to a trigger to open **Edit Work Order Trigger**, change it and click **Save**. Use the trash icon to delete it.
 
-1. Next, set up the details for the triggered work order under "Work Order Configuration":
-2. For Work Order Configuration options like work order Title, Description, Priority,  work order type, assigning technicians, adding tasks/operations etc., you can Refer to [Editing Work Order](../../workflows-management/work-order/managing-manual-work-orders/editing-work-orders/using-timer-effectively.md) section as those settings are common across manually created and meter\-triggered work orders.
-3. Once all the fields are populated, save the trigger. The system will now monitor the specified meter and automatically generate a new work order with the provided details whenever the meter reading condition is satisfied.
-4. Optionally, you can associate other triggered work order with same meter by adding more than one Triggered Work Order.
+## Edit a meter
 
-The Atlas CMMS will now monitor the specified meter readings. When the trigger condition is met \(e.g. energy consumption exceeds the set threshold\), the system will automatically generate a new work order based on the configuration you provided.
+1. Open the meter and click the **pencil**.
+2. The **Edit Meter** form opens with the same fields as the creation form. Change what you need, for example the **Update Frequency**.
+3. Click **Save**.
 
-##### Meter’s Permissions and Notifications
+![The Edit Meter form](../../static/img/image134.png)
 
-Effective management of meters within a CMMS requires a well\-defined system of permissions and notifications to ensure proper control, accountability, and communication among various user roles. This chapter will explain the various permissions and notifications associated with meter\-related workflows.
+Users newly added in **Workers** receive a notification.
 
-![](../../static/img/image132.png)
+## Copy a meter
 
-###### <a id="_Permissions_1"></a>Permissions
+Use it to create the same meter on another asset (for example *Hours* on each generator).
 
-The matrix outlines the permissions granted to different user roles for various actions related to meters. These permissions are designed to maintain control, accountability, and security within the system.
+1. Open the meter and click the **copy** icon.
+2. A **Copy Meter** form opens, filled in with the information of the original meter.
+3. Change the **Name** and the **Asset**, then click **Add**.
 
-1. __Create a Meter__: Roles such as Admin, Limited Admin, and Technician have the permission to create new meters, ensuring that only authorized personnel can set up meter tracking for assets.
-2. __Update Meter Reading__: Technicians and Limited Technicians have the permission to update meter readings, allowing them to input the latest measurements for the assets they are responsible for.
-3. __Edit PM Trigger__: Only Admins and Limited Admins have the permission to edit PM triggers associated with meters, preventing unauthorized modifications to the conditions that generate preventive maintenance work orders.
-4. __Edit Meter: Assign to Technicians or Teams__: Admins, Limited Admins, and Technicians have the permission to assign meters to specific technicians or teams, ensuring clear accountability for meter reading responsibilities.
-5. __Edit Meter: Delete Meter__: Only Admins and Limited Admins have the permission to delete meters, preventing accidental or unauthorized removal of meter data.
-6. __Edit Meter: Edit Generated Work Order Status__: Technicians and Limited Technicians have the permission to edit the status of work orders generated by meter triggers, reflecting the progress of maintenance tasks.
-7. __Receive Assigned/Reassigned Triggered Work Order__: Technicians and Limited Technicians have the permission to receive and view work orders assigned or reassigned to them based on meter triggers, ensuring they are aware of their maintenance responsibilities.
-8. __View Assigned/Reassigned Triggered Work Order Details and Status__: Technicians and Limited Technicians have the permission to view the details and status of work orders assigned or reassigned to them based on meter triggers, enabling them to track and manage their maintenance tasks effectively.
+![The Copy Meter form](../../static/img/image278.png)
 
-###### Notifications
+## Delete a meter
 
-Similar to preventive maintenance tasks, notifications play a crucial role in keeping stakeholders informed about the status and progress of meter\-related activities. The matrix indicates that notifications are sent through various channels, such as web push notifications, mobile push notifications, and email notifications.
+Open the meter, click the **trash** icon and confirm.
 
-1. __Meter Creation__: When a new meter is created, notifications are sent to the relevant parties, such as the Admin, Limited Admin, and the assigned Technician or Limited Technician. This ensures that everyone is aware of the new meter and can take appropriate actions.
-2. __Meter Reading Updates__: When a meter reading is updated, notifications are sent to the assigned Technician or Limited Technician, as well as other relevant parties. This helps maintain accountability and facilitates effective communication regarding asset usage and maintenance needs.
-3. __Work Order Generation from Meter Triggers__: When a work order is generated based on a meter trigger condition, notifications are sent to the assigned Technician or Limited Technician, as well as other relevant parties. This ensures that maintenance tasks are addressed promptly and potential issues are not overlooked.
-4. __Work Order Status Updates__: As the status of a work order generated by a meter trigger changes, notifications are sent to keep stakeholders updated. This transparency helps maintain accountability and facilitates effective communication regarding the progress of maintenance tasks.
+## Work orders created by meters
 
-Notifications are essential for maintaining a smooth workflow and ensuring that meter\-related activities are addressed promptly. They help minimize delays, miscommunications, and potential bottlenecks in the asset maintenance process.The forms of notifications for meter\-related activities are similar to those described in the chapter on [Work Order Permissions](../../workflows-management/work-order/managing-manual-work-orders/work-order-permissions-and-notifications.md) and Notifications, including web push notifications, mobile push notifications, bell notifications, and email notifications.
+The work orders created by triggers are normal work orders: find them in **Work Orders**, and carry them out as described in [Managing Manual Work Orders](../work-order/managing-manual-work-orders/readme.md).
 
-By understanding the permissions and notifications associated with Meters, users of different roles within Atlas CMMS can effectively collaborate to ensure that meters based maintenance activities are executed efficiently and effectively.
+## Permissions
 
-##### Viewing Meter Triggered Work Orders
+Creating, editing and deleting meters, and entering readings, depend on the user's **role**. See [Roles](../../initial-setup-and-configuration/setting/roles-setting.md).
 
-Users can also view Meter Triggered Work Orders from the main menu under “Work Orders” Refer to:  “Viewing Work Orders” and setting “More Filters” for more finetuning.
-
-##### Editing a Meter
-
-###### Reading \(Recording\) Meter Readings
-
-Meters Reading after Meters Creation
-
-Once a meter has been created and configured in your CMMS following the steps outlined in the "Setting up a meter" section, it is ready to start tracking readings. However, there are a few key things that happen upon meter creation:
-
-__Initial Meter Status__
-
-Immediately after a new meter is added to the system, it will automatically have a status of "Past Due". This indicates that the meter is awaiting its first reading to establish a baseline and schedule future readings.
-
-__Notification to Assigned Worker__
-
-When the meter is created, the CMMS sends out a notification to the worker who has been assigned responsibility for that meter \(as specified during meter configuration\). This notification, delivered via the methods set up in the system \(e.g. email, mobile push notification\), alerts the worker that a new meter has been added and prompts them to perform the initial reading.
-
-See the "Notifications" section for more details on how these alerts are configured and delivered.
-
-__Performing the First Reading__
-
-Upon receiving the notification, the assigned worker should record the first meter reading in the CMMS. This can be done in two ways:
-
-1. Directly from the push notification:
-
-![](../../static/img/image133.png)
-
--
-    - Locate the meter in the push notification list and click on it to open the meter detail page.
-    - Click on "Enter Reading".
-    - Input the current meter value and timestamp.
-    - Save the reading.
-
-1. From the Meters List:
-    - If the meter reading due date has arrived, the meter will be highlighted in red with a status of "Past Due".
-    - Locate the meter in the meter list and click on it to open the meter detail page.
-    - Click on "Enter Reading" in the Reading tab.
-    - Input the current meter value and timestamp.
-    - Save the reading.
-
-Periodic Meters Reading
-
-After 1st reading, For next Periodic meters reading, User will have to consult Meter Menu to know what is past due to make a new reading, and what are next reading.
-
-For periodic meters, the next reading date and time will be automatically calculated by the system based on the last reading date and the defined reading frequency. Specifically, the next reading due will be exactly the last reading date plus the reading frequency \(in days\).For example:
-
-- If the last reading was taken on January 1 at 9:00 AM
-- And the reading frequency is set to every 30 days
-- Then the next reading will be due on January 31 at 9:00 AM
-
-The system calculates this next due date and time to maintain the regular cadence of readings based on the meter's configured frequency.
-
-###### Editing a Meter details
-
-![](../../static/img/image134.png)
-
-To edit the details of an existing meter, tap on the meter name from the main meter list. This will open the meter details view.In the meter details view , you will see fields displaying the current meter information such as:
-
-- Last Reading
-- Location Name
-- Asset Name
-- Reading Frequency
-- Assigned Technician
-- Work Order Triggers
-
-To modify these details, tap the pencil icon in the top right corner. This will allow you to edit the following fields:
-
-__Name__: Update the descriptive name for the meter.
-
-__Unit__: Change the unit of measurement the meter records \(e.g. kWh, gallons\).
-
-__Reading Frequency__: Modify how often readings should be taken \(e.g. daily, weekly\).
-
-__Category__: Assign the meter to a different category for organization.
-
-__Image Upload__: Replace or add an image associated with the meter.
-
-__Location__: Change the physical location the meter is installed at.__Asset__: Reassign the meter to a different asset it is monitoring.
-
-__Assigned To__: Modify the technician or team responsible for taking readings.Once you have made the desired changes, tap "Save" to update the meter details.
-
-###### Editing a Meter Trigger
-
-![](../../static/img/image135.png)
-
-To edit an existing trigger, tap the pencil icon next to the trigger Name. This will open the "Edit Work Order Trigger" and follow the same process of “[Creating a Meter triggered Work Order](#creating-a-meter-triggered-work-order)” to Edit existing Work Order triggers.
-
-After updating the trigger condition and work order configuration, tap "Save" to apply the new trigger rules. User can also delete an existing trigger by tapping the trash can icon next to it.\( refer to  [Permissions](#permissions) chapter\)
-
-By editing meters, meter details, and work order triggers, you can customize how Atlas CMMS monitors your critical assets and automates maintenance based on actual equipment usage and conditions.
-
-###### Printing and Archiving a Meter triggered Work Order
-
-Refer to Printing and Archiving [Work](../../workflows-management/work-order/managing-manual-work-orders/printing-and-archiving-a-work-order.md) Order Chapter.
-
+!!!info Availability
+Meters require a plan that includes them.
+!!!

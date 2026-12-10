@@ -1,9 +1,21 @@
 ---
-
 label: Definition
 order: 1
 ---
-Meters in Atlas CMMS refer to counters or gauges that measure usage, consumption, or wear of an asset. They track a numeric value over time, such as hours of operation, pieces produced, miles driven, or fuel consumed. Meters serve two main purposes in the CMMS:
 
-1. Recording meter readings and maintaining a historical log of those readings over time. This allows for tracking asset utilization and performance.
-2. Setting up conditions based on meter readings that can automatically trigger preventive maintenance work orders when certain thresholds are reached. This enables usage\-based maintenance scheduling.
+# What is a meter?
+
+A **meter** is a counter or a gauge that measures the use, the consumption or the condition of an asset: hours of operation, kilometers, pieces produced, fuel used, temperature, pressure…
+
+A meter records a **number over time**: each time a technician reads the counter, they enter a **reading** in Atlas.
+
+Meters serve two purposes:
+
+| Purpose | Example |
+|---|---|
+| **Follow the use and the condition** of an asset with a history of readings. | The *Generator Hours* of *GEN-001* rise by about 40 hours per week. |
+| **Create work orders automatically** when a reading crosses a threshold. This is **condition-based maintenance**. | When *Truck Mileage* is greater than 15,000 km, Atlas creates an *Oil change* work order. |
+
+Condition-based maintenance complements [periodic preventive maintenance](../preventive-maintenance-pm/definition.md): it follows the **real use** of the asset instead of the calendar.
+
+To manage meters, see [Managing Meters](managing-meters.md).

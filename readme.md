@@ -1,33 +1,76 @@
 ---
 icon: home
-#tags: [guide]
 label: Introduction
 title: User Guide
 ---
 
 ![](static/img/banner.png)
 
-## Introduction
+**Atlas CMMS** helps maintenance teams track their equipment, plan and assign work, manage spare parts and measure performance, all in one place.
 
-Welcome to ATLAS CMMS\! This user guide will walk you through everything you need to know to effectively use ATLAS to manage your assets, maintenance, and reliability.
+## What is Atlas CMMS?
 
-ATLAS CMMS enables organizations to achieve maintenance excellence by providing a centralized system to track equipment, schedule and assign work, manage inventory, and analyze asset performance. By digitizing maintenance processes and data, ATLAS empowers maintenance teams to work more efficiently and make data\-driven decisions.
+A **CMMS** (*Computerized Maintenance Management System*) is software that centralizes all maintenance information: equipment, interventions, spare parts and costs. Instead of spreadsheets, paper forms and phone calls, everything is recorded in one shared system that every team member can access.
 
-Whether you are an administrator setting up the system, a technician performing work in the field, or a manager analyzing reports, ATLAS provides the features and insights you need to optimize your maintenance operations. This guide is organized into chapters focused on the key user roles and common tasks within ATLAS:
+With Atlas CMMS, you can:
 
-- Getting Started: subscribing, initial setup, and user profiles
-- Admin Guide: configuring the system and master data
-- Technician Guide: managing work orders and preventive maintenance
-- Requester Guide: submitting and tracking work requests
-- Reporting and Analytics: generating insights to drive improvement
+- **Track** your assets and locations, organized in parent/child hierarchies
+- **Plan** work orders and preventive maintenance
+- **Manage** your spare parts inventory and its consumption
+- **Analyze** costs, delays and reliability through ready-to-use dashboards
+- **Collect** maintenance requests, even from people without an account, through a public request portal
+- **Connect** Atlas to your other tools with API keys and webhooks
 
-No matter your role, the goal of ATLAS is to make your maintenance job easier and more impactful. We'll highlight tips and best practices throughout to help you get the most value from the system. Let's get started on the journey to maintenance excellence together with ATLAS CMMS\!
+## Where to start
 
-## The Benefits of a CMMS Solution
-Leveraging the capabilities of a Computerized Maintenance Management System (CMMS) can significantly improve maintenance operations and reduce downtime for organizations. According to a report by Plant Engineering, companies that implement CMMS solutions can experience a 35% reduction in maintenance costs and a 28% increase in labor productivity.[1] Additionally, a study by Deloitte found that organizations using CMMS software can reduce equipment downtime by up to 20%.[2]
-The benefits of CMMS are substantial. A CMMS provides a centralized platform for managing work orders, scheduling preventive maintenance, tracking inventory, and analyzing asset performance data. This streamlined approach to maintenance management can lead to significant cost savings and increased operational efficiency.
-For example, a study by the Aberdeen Group revealed that best-in-class organizations using CMMS solutions achieved an average of 87% overall equipment effectiveness (OEE), compared to 77% for those not using CMMS.[3] This improvement in OEE translates directly into increased productivity and profitability.
-Furthermore, a report by Gartner estimates that companies can reduce their maintenance costs by up to 25% by implementing a CMMS solution and optimizing their maintenance processes.[4] This cost reduction can be attributed to factors such as reduced downtime, improved inventory management, and better resource allocation.
-In addition to cost savings and increased productivity, CMMS solutions also contribute to improved compliance and safety. A study by the Occupational Safety and Health Administration (OSHA) found that companies using CMMS software experienced a 9% reduction in workplace incidents and injuries.[5] This not only enhances worker safety but also helps organizations avoid costly fines and legal liabilities.
-Overall, the benefits of implementing a CMMS solution are well-documented and supported by numerous studies and reports. By leveraging the capabilities of a CMMS, organizations can streamline their maintenance operations, reduce downtime, cut costs, and improve compliance, ultimately leading to increased profitability and operational excellence.
-[1] Plant Engineering, [2] Deloitte, [3] Aberdeen Group, [4] Gartner, [5] Occupational Safety and Health Administration (OSHA).
+Choose the path that matches your role:
+
+||| :icon-gear: Administrator
+Set up your company, users, roles and categories before your team starts working.
+
+[!button variant="primary" text="Initial setup →"](/initial-setup-and-configuration/setting/general-settings.md)
+||| :icon-tools: Technician
+Create, execute and close work orders, and follow preventive maintenance tasks.
+
+[!button variant="primary" text="Work orders →"](/workflows-management/work-order/definition.md)
+|||
+
+||| :icon-comment: Requester
+Report a problem or a maintenance need, and follow its status. No account? Use the request portal shared by your company.
+
+[!button variant="primary" text="Requests →"](/workflows-management/work-requests/introduction.md)
+||| :icon-graph: Manager / Viewer
+Monitor costs and asset reliability, and balance your team's workload with the Workload view.
+
+[!button variant="primary" text="Statistics →"](/analytics/index.md)
+|||
+
+!!!tip Not sure which chapters concern you?
+The [Training Matrix](atlas-cmms-training-matrix.md) lists the recommended chapters for each user role.
+!!!
+
+## How Atlas works
+
+Most of the work in Atlas revolves around the **work order**: the task that a technician executes. A work order can be created in three ways, and every completed work order feeds the analytics.
+
+![From request to analytics: the life of a work order](static/img/intro/how-atlas-works.svg)
+
+## Why use a CMMS?
+
+- **Less downtime**: preventive maintenance catches problems before equipment breaks down.
+- **Lower costs**: labor, parts and additional costs are recorded on every work order, so you know where the budget goes.
+- **Full traceability**: every intervention is dated, assigned and documented, which simplifies audits and compliance.
+- **Better decisions**: dashboards turn maintenance data into indicators you can act on.
+
+## How this guide is organized
+
+| Section | What you will find |
+|---|---|
+| [Getting started](getting-started/user-roles-and-benefits.md) | Subscription, user roles and general navigation |
+| [Initial setup and configuration](initial-setup-and-configuration/setting/general-settings.md) | Settings, people and teams, categories, vendors and contractors |
+| [Locations management](locations-management/introduction-to-locations/definition.md) | Creating and organizing sites and areas |
+| [Parts/Inventory management](parts-inventory-management/accessing-parts-inventory.md) | Spare parts, sets of parts and stock updates |
+| [Assets management](assets-management/introduction-to-assets/definition.md) | Creating, importing and organizing equipment |
+| [Workflows management](workflows-management/general-overview.md) | Requests, work orders, preventive maintenance and meters |
+| [Statistics](analytics/index.md) | Dashboards for work orders, assets, parts and requests |
+| [Tips & annexes](tips-annexes/tip-1-priority-assignment.md) | Practical tips, PM frequencies, password reset, error handling |

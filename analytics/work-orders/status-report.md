@@ -1,72 +1,65 @@
 ---
-
 label: Status Report
 order: 40
 ---
 
-Atlas CMMS analytics provide valuable insights into the performance, efficiency, and costs associated with maintenance operations. This chapter will guide you through the various analytics available in the CMMS and how to interpret them to drive actionable improvements.
+# Status Report
 
-**Important**: Many of the metrics, statistics, and data points presented will be relative to and dependent on the selected time frame.
+**Path:** left sidebar › **Statistics** › **Work Orders** › **Status Report**
 
-The values associated with these KPIs will vary based on the date range chosen by the user at the top of the dashboard.
+The **Status Report** gives a quick overview of the work orders **created during the selected period**: how many, in which status, how much work remains and how much time was spent. For the period and the general rules, see [Statistics](../index.md#how-all-dashboards-work).
 
-##### Work Orders
-Access the `Analytics` section from the main navigation menu and Click `Work Orders`.
-![](../../static/img/image141.png)
+![The Status Report dashboard](../../static/img/image142.png)
 
+## The numbers
 
-![](../../static/img/image142.png)
-The `Status Report` dashboard provides a high-level overview of work order performance and status within the company for a selected date range. **①**
+| Figure | What it means |
+|---|---|
+| **Count** | Number of work orders created in the period. |
+| **Complete** | Number of them that are completed. |
+| **Compliant** | Number of completed work orders that were completed **before their due date**. |
+| **Average Cycle Time (Days)** | Average number of days between the creation and the completion of the completed work orders. |
+| **MTTA** | *Mean Time To Acknowledge*: average number of **hours** between the creation of a work order and the first action on it (a status change, a part added…). It shows how fast your team reacts. |
 
-Let's break down each component:
+Click a figure to see the list of the work orders concerned.
 
-The Numbers **②**
-- ***Count***: represents the total number of work orders within the specified date range.
-- ***Complete***: indicates the number of work orders that have been marked as Completed.
-- ***Compliant***: shows the number of work orders that were completed before their due date, which are considered compliant.
-- ***Average Cycle Time***: displays the average time it took to complete a work order, from creation to completion.
+## Work Order Status (donut)
 
-Work Order Status **③**
-![](../../static/img/image143.png)
-The pie chart visualizes the current status of open work orders within the date range:
+![The Work Order Status donut](../../static/img/image143.png)
 
-- ***On Hold***: Work orders that have been temporarily paused or put on hold.
-- ***In Progress***: Work orders that are currently being worked on by technicians.
-- ***Open***: Work orders that have been created but work has not yet started.
+The share of the **work orders not yet completed** by status: **Open** (grey), **In Progress** (green), **On Hold** (orange). In this example, 60 % are still *Open*. Click a part of the donut to see these work orders.
 
-Work Remaining **④**
-![](../../static/img/image144.png)
-This bar graph shows the remaining incomplete work orders, categorized by priority:
+## Work Remaining
 
-- ***High***: Number of high-priority incomplete work orders due within the date range.
-- ***Medium***: Number of medium-priority incomplete work orders due.
-- ***Low***: Number of low-priority incomplete work orders due.
-- ***None***: Number of incomplete work orders with no assigned priority due.
+![The Work Remaining chart](../../static/img/image144.png)
 
-The line plot overlaid on the bars represents the estimated duration in hours for completing each category of remaining work orders.
+The work orders **not yet completed**, by priority:
 
-Hours Worked⑤
-![](../../static/img/image145.png)
-This section provides insights into the actual time spent on work orders due within the date range:
+- the **bars** (left axis) give their number for **High**, **Medium**, **Low** and **None**;
+- the **line** (right axis) gives their total **estimated duration in hours**.
 
-- Estimated Hours: represents the total estimated hours for all work orders due.
-- Total time spent: shows the cumulative number of hours worked on those work orders so far.
+It shows how much work is waiting and how urgent it is. Click a bar to see the work orders.
 
+## Work Order Status (by day)
 
+The large chart below shows, for each day of the period, the number of work orders in each status (**Complete**, **On Hold**, **In Progress**, **Open**). Use it to see whether the backlog grows or shrinks.
 
-### Case Study of how to leverage this `Status Report` dashboard effectively
+## Hours Worked
 
-#### Monitor Work Order Performance:
+![The Hours Worked block](../../static/img/image145.png)
 
-- Analyze the `Work Order Status` pie chart to understand the distribution of open, in-progress, and on-hold work orders during the selected date range. Example If the "On Hold" slice in the "Work Order Status" pie chart is disproportionately large, it may indicate a bottleneck in the maintenance process, requiring further investigation.
-- Use the `Work Remaining` bar graph to identify the number of incomplete work orders categorized by priority (high, medium, low), allowing for better resource allocation and prioritization. Example: A high number of "High" priority work orders in the "Work Remaining" section could signal a need for additional resources or a review of the prioritization process.
-- Track the `Average Cycle Time` metric to assess the efficiency of work order completion and identify opportunities for process improvement. Example: An unusually high "Average Cycle Time" compared to historical data or industry benchmarks may suggest inefficiencies in the work order lifecycle that need to be addressed.
-- Compare the `Estimated Hours` against the "Total time spent" to evaluate labor utilization and productivity for work orders within the specified period.
-Facilitate Data-Driven Decision Making:
-    -Use the dashboard to set realistic, evolutive targets or goals for metrics like "Compliant" work orders (completed before the due date) or "Average Cycle Time" reduction.
-    -Analyze trends over time by adjusting the date range filter to identify patterns, seasonality, or areas requiring focused improvement efforts.
-- Communicate Performance and Align Teams:
-    -Use the visualizations to facilitate discussions, highlight achievements, and align teams around common goals and performance metrics.
-    -Leverage the dashboard during team meetings or performance reviews to celebrate successes, address challenges, and collaboratively develop improvement strategies.
+| Figure | What it means |
+|---|---|
+| **Estimated Hours** | Sum of the **estimated durations** of the work orders of the period. |
+| **Total time spent (Hours)** | Sum of the **time logged** (timer and added time) on these work orders. |
+| **Estimation accuracy ratio** | Estimated hours ÷ time spent. **1** = perfect estimates. **Above 1** = the jobs took less time than estimated (here 22 ÷ 2 = 11). **Below 1** = the jobs took longer than estimated. |
 
-By leveraging this `Status Report` dashboard effectively, organizations can gain valuable insights into their maintenance operations, make data-driven decisions, identify areas for optimization, and ultimately improve overall efficiency, productivity, and asset reliability.
+## How to use this dashboard
+
+| What you see | What to do |
+|---|---|
+| **Complete** much lower than **Count** | The team does not keep up: check the workload and the priorities. |
+| **Compliant** much lower than **Complete** | Work orders are completed late: check that due dates are realistic. |
+| High **MTTA** | Work orders wait before anyone acts: check notifications and assignments. |
+| Many **High** priority work orders in **Work Remaining** | Re-plan the work or add resources. |
+| **Estimation accuracy ratio** far from 1 | Improve the estimated durations, or check that technicians log their time. |

@@ -9,15 +9,15 @@ branding:
 links:
   - text: Atlas CMMS
     link: https://atlas-cmms.com
-  - text: Worker Order
+  - text: Work Order
     link: /workflows-management/work-order/definition.md
   - text: Preventive Maintenance
     link: /workflows-management/preventive-maintenance-pm/definition.md
-  - text: Analytics
-    link: /analytics/work-orders/status-report.md
+  - text: Statistics
+    link: /analytics/index.md
     
 footer:
-  copyright: "Version 2024-04 - Atlas CMMS User Guide"
+  copyright: "Version 2026-12 - Atlas CMMS User Guide"
 
 editor:
   enabled: false

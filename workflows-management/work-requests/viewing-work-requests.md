@@ -1,30 +1,60 @@
 ---
-
-label: Viewing Work Requests
+label: Viewing Requests
 order: 8
 ---
-##### Work Requests List View
 
-Upon clicking the "Requests" menu item, you will be presented with the Work Requests list view, as shown in the image. The Work Requests list view displays a table with the following columns:
+# Viewing requests
 
-- __TITLE__: This column shows the title or brief description of the Work Request.
-- __DESCRIPTION__: This column provides a more detailed description of the maintenance issue or request.
-- __PRIORITY__: This column indicates the priority level assigned to the Work Request \(e.g., Low, Medium, High\).
-- __STATUS__: This column displays the current status of the Work Request \(e.g., Pending, Approved, Rejected\).
-- __DATE CREATED__: This column shows the date and time when the Work Request was created in the system.
+**Path:** left sidebar › **Requests**
 
-Each row in the table represents an individual Work Request, providing you with a quick overview of the request details, priority, status, and creation date.
+![The Requests page](../../static/img/image280.png)
 
-##### Filtering Work Requests
+## Toolbar
 
-Above the Work Requests table, you will find three filter buttons: ”Priorities” and Work Request Status :"Pending," "Approved," and "Rejected." These filters allow you to quickly narrow down the list of Work Requests based on their current status.
+| Element | What it does |
+|---|---|
+| Funnel icon | Opens **More Filters**. See [More Filters](#more-filters). |
+| Bars icon | Filters by **priority**. |
+| **Approved, Rejected, Pending** | Filters by **status**. |
+| **Search** | Searches the requests by the text you type. |
+| **+ Request** | Opens the form to send a request. See [Creating A Request](creating-a-work-request.md). |
 
-1. Click on the "Pending" button to display only Work Requests that are currently awaiting review or approval.
-2. Click on the "Approved" button to show only Work Requests that have been approved and had already a related work order.
-3. Click on the "Rejected" button to view Work Requests that have been rejected or declined for further action.
+## The table
 
-By using these filters, you can quickly focus on the Work Requests that are most relevant to your current workflow or responsibilities.
+| Column | Meaning |
+|---|---|
+| **ID** | Number of the request, for example *R000001*. |
+| **Title**, **Description** | What the problem is. |
+| **Priority** | *None*, *Low*, *Medium* or *High*. |
+| **Status** | **Pending**, **Approved** or **Rejected**. |
+| **Due Date**, **Asset**, **Location** | When and where, if filled in. |
+| **Date Created** | When the request was sent. |
 
-##### Searching and Sorting Work Requests
+Click a row to open the request:
 
-In addition to the status filters, the Work Requests list view provides a search bar at the top\-right corner. You can use this search bar to quickly find specific Work Requests by entering keywords or phrases related to the request title, description, or other relevant details.
+- a **pending** or **rejected** request opens in a panel on the right;
+- an **approved** request opens directly its **work order**.
+
+## Priority and status filters
+
+Click the **bars** icon and check the priorities to show. When no priority is checked, all are shown.
+
+![The priority filter](../../static/img/image283.png)
+
+Click the status filter and check the statuses to show: **Approved**, **Rejected**, **Pending**. For example, uncheck **Approved** and **Rejected** to see only the requests waiting for a decision.
+
+![The status filter](../../static/img/image284.png)
+
+## More Filters
+
+Click the **funnel** icon to open **More Filters**:
+
+| Group | Filters |
+|---|---|
+| General | **Asset**, **Category**, **Team**, **Location** |
+| People | **Created By**, **Primary Worker**, **Additional Workers**, **Contractor** |
+| Dates | **Due Date**, **Date created**, **Updated At** |
+
+Click **Save** to apply the filters, or **Reset** to clear them.
+
+![More Filters and the Save and Reset buttons](../../static/img/image282.png)

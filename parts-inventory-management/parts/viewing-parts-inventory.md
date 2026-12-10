@@ -1,48 +1,75 @@
 ---
-
 label: Viewing Parts Inventory
 order: 10
 ---
-Once in the Parts/Inventory module, you can view the list of existing parts and their details in either the "List View" or "Card View" format.
 
-#### List View
+# Viewing the parts inventory
 
-![](../../static/img/image66.png)
+**Path:** left sidebar › **Parts/Inventory** › **Parts**
 
-The List View displays all parts in a tabular format, with columns showing the part's Name, Cost, Quantity, Barcode, Area, Category, Description, and any assignments \(workers, teams, vendors, or contractors\).This view provides a comprehensive overview of your parts inventory, allowing you to quickly scan and locate specific parts based on their details.
+## Toolbar
 
-You can always use “Search” to find Parts.
+![Toolbar of the Parts page](../../static/img/image66.png)
 
-#### Card View
+| Element | What it does |
+|---|---|
+| **Parts** / **Sets Of Parts** | Switch between individual parts and [sets of parts](../sets-of-parts.md). |
+| **List View** / **Card View** | Show the parts as a table or as cards. |
+| **Search** | Filters the parts by the text you type. |
+| **⋮** (three dots) | Opens a menu with **Export parts**, **Export Part Transactions** and **Import**. See [Export and import](#export-and-import). |
+| **+ Parts** | Opens the form to create a part. See [Adding New Parts](adding-new-parts.md). |
+| **▾** (arrow next to + Parts) | Opens **Import from a spreadsheet or CSV**. |
 
-![](../../static/img/image67.png)
+## List View
 
-The Card View presents parts in a more visual, card\-like format, displaying an image of the part \(if available\), along with its name, part number, quantity, and other relevant information. This view can be particularly useful for quickly identifying parts based on their appearance or for parts that are difficult to distinguish by name alone.
+The table shows, for each part: **Name**, **Cost**, **Quantity**, **Barcode**, **Area**, **Category**, **Description**, **Assigned To** and **Date Created**.
 
-#### View Part Details
+## Card View
 
-![](../../static/img/image68.png)
+Click **Card View** to see each part as a card with its picture (or *No photo*), its **ID**, **Category**, **Quantity**, **Cost**, **Barcode** and **Date created**. Use this view when your technicians recognize parts more easily by their picture.
 
-When Users click on a part, they will be presented with a detailed view of a specific part. This view typically includes:
+![The Card View of the parts](../../static/img/image67.png)
 
-\- A __visual representation__ or image of the part.
+At the bottom of the page: the total number of parts, the number of cards per page (**items per page**) and the page numbers.
 
-\- __Essential details__ such as the part's name, ID, description, and category.
+## Part details
 
-\- __Financial information__ including the cost per unit and the minimum quantity threshold for reordering.
+Click a part (a row or a card) to open its details panel.
 
-\- The __storage location__, denoted by the area and possibly a specific bin within that area.
+![Details panel of a part](../../static/img/image68.png)
 
-\- A __barcode__ for inventory management and tracking purposes.
+At the top right, four icons:
 
-Additionally, the interface provides tabs or links that allow the user to delve deeper into the part's usage and history:
+| Icon | Action | Learn more |
+|---|---|---|
+| :icon-pencil: Pencil | Edit the part. | [Edit a part](modifying-part-details.md#edit-a-part) |
+| :icon-copy: Copy | Create a new part from a copy of this one. | [Copy a part](modifying-part-details.md#copy-a-part) |
+| Cart with a + | **Restock**: add received quantities to the stock. | [Manual Update](../updating-inventory-quantities/manual-update.md) |
+| :icon-trash: Trash | Delete the part. | [Delete a part](modifying-part-details.md#delete-a-part) |
 
-\- __Work Orders:__ By clicking on the "Work Orders" tab or link, the user can view a list of all work orders where the part has been used. This includes information on the nature of the work, the dates when the part was utilized, and any relevant details about the maintenance or repair tasks.
+The panel has four tabs:
 
-\- __Assets__: If the part is assigned to specific assets, the user can click on the "Assets" tab or link to see a list of those assets. This section would show which assets the part is typically used with, providing context for its application and helping with future maintenance planning.
+| Tab | What it shows |
+|---|---|
+| **Details** | **Part details** (Name, ID, Description, Category, Additional information, Cost, Quantity, Minimum Quantity, Barcode; only filled fields are shown), **Area details** (where the part is stored) and **Assigned people** (workers, teams, vendors, contractors). |
+| **Assets** | The assets that use this part. Empty: *No asset related to this part*. |
+| **Files** | The documents attached to the part (datasheets, manuals…). |
+| **Work Orders** | The work orders in which the part was used. Empty: *No Work Order found*. |
 
-\- __Files__: The user may also access any files or documents related to the part, such as datasheets, specifications, or safety information, by clicking on the "Files" tab or link.
+## Export and import
 
-This comprehensive view allows maintenance personnel to quickly understand the part's role within the organization, track its consumption, and make informed decisions about inventory management, procurement, and maintenance scheduling. It ensures that parts are efficiently utilized and replenished, contributing to the overall effectiveness of the maintenance operations.
+Click **⋮** (three dots, at the right above the table) to open the menu.
 
-#### Parts falling short list
+![The three-dots menu: Export parts, Export Part Transactions, Import](../../static/img/image72.png)
+
+The menu contains:
+
+| Option | Result |
+|---|---|
+| **Export parts** | Downloads a **Parts.csv** file with all your parts. |
+| **Export Part Transactions** | Downloads the history of stock movements: parts used in work orders and restocks. |
+| **Import** | Opens the import page to create many parts at once from a spreadsheet. Same as **▾** › **Import from a spreadsheet or CSV**. |
+
+!!!info Availability
+The export options appear only if your role allows you to view the parts of other users. **Import** appears only if your role can view the **Settings**, and works only if your plan includes spreadsheet import.
+!!!

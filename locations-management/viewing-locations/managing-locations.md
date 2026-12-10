@@ -1,78 +1,135 @@
 ---
-
 label: Managing Locations
 order: 9
 ---
-While in the detailed view of a location, you can perform various management tasks:
 
-- __Add or Edit Location__: Use the "\+ Asset" button to add new assets to the Location or click on an existing asset to edit its details.
-- __Create Work Orders__: Click on the "\+ Work Order" button under Location details to initiate new maintenance tasks for the location.
-- __Update Floor Plans__: Add new floor plans or edit existing ones to keep the facility's layout up\-to\-date.
-- __Manage Personnel__: Use the people tab to assign roles, update contact information, and manage the facility's workforce.
+# Managing locations
 
-By utilizing these features, The Admin can effectively oversee and maintain the operational integrity of their locations. Atlas CMMS provides a centralized platform for managing all aspects of a locations, ensuring that every component is accounted for and maintained efficiently.
+**Path:** left sidebar › **Locations**
 
-#### Adding New Locations
+This page explains how to create, edit, copy, delete, export and import locations, and how to add floor plans.
 
-There are two options for creating locations in the CMMS system:
+## Create a location
 
-###### Manual Creation
+1. On the **Locations** page, click **+ Location** (top right).
+2. The **Add location** form opens. Fill in the fields (see the table below). Only **Name** is required.
+3. To make this location a child of another one, choose the parent in **Parent Location**. Leave it empty for a top-level location.
 
-In the Locations view, click the "\+ Location" button at the top right corner of the screen.
+![The Name and Parent Location fields of the location form](../../static/img/image58.png)
 
-![](../../static/img/image58.png)
+4. Click **Add** at the bottom of the form.
 
-1. A new window will open to enter details for the new location.
-2. Fill in required fields like location name, address, and any other relevant information.
+![The Add button of the location form](../../static/img/image59.png)
 
-![](../../static/img/image59.png)
+A green message confirms the creation and the location appears in the list.
 
-1. If applicable, specify the parent location to establish a hierarchical relationship.
-2. During location creation, we can also assign workers, teams, vendors, and contractors to specific locations. Additionally, you have the option to attach pictures directly from your mobile camera or by dragging and dropping image files. Furthermore, you can attach relevant files to a location, such as floor plans, site maps, equipment manuals, or safety documents, which can provide valuable context and information for that particular location.
+### Fields of the location form
 
-Note 1: Assigning workers, teams, vendors, and contractors to locations is beneficial for several reasons:
+| Field | Description |
+|---|---|
+| **Name** * | Name of the location, for example *Main Building* or *Warehouse A*. Required. |
+| **Address** | Postal address of the location. |
+| **Parent Location** | The location that contains this one. See [Parent Location Child Location Hierarchy](../introduction-to-locations/parent-location-child-location-hierarchy.md). |
+| **Workers** | Users responsible for this location. |
+| **Teams** | Teams responsible for this location. |
+| **Vendors** | Vendors linked to this location. |
+| **Contractors** | Contractors who work on this location. |
+| **Put location in map** | Check it to place the location on the map. See [Place a location on the map](#place-a-location-on-the-map). |
+| **Image** | One picture of the location. |
+| **Files** | Documents attached to the location: plans, safety documents, manuals… |
 
-- It helps establish clear responsibilities and accountability for maintenance tasks at each location.
-- It enables efficient work order assignment and resource allocation based on location.
-- It supports location\-specific reporting and analysis of maintenance activities.
-- Attaching pictures can be useful for visually documenting the layout, equipment, or specific areas of a location, aiding in better understanding and communication.
+Workers, teams, vendors and contractors chosen here appear in the **People** tab of the location.
 
-1. Once all necessary details are provided, click "Save" or "Create" to add the new location.
+## Edit a location
 
-###### Importing from Template
+1. Open the location form in one of two ways:
+    - in the table, click the **pencil** icon in the **Actions** column;
+    - or open the location, then click the **pencil** icon at the top right of the details panel.
+2. The **Edit location** form opens with the current values. Change the fields you need.
 
-1. Download the location template from the Atlas CMMS website under "Import Templates".
+![The Edit location form](../../static/img/image64.png)
 
-![](../../static/img/image60.png)
+3. Scroll down and click **Save**.
 
-1. Fill out the template with your location details, ensuring parent locations are listed before child locations.
-2. In the CMMS application, click the three vertical dots on the right side and select "Import".
+![The Save button of the Edit location form](../../static/img/image241.png)
 
-![](../../static/img/image61.png)
+A green message *The changes have been saved* confirms the update.
 
-Then:
+### Place a location on the map
 
-![](../../static/img/image62.png)
+1. In the location form, check **Put location in map**.
+2. A **Map Coordinates** section appears. Click the map to place the location. You can switch between **Plan** and **Satellite** and zoom in to place it precisely.
+3. Click **Save** (or **Add** for a new location).
 
-Then Click: “Start Import Process”
+![Put location in map checked and the Map Coordinates section](../../static/img/image237.png)
 
-![](../../static/img/image63.png)
+The location now appears in the [Map View](views.md#map-view).
 
-1. Either drag and drop the filled template file or select it from your device.
-2. Follow the prompts to complete the import process successfully.
-3. After importing, click the refresh button near the three vertical dots to view the imported locations.
+## Copy a location
 
-It is crucial to start with parent locations before listing child locations when filling out the template. This is because the CMMS system relies on a hierarchical structure to organize and manage locations effectively.
+Copying saves time when you create several similar locations (for example several floors of the same building).
 
-By defining parent locations first, you establish the top\-level locations in the hierarchy. Child locations can then be nested under their respective parent locations, reflecting the real\-world relationships and dependencies between different facilities or sites.
+1. Open the location you want to copy.
+2. Click the **copy** icon at the top right of the details panel (between the pencil and the trash). See the icons in [Location details](views.md#location-details).
+3. A **Copy location** form opens, filled in with the information of the original location.
+4. Change what you need (at least the **Name**), then save.
 
-Maintaining this hierarchical structure ensures proper data organization, enables efficient navigation and filtering of locations, and supports accurate reporting and analysis based on location hierarchies. It also allows for easier maintenance and updates, as changes to a parent location can be propagated to its child locations as needed.
+Atlas creates a new location and opens it. The original location is not changed.
 
-#### Modifying Existing Location Details
+## Delete a location
 
-![](../../static/img/image64.png)
+1. Click the **trash** icon, in the **Actions** column of the table or at the top right of the details panel.
+2. Confirm in the window *Are you sure you want to delete this Location?*.
 
-1. To modify the details of an existing location, locate the desired location in the list.
-2. Click on the respective row or the edit icon \(pencil symbol\) in the "Actions" column.
-3. This will open the "Edit Location" form, where you can update various fields such as the location name, address, contact information, and any other relevant details.
-4. After making the necessary changes, click "Save" to apply the modifications to the selected location.
+!!!danger
+Deletion cannot be undone.
+!!!
+
+## Add a floor plan
+
+A floor plan is an image of the layout of a location (a floor, a building, a zone).
+
+1. Open the location and click the **Floor Plans** tab.
+2. Click **+ Floor Plan**.
+3. In the **Add new Floor Plan** window, fill in:
+    - **Name** * (required), for example *Ground floor*;
+    - **Area**: the surface in m²;
+    - **Image**: the plan itself (one file).
+4. Click **Add new Floor Plan**.
+
+![The Floor Plans tab and the Add new Floor Plan window](../../static/img/image240.png)
+
+The plan appears in the **Floor Plans** tab. To delete it, use its delete icon and confirm.
+
+## Export locations
+
+1. On the **Locations** page, click **⋮** (three dots, next to the refresh button).
+2. Click **Export**.
+
+![The Export option of the three-dots menu](../../static/img/image238.png)
+
+Atlas prepares a **Locations.csv** file and opens it in a new browser tab to download. You can open it with Excel, Google Sheets or LibreOffice.
+
+!!!info Permissions
+Export is available only if your role allows you to view the locations of other users.
+!!!
+
+## Import locations
+
+To create many locations at once, import them from a spreadsheet.
+
+1. On the **Locations** page, click the **▾** arrow next to **+ Location**.
+2. Click **Import from a spreadsheet or CSV**.
+
+![The Import from a spreadsheet or CSV option](../../static/img/image239.png)
+
+3. The import page opens. Follow its steps to upload your file.
+4. Back on the **Locations** page, click the **refresh** button to see the imported locations.
+
+!!!tip Parents first
+In your file, list the **parent locations before their child locations**. A child location can only be linked to a parent that already exists.
+!!!
+
+!!!info Availability
+The **▾** arrow appears only if your role can view the **Settings** and your plan includes spreadsheet import.
+!!!

@@ -1,27 +1,54 @@
 ---
-
 label: Sets Of Parts
 order: 8
 ---
-![](../static/img/image77.png)      Or      ![](../static/img/image78.png)
 
-The Atlas CMMS system allows users to create and manage "Sets of Parts," which are groups of individual components commonly used together for specific maintenance tasks or equipment assemblies. Organizing spare parts into sets offers several benefits:
+# Sets of parts
 
-1. __Streamlined Maintenance__: Pre\-assembled sets ensure technicians have all necessary parts on hand, reducing downtime and increasing efficiency.
-2. __Efficient Inventory Management__: Managing stock levels for complete sets simplifies inventory tracking and procurement, reducing the risk of overstocking or understocking individual components.
-3. __Consistent Upgrades and Replacements__: Standardized sets facilitate consistent upgrades or replacements, minimizing errors and omissions.
-4. __Optimized Kitting and Assembly__: Pre\-assembled kits optimize kitting and assembly processes, reducing time and effort required for sourcing individual components.
+**Path:** left sidebar › **Parts/Inventory** › **Sets of Parts** (or the **Sets Of Parts** tab of the Parts & Inventory page)
 
-To create a set of parts in Atlas CMMS, navigate to the "Parts & Inventory" module, click on "Sets of Parts," and define a new set by selecting the included parts and their quantities.By leveraging "Sets of Parts," organizations can streamline maintenance operations, improve inventory management, ensure consistency, and optimize kitting and assembly processes, ultimately increasing efficiency and productivity.
+A **set of parts** is a group of parts often used together: a kit, a bundle or a package. Example: an *Engine yearly service* set with the oil filter, the air filter and the V-belt.
 
-![](../static/img/image79.png)
+Sets save time when you add parts to a work order: you select the set, and all its parts are added at once. Nothing is forgotten.
 
-Just like individual parts can be added to a work order, sets of parts can also be assigned to work orders in the CMMS system. When a set of parts is used for a maintenance task, the quantity of the entire set will be deducted from the inventory, and the total cost of the set will be added to the overall maintenance cost.For example, consider an "Engine Preventive Yearly Maintenance" set of parts that includes components like engine oil, oil filters, air filters, and other consumables required for an annual engine service. When this set is assigned to a preventive maintenance work order for an engine overhaul, the following would occur:
+## The Sets Of Parts tab
 
-1. The quantity of the "Engine Preventive Yearly Maintenance" set \(e.g., 1 set\) will be deducted from the inventory.
-2. The individual quantities of each component within the set, such as engine oil \(e.g., 5 liters\), oil filters \(e.g., 2 pieces\), and air filters \(e.g., 1 piece\), will also be deducted from their respective inventory levels.
-3. The total cost of the "Engine Preventive Yearly Maintenance" set, which is the sum of the costs of all its components, will be added to the overall maintenance cost associated with the work order.
+![The Sets Of Parts tab and the + Sets of Parts button](../static/img/image77.png)
 
-By using pre\-defined sets of parts, maintenance technicians can ensure they have all the necessary components readily available for specific maintenance tasks, reducing the risk of overlooking or forgetting any crucial parts. Additionally, the CMMS system can accurately track the consumption of these sets and their impact on inventory levels and maintenance costs, providing valuable data for inventory management, budgeting, and cost analysis.
+The table shows, for each set: **ID**, **Name**, **Parts** (the parts it contains), **Total Cost** (the sum of the costs of its parts) and **Date Created**. As for parts, you can switch between **List View** and **Card View**.
 
-Next, we will explore how to record your Assets details within ATLAS CMMS.
+When you have no set yet, the page shows *Manage your inventory by combining inventory part items into a single item which can be a kit, bundle or package*.
+
+## Create a set
+
+Create the parts first: a set can only contain existing parts. See [Adding New Parts](parts/adding-new-parts.md).
+
+1. On the **Sets Of Parts** tab, click **+ Sets of Parts** (top right).
+2. In the **Add Set** window, type the **Name** of the set (required).
+3. Under **Parts**, click **+ Add Parts**.
+
+![The Add Set window](../static/img/image78.png)
+
+4. The **Select Parts** window opens. Check the parts to include. You can:
+    - use **Search** to find a part by its name;
+    - open the **Sets Of Parts** tab and check an existing set to add all its parts at once.
+5. Click **Add Parts**.
+
+![The Select Parts window](../static/img/image79.png)
+
+6. Back in the **Add Set** window, click **Create Set**.
+
+A green message *The Set has been created successfully* confirms it.
+
+## Edit or delete a set
+
+Click a set in the list to open its details: its parts and its total cost.
+
+- To edit it, click the **pencil** icon. The **Edit Set** window opens: change the name or the parts, then save.
+- To delete it, click the **trash** icon and confirm *Are you sure you want to delete this Set?*. The parts themselves are not deleted.
+
+## Use a set in a work order
+
+In a work order, open the parts selection: the **Select Parts** window has the same **Parts** and **Sets Of Parts** tabs. Checking a set adds **each of its parts** to the work order, with a quantity of 1. You can then change the quantity of each part.
+
+Each part is then deducted from the stock like any part added on its own. See [Automatic Update](updating-inventory-quantities/automatic-update.md).

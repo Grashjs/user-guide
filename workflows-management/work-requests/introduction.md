@@ -1,33 +1,38 @@
 ---
-
 label: Introduction
 order: 10
 ---
-##### Definition and Purpose
 
-Work Requests, also known as Maintenance Requests or simply Requests, are a fundamental component of a CMMS.
+# What is a request?
 
-They serve as the initial step in the maintenance workflow, allowing various stakeholders to formally communicate and document the need for maintenance, repair, or improvement work.
+A **request** is a message that says: *something needs maintenance*. Anyone in the company can send one: a machine operator, a supervisor, office staff… not only the maintenance team.
 
-At its core, a Work Request is a solicitation for maintenance services. It captures essential details about the issue or task, such as the location, affected asset, problem description, and requestor information. Work Requests provide a standardized method for collecting and organizing maintenance needs from multiple sources.
+Example: an operator notices that a machine vibrates. From the shop floor, on their phone, they send a request with a description, the machine concerned and a photo. The maintenance manager reviews it and decides what to do.
 
-##### Relationship to Work Orders
+## Request or work order?
 
-It's important to understand the relationship and distinction between Work Requests and Work Orders in a CMMS:
+| | Request | Work order |
+|---|---|---|
+| What it is | A **need** reported by someone. | An **instruction** to do the work. |
+| Who creates it | Anyone, including users with the **Requester** role, or a visitor through a request portal. | The maintenance team. |
+| What happens next | It is **approved** (a work order is created) or **rejected** (with a reason). | It is carried out, then completed. |
 
-- A Work Request is the initial request for maintenance service. It identifies a need but does not yet authorize or schedule the work.
-- A Work Order, on the other hand, is a formal instruction to perform maintenance work. It is created based on an approved Work Request and includes additional details like assigned technician, scheduled date, and specific tasks.
+Not every request becomes a work order: some are duplicates, not needed, or handled otherwise.
 
-In essence, Work Requests are inputs to the maintenance process, while Work Orders are the actionable outputs. Not all Work Requests will necessarily result in Work Orders, as some may be duplicates, low priority, or handled through other means.
+## The life of a request
 
-##### Work Requests in Atlas CMMS
+| Status | Meaning |
+|---|---|
+| **Pending** | The request is waiting for a decision. |
+| **Approved** | A manager approved it: Atlas created a **work order** from it. |
+| **Rejected** | A manager rejected it, with a **feedback** explaining why. The request shows *Cancelled*. |
 
-In Atlas CMMS, the Work Request functionality is designed to be highly accessible and user\-friendly. The system allows a wide range of maintenance stakeholders to submit Work Requests, not just limited to the maintenance team.
+The requester is kept informed at each step. See [Requests Permissions And Notifications](work-requests-permissions-and-notifications.md).
 
-This open approach empowers all users, including machine operators, production supervisors, facilities managers, or even office staff, to easily report maintenance needs as they arise.
+!!!tip Requests from people without an account
+With a **request portal**, people outside Atlas (visitors, tenants, other departments) can send requests through a link or a QR code. See [Request Portals](../../initial-setup-and-configuration/setting/features/request-portals.md).
+!!!
 
-For example, consider a manufacturing plant where a machine operator notices unusual vibration on a critical piece of equipment. In Atlas CMMS, that operator can quickly submit a Work Request right from the shop floor using a mobile device. They can include a description of the issue, identify the specific machine, and even attach a photo or video to clarify the problem.
-
-This Work Request is then routed to the appropriate maintenance planner or supervisor, who can review it, ask for additional information if needed, and decide whether to create a Work Order for further action. Throughout the process, the requestor receives updates on the status of their request.
-
-By making the Work Request process inclusive and easy to use, Atlas CMMS helps capture maintenance needs from all corners of the organization, leading to more timely issue identification, better\-informed maintenance decisions, and ultimately, improved asset reliability and performance.
+!!!info Request, work request, maintenance request
+In Atlas, the menu and the screens say **Requests**. Other tools and older documents may say *work request* or *maintenance request*: it is the same thing.
+!!!

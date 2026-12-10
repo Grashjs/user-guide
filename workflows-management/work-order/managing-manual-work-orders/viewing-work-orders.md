@@ -1,94 +1,122 @@
 ---
-
+label: Viewing Work Orders
 order: 100
 ---
 
-###### List View:
+# Viewing work orders
 
-Once in the Work Orders section, the user will be presented with a comprehensive table view that displays all the active work orders within the system.
+**Path:** left sidebar › **Work Orders**
 
-![](../../../static/img/rev6/image94.png)
+## Toolbar
 
-This table provides a clear overview of each work order, with columns showing key details such as the work order ID, status \(Open, In Progress, On Hold\), title, priority level \(None, Low, Medium, High\), description, assigned worker, associated asset name, location name, location address, and the date the work order was created and last updated. Furthermore, the interface offers different viewing options, such as a Calendar View or Column view.
+![Toolbar of the Work Orders page](../../../static/img/rev6/image94.png)
 
-###### Calendar View
+| Element | What it does |
+|---|---|
+| **List View** / **Calendar View** / **Workload View** | Show the work orders as a table, on a calendar or as a workload plan per user. **Column View** is shown but not available yet. |
+| Funnel icon | Opens **More Filters**. See [More Filters](#more-filters). |
+| **None, Low, Medium, High** | Filters by priority. See [Priority and status filters](#priority-and-status-filters). |
+| **Open, In Progress, On Hold** | Filters by status. By default, complete work orders are hidden. |
+| **Search** | Searches the work orders by the text you type. |
+| **⋮** (three dots) | Opens **Export work orders** and **Export cost and time**. See [Export and import](#export-and-import). |
+| **+ Work Order** | Opens the form to create a work order. See [Creating a Manual Work Order](creating-a-manual-work-order.md). |
+| **▾** (arrow next to + Work Order) | Opens **Import from a spreadsheet or CSV**. |
 
-  
+## List View
 
-The Calendar View within the Work Orders module provides a visual representation of scheduled work orders. This view presents work orders in a familiar calendar format:
+The table shows, for each work order: **ID**, **Status**, **Title**, **Priority**, **Description**, **Assigned To**, **Location Name**, **Location Address**, **Category**, **Asset Name**, **Due Date**, **Days Since Creation**, **Files**, **Requested By** and more. Scroll to the right to see all the columns.
 
-Users can navigate through the calendar by clicking on __Daily, Weekly Monthly and Agenda Views__
+- The **status** is shown with a colored dot: grey for *Open*, green for *In Progress*, orange for *On Hold*.
+- The **priority** is shown with a colored tag: *High* (red), *Medium* (orange), *Low* (blue), *None*.
 
-![](../../../static/img/rev6/image95.png)
+Click a row to open the work order. See [Using The Timer and Work Orders Status Effectively](editing-work-orders/using-timer-effectively.md).
 
-__Monthly: 	__
+## Priority and status filters
 
-Today’s Box is marked in different Color \( Biege\).
+Click the priority filter (**None, Low, Medium, High**) and check the priorities to show.
 
-You can go throughout past and next Months by using left and right arrows at top left and come back to Current Month any time by clicking the bottom between 🡨 and 🡪
+![The priority filter](../../../static/img/rev6/image100.png)
 
-__Weekly:__
+Click the status filter (**Open, In Progress, On Hold**) and check the statuses to show. Check **Complete** to see the finished work orders too.
 
-![](../../../static/img/rev6/image96.png)
+![The status filter](../../../static/img/image266.png)
 
-Today’s Column is marked in different Color \( Biege\).
+## More Filters
 
-You can go throughout past and next weeks by using left and right arrows at top left and come back to Current week any time by clicking the bottom between 🡨 and 🡪
+Click the **funnel** icon to open **More Filters**.
 
-__Daily:__
+![More Filters: Type, Asset, Category, Team, Location, People, Archived](../../../static/img/rev6/image101.png)
 
-![](../../../static/img/rev6/image97.png)
+| Group | Filters |
+|---|---|
+| General | **Type**: *All*, *Reactive* (created manually or from a request) or *Preventive* (created by a preventive maintenance), **Asset**, **Category**, **Team**, **Location** |
+| People | **Created By**, **Completed By**, **Primary Worker**, **Additional Workers**, **Contractor** |
+| Archived | Check **Archived** to see the archived work orders, which are hidden by default. See [Archiving a work order](printing-and-archiving-a-work-order.md#archive-a-work-order). |
+| Dates | **Due Date**, **Date created**, **Completed On**, **Updated At** (date ranges) |
 
-__Agenda View:__
+Click **Save** to apply the filters, or **Reset** to clear them.
 
-![](../../../static/img/rev6/image98.png)
+![The Dates filters and the Save and Reset buttons](../../../static/img/image265.png)
 
- \(Daily, Weekly, Monthly\) , making it easy to identify task distribution and potential scheduling conflicts at a glance .
+You can combine filters. For example: the work orders of the *Electrical Team*, created last month, on the asset *HVAC-001*.
 
-__Color\-Coded Work Order Blocks__
+## Calendar View
 
-![](../../../static/img/rev6/image99.png)Within the calendar grid, work orders are represented by colored blocks spanning the duration of the task. The use of different colors helps to distinguish between various Priorities of work orders quickly.
+Click **Calendar View** to see the work orders on a calendar.
 
-__Scheduling and Conflict Identification__
+![The Calendar View, week display](../../../static/img/rev6/image96.png)
 
-The Calendar View allows users to easily identify potential scheduling conflicts or overlaps. For instance, if multiple work orders are scheduled for the same day or time slot, the blocks will overlap, indicating a potential resource constraint or the need for prioritization.
+- Each work order is placed on its **Expected start date**, or on its **Due Date** if it has no expected start date.
+- Its color shows its **priority**: red for *High*, orange for *Medium*, blue for *Low*, purple for *None*. Complete work orders are grey.
+- The next occurrences of [preventive maintenance](../../preventive-maintenance-pm/definition.md) are shown too.
+- Today is highlighted in light yellow.
 
-This visual representation enables maintenance supervisors to proactively address scheduling issues, reallocate resources, or adjust work order timelines to ensure efficient and effective maintenance operations.
+| Control | What it does |
+|---|---|
+| **←** / **→** | Previous or next period. |
+| Calendar icon (between the arrows) | Back to today. |
+| Funnel icon | Filters the calendar. |
+| Four icons (top right) | Choose the display: **month**, **week**, **day** or **list** (agenda of the week). |
 
-These alternative views enable the user to organize and visualize the work orders in a manner that best suits their preferences and workflow.
+**Click a day or a time slot** to create a work order with this date as its due date.
 
-###### Filters deployment:
+Click a work order on the calendar to open it.
 
-The user can easily filter the work orders based on their __status\(3\) __or __priority level__ using the respective drop\-down menus located above the table. 
+## Workload View
 
-![](../../../static/img/rev6/image100.png)
+The **Workload View** shows, for each day of the week, how busy each user is, and lets you schedule work orders by drag and drop.
 
-4: a search function is available, allowing the user to quickly find specific work orders by entering relevant keywords.
+![The Workload View](../../../static/img/image268.png)
 
-###### <a id="_More_Filters"></a>More Filters
+| Block | What it shows |
+|---|---|
+| **This Week**, **←** / **→** | The week displayed (here *7 Dec – 13 Dec, 2026*). |
+| **Users** (top right) | Choose the users or teams to display. |
+| **Total Resource Capacity** | For each day, the percentage of the working time of the displayed users that is already planned. |
+| **Unscheduled Work Orders** | Work orders not complete that have no expected start date, no estimated duration or nobody assigned. The counters show them by status (**On Hold**, **In Progress**, **Open**), plus **Overdue** and **Due Soon** (due within 2 days). Click a counter to see the work orders. |
+| **User Capacity** | For each user and each day, a bar of the planned time and the time left, for example *0h00 left*. |
 
-Additionally, User can open "More Filters" section by clicking on Filter icon on top left side:
+**To schedule a work order:** drag it from **Unscheduled Work Orders** and drop it on a user and a day. Atlas sets this user as **Primary Worker** and this day as **Expected start date**. If the work order has no estimated duration, Atlas asks for one first. If the user does not have enough time left that day, Atlas refuses and shows the minutes available.
 
-![](../../../static/img/rev6/image101.png)
+!!!info Working hours
+The capacity of each user comes from their **working hours**. A user with no working hours shows *0h00 left* every day. See [Set working hours](../../../initial-setup-and-configuration/people-and-teams-configuration/people-configuration.md#set-working-hours).
+!!!
 
-The section offers a comprehensive set of filters to refine and customize the view or search results within the application.Here's an explanation of the different filters available:
+!!!info Availability
+The **Workload View** is available only if your plan includes resource planning, and only for users who can view the work orders of others and the **People & Teams**.
+!!!
 
-1. __All__: This filter allows you to search across all fields or categories.
-2. __Asset__: You can filter the results based on specific assets or equipment.
-3. __Category__: This filter enables you to narrow down the results by different categories Work Orders.
-4. __Team__: If your organization has multiple teams, you can filter the results to show only items associated with a particular team.
-5. __Location__: This filter lets you view results based on specific locations or facilities.
-6. __People__:
-	- __Created By__: Filter the results based on who created the item or record.
-	- __Completed By__: Filter the results by the person who completed or closed the item.
-	- __Primary Worker__: Filter the results by the primary worker assigned to the item.
-	- __Additional Workers__: Filter the results by any additional workers assigned to the item.
-	- __Contractors__: Filter the results by contractors associated with the item.
-7. __Dates__:
-	- __Date Created__: Filter the results based on the date range when the items were created.
-	- __Completed On__: Filter the results by the date range when the items were completed or closed.
-	- __Updated At__: Filter the results based on the date range when the items were last updated.
+## Export and import
 
-These filters provide a powerful way to narrow down and focus on specific subsets of data within the application. For example, you could filter to view only work orders assigned to a particular team, created within a specific date range, and associated with a certain asset or location.
+Click **⋮** (three dots) to export:
 
-By combining multiple filters, you can create highly customized views tailored to your specific needs, making it easier to find and analyze relevant information quickly and efficiently.
+![The export options](../../../static/img/image260.png)
+
+| Option | Result |
+|---|---|
+| **Export work orders** | A CSV file with all the work orders. |
+| **Export cost and time** | A CSV file with the costs and the time logged on the work orders. |
+
+To create many work orders from a spreadsheet, click the **▾** arrow next to **+ Work Order**, then **Import from a spreadsheet or CSV**. The import works like the [import of assets](../../../assets-management/adding-new-asset/importing-from-a-template.md).
+
+![The Import from a spreadsheet or CSV option](../../../static/img/image261.png)

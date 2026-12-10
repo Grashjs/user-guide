@@ -1,59 +1,30 @@
 ---
-
+label: Add Parts
 order: 90
 ---
 
+# Adding parts to a work order
 
-When managing a work order within Atlas CMMS, adding the necessary parts is a crucial step to ensure that all required materials are available for the task at hand. This chapter will guide you through the process of adding parts to a work order.
+**Path:** left sidebar › **Work Orders** › click a work order › **Details** › **Parts** › **+ Add Parts**
 
-__ Initiating the Addition of Parts__
+Record here the spare parts used for the job. Atlas then removes them from the stock and adds their cost to the work order.
 
-While progressing on a work order, you may find the need to add additional parts. To do this:
+## Add parts
 
-![](../../../../static/img/rev6/image114.png)
+1. In the **Parts** block, click **+ Add Parts**. See the button in [Add Labor Information](add-labor-information.md).
+2. The **Select Parts** window opens. Check the parts used. Use **Search** to find a part by its name, or open the **Sets Of Parts** tab to add all the parts of a [set](../../../../parts-inventory-management/sets-of-parts.md) at once.
+3. Click **Add Parts**.
 
-1. Click on the "Add Parts" button within the work order details page.
-2. You will be presented with the parts selection interface.
+Each part is added with a **quantity of 1**, and 1 unit is removed from the stock right away.
 
-__Selecting Parts__
+## Change the quantity
 
-In the parts selection interface:
+In the **Parts** block, change the **Quantity** field of the part, for example from 1 to 3. The change is saved automatically after a short pause, and the stock is updated (here 2 more units are removed). The **Total** at the bottom of the block shows the cost of all the parts.
 
-![](../../../../static/img/rev6/image115.png)
+To remove a part from the work order, use its delete icon and confirm. The units go back to the stock.
 
-1. Use the search function or scroll through the list to find the parts or sets of parts you need.
-2. Once you have located the correct part, click on the "Add" button at the top right corner of the window.
+## Not enough stock?
 
-__Reviewing Selected Parts__
+If the quantity you enter is higher than the stock, Atlas refuses the change. [Restock](../../../../parts-inventory-management/updating-inventory-quantities/manual-update.md) the part first, or correct its quantity in the inventory.
 
-After adding the parts:
-
-![](../../../../static/img/rev6/image116.png)
-
-1. You will be directed to a list showing all chosen parts, each with a default quantity of 1 .
-2. To adjust the quantity of a specific part, tap on the three vertical dots to the right of the part row.
-
-__Editing Part Quantities__
-
-Upon tapping the three vertical dots:
-
-![](../../../../static/img/rev6/image117.png)
-
-1. Select "Edit Quantity" from the options that appear
-
-![](../../../../static/img/rev6/image118.png)
-
-1. Enter the desired quantity in the provided field and click "Save" to confirm the changes.
-
-__Stock Availability and Notifications__
-
-Atlas CMMS will automatically check the stock availability for the selected parts:
-
-1. If there is sufficient stock in the system, the part will be added to the work order and the inventory will be updated accordingly.
-2. If the quantity available is not sufficient, Atlas CMMS will notify you with a message stating "Quantity cannot be changed." Means that actual inventory of the Part as set in Atlas CMMS, is not enough to respond to the desired quantity.
-
-__Managing Parts Throughout the Work Order Lifecycle__
-
-You can continue to change parts and their quantities as long as the work order status is not set to "Complete." This allows for flexibility in managing the work order as conditions change or additional needs arise.
-
-By following these steps, you can efficiently add and manage parts for a work order in Atlas CMMS, ensuring that all necessary materials are accounted for and reserved for the maintenance task. This process helps maintain accurate inventory levels and supports effective work order execution.
+See [Automatic Update](../../../../parts-inventory-management/updating-inventory-quantities/automatic-update.md) for how work orders change the stock.
