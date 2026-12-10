@@ -1,0 +1,193 @@
+﻿#  | Atlas CMMS docs
+
+> Atlas CMMS helps maintenance teams track their equipment, plan and assign work, manage spare parts and measure performance, all in one place.
+
+- [User Guide](https://grashjs.github.io/user-guide/readme.md): User Guide
+- [Training Matrix](https://grashjs.github.io/user-guide/atlas-cmms-training-matrix.md): You don't need to read the whole guide. The Training Matrix tells each user which chapters matter for their role, in the order to read them.
+- [Purchase Requests](https://grashjs.github.io/user-guide/purchase-requests.md): Path: left sidebar › Purchase Requests
+- [Statistics](https://grashjs.github.io/user-guide/analytics/index.md): Path: left sidebar › Statistics
+- [Doing your own analytics with exported data](https://grashjs.github.io/user-guide/doing-own-analytics-using-exported-data.md): The Statistics dashboards answer the most common questions. For other questions, or to build your own reports, export the data of Atlas to a spreadsheet (Excel, Google Sheets, LibreOffice) or a business intelligence tool (Power BI, Looker Studio…).
+- [Conclusion and main takeaways](https://grashjs.github.io/user-guide/conclusion-and-main-take-away.md): Thank you for choosing Atlas CMMS, and congratulations on completing this user guide.
+
+## Getting started
+
+- [User roles](https://grashjs.github.io/user-guide/getting-started/user-roles-and-benefits.md): In Atlas CMMS, every user has a role. The role defines what the user can see, create, edit and delete in each module (work orders, assets, parts, settings…).
+
+### Subscription process
+
+- [Joining your company on Atlas CMMS](https://grashjs.github.io/user-guide/getting-started/subscription-process/company-already-using-atlas-cmms.md): This page is for users whose company already uses Atlas CMMS. You don't create a company: an administrator adds you to the existing one, with a role (for example Technician or Requester) that defines what you can see and do.
+- [First time using Atlas CMMS](https://grashjs.github.io/user-guide/getting-started/subscription-process/first-time-atlas-implementation.md): This page is for the first person in your company to sign up for Atlas CMMS. By creating the account, you also create your company's workspace, and you become its administrator: the user with full access to settings, users and data.
+- [Navigating Atlas CMMS](https://grashjs.github.io/user-guide/getting-started/general-navigation-tips.md): This page explains how the Atlas CMMS screen is organized and gives a few tips to move around efficiently.
+
+## Getting started
+
+- [User roles](https://grashjs.github.io/user-guide/getting-started-(copie)/user-roles-and-benefits.md): In Atlas CMMS, every user has a role. The role defines what the user can see, create, edit and delete in each module (work orders, assets, parts, settings…).
+
+### Subscription process
+
+- [Joining your company on Atlas CMMS](https://grashjs.github.io/user-guide/getting-started-(copie)/subscription-process/company-already-using-atlas-cmms.md): This page is for users whose company already uses Atlas CMMS. You don't create a company: an administrator adds you to the existing one, with a role (for example Technician or Requester) that defines what you can see and do.
+- [First time using Atlas CMMS](https://grashjs.github.io/user-guide/getting-started-(copie)/subscription-process/first-time-atlas-implementation.md): This page is for the first person in your company to sign up for Atlas CMMS. By creating the account, you also create your company's workspace, and you become its administrator: the user with full access to settings, users and data.
+- [Navigating Atlas CMMS](https://grashjs.github.io/user-guide/getting-started-(copie)/general-navigation-tips.md): This page explains how the Atlas CMMS screen is organized and gives a few tips to move around efficiently.
+
+## Initial setup and configuration
+
+### Setting
+
+- [General Settings](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/general-settings.md): The General Settings tab defines the default formats and preferences of your whole company: language, dates, currency, exports and brand color.
+
+#### Features
+
+- [Features](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/index.md): The Features tab lets you adapt each module of Atlas to your company: turn some modules on or off, and set the preferences of each one (form fields, custom fields, automatic assignment…).
+- [Work Orders settings](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/work-orders.md): The Work Orders settings let an administrator adapt work orders to the company: automatic assignment, notifications, costs, mobile display, and the fields of the work order form.
+- [Requests settings](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/requests.md): The Requests settings let an administrator decide what happens when a request is approved, keep requesters informed, and choose which fields appear in the request form.
+- [Assets settings](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/assets.md): The Assets settings let an administrator generate barcodes automatically for new assets and add custom fields to the asset form.
+- [Locations settings](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/locations.md): The Locations settings let an administrator add custom fields to the location form, and turn the Locations module on or off.
+- [Request Portals](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/request-portals.md): A request portal is a public web form that lets anyone submit a request without an Atlas account: visitors, tenants, production staff, subcontractors… Each portal has its own link and QR code.
+- [Parts Inventory settings](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/parts-inventory.md): The Parts Inventory settings let an administrator add custom fields to the part form.
+- [Meters settings](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/meters.md): The Meters settings let an administrator add custom fields to the meter form, and turn the Meters module on or off.
+- [Contractors settings](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/contractors.md): The Contractors settings let an administrator add custom fields to the contractor form, and turn the Contractors module on or off.
+- [Vendors settings](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/vendors.md): The Vendors settings let an administrator add custom fields to the vendor form, and turn the Vendors module on or off.
+- [Workflows](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/workflows.md): A workflow is an automatic rule that Atlas applies for you, built like a sentence: If something happens, And some conditions are met, Then Atlas does an action.
+- [Checklist Setting](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/checklist-setting.md): A checklist is a reusable list of tasks that technicians fill in when they carry out a work order: checks, measurements, notes, meter readings… Create a checklist once, then add it to as many work orders or preventive maintenance schedules as you need.
+- [Roles Setting](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/roles-setting.md): A role defines what a user can see and do in Atlas, module by module. Every user has one role.
+- [Integrations](https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/integrations.md): The Integrations tab lets you connect Atlas to the other software of your company: an ERP, a business intelligence tool, a messaging tool, an in-house application… It has three sub-tabs: Connectors, API Keys and Webhooks.
+
+### Configurations
+
+- [Categories](https://grashjs.github.io/user-guide/initial-setup-and-configuration/configurations/categories-configuration.md): Categories let you classify the items of Atlas, for example Electrical or Mechanical for work orders, Pumps or Vehicles for assets. They make lists easier to filter and reports easier to read: the analytics can show, for example, the costs or the number of work orders per category.
+
+### People and teams configuration
+
+- [People](https://grashjs.github.io/user-guide/initial-setup-and-configuration/people-and-teams-configuration/people-configuration.md): The People page lists all the users of your company. From there, an administrator invites new users, changes their role, hourly rate and working hours, and disables the users who no longer work with the company.
+- [Teams](https://grashjs.github.io/user-guide/initial-setup-and-configuration/people-and-teams-configuration/teams-configuration.md): A team is a group of users who work together, for example Electrical team or Building A maintenance. Instead of assigning a work order or a request to each person, you assign it to the team.
+
+### Vendors contractors records
+
+- [Vendors](https://grashjs.github.io/user-guide/initial-setup-and-configuration/vendors-contractors-records/vendor-configuration.md): A vendor is a supplier your company buys from, for example a spare parts distributor or an equipment manufacturer. Recording your vendors in Atlas lets you find their contact details quickly and link them to your assets, locations, parts and purchase requests.
+- [Contractors](https://grashjs.github.io/user-guide/initial-setup-and-configuration/vendors-contractors-records/contractor-configuration.md): A contractor is an external company or person that carries out work for your company, for example an elevator maintenance company or an electrician. Recording your contractors in Atlas keeps their contact and billing details in one place, and lets you link them to your assets, locations and parts.
+
+## Locations management
+
+### Introduction to locations
+
+- [What is a location?](https://grashjs.github.io/user-guide/locations-management/introduction-to-locations/definition.md): In Atlas CMMS, a location is a physical place where your assets are installed or where maintenance work is done: a site, a building, a floor, a room, a
+- [Parent and child locations](https://grashjs.github.io/user-guide/locations-management/introduction-to-locations/parent-location-child-location-hierarchy.md): Atlas organizes locations as a hierarchy, like folders and sub-folders:
+- [Accessing Locations](https://grashjs.github.io/user-guide/locations-management/accessing-locations.md): Path: left sidebar › Locations
+
+### Viewing locations
+
+- [Location views](https://grashjs.github.io/user-guide/locations-management/viewing-locations/views.md): Path: left sidebar › Locations
+- [Managing locations](https://grashjs.github.io/user-guide/locations-management/viewing-locations/managing-locations.md): Path: left sidebar › Locations
+
+## Parts/Inventory management
+
+- [Accessing Parts/Inventory](https://grashjs.github.io/user-guide/parts-inventory-management/accessing-parts-inventory.md): Path: left sidebar › Parts/Inventory › Parts or Sets of Parts
+
+### Parts
+
+- [Viewing the parts inventory](https://grashjs.github.io/user-guide/parts-inventory-management/parts/viewing-parts-inventory.md): Path: left sidebar › Parts/Inventory › Parts
+- [Adding new parts](https://grashjs.github.io/user-guide/parts-inventory-management/parts/adding-new-parts.md): Path: left sidebar › Parts/Inventory › Parts › + Parts
+- [Modifying part details](https://grashjs.github.io/user-guide/parts-inventory-management/parts/modifying-part-details.md): Path: left sidebar › Parts/Inventory › Parts › click a part
+- [Sets of parts](https://grashjs.github.io/user-guide/parts-inventory-management/sets-of-parts.md): Path: left sidebar › Parts/Inventory › Sets of Parts (or the Sets Of Parts tab of the Parts & Inventory page)
+
+### Updating inventory quantities
+
+- [Updating quantities manually](https://grashjs.github.io/user-guide/parts-inventory-management/updating-inventory-quantities/manual-update.md): Path: left sidebar › Parts/Inventory › Parts › click a part › Restock (cart icon)
+- [Automatic stock updates](https://grashjs.github.io/user-guide/parts-inventory-management/updating-inventory-quantities/automatic-update.md): Atlas updates the stock of a part as soon as it is added to a work order, not when the work order is completed.
+
+## Assets management
+
+### Introduction to assets
+
+- [What is an asset?](https://grashjs.github.io/user-guide/assets-management/introduction-to-assets/definition.md): In Atlas CMMS, an asset is a piece of equipment that your team maintains: a machine, a vehicle, a generator, an HVAC unit, a pump, a server…
+- [Parent and child assets](https://grashjs.github.io/user-guide/assets-management/introduction-to-assets/parent-asset-child-asset-hierarchy.md): Atlas organizes assets as a hierarchy:
+- [Accessing Assets](https://grashjs.github.io/user-guide/assets-management/accessing-assets.md): Path: left sidebar › Assets
+- [Viewing assets](https://grashjs.github.io/user-guide/assets-management/viewing-assets.md): Path: left sidebar › Assets
+
+### Adding new asset
+
+- [Creating an asset](https://grashjs.github.io/user-guide/assets-management/adding-new-asset/manual-creation.md): Path: left sidebar › Assets › + Asset
+- [Importing assets from a spreadsheet](https://grashjs.github.io/user-guide/assets-management/adding-new-asset/importing-from-a-template.md): Path: left sidebar › Assets › ▾ (arrow next to + Asset) › Import from a spreadsheet or CSV
+- [Modifying an asset](https://grashjs.github.io/user-guide/assets-management/modifying-existing-assets-details.md): Path: left sidebar › Assets › click an asset › Edit
+- [Asset details](https://grashjs.github.io/user-guide/assets-management/asset-details.md): Path: left sidebar › Assets › click an asset
+- [Asset status and downtimes](https://grashjs.github.io/user-guide/assets-management/asset-status-and-downtimes.md): Path: left sidebar › Assets › click an asset › status menu (Details tab) or Downtimes tab
+
+## Workflows management
+
+- [Workflows management: overview](https://grashjs.github.io/user-guide/workflows-management/general-overview.md): This part of the guide covers the day-to-day maintenance work in Atlas: how a need is reported, turned into a job, planned, carried out and closed.
+
+### Work order
+
+- [What is a work order?](https://grashjs.github.io/user-guide/workflows-management/work-order/definition.md): A work order (WO) is a maintenance job to do: what to do, where, on which asset, by whom and by when. Technicians use it to carry out the job and record what they did: time spent, parts used, costs, tasks completed.
+
+#### Managing Manual Work Orders
+
+- [Accessing Work Orders](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/readme.md): Path: left sidebar › Work Orders
+- [Viewing work orders](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/viewing-work-orders.md): Path: left sidebar › Work Orders
+- [Creating a work order](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/creating-a-manual-work-order.md): Path: left sidebar › Work Orders › + Work Order
+- [Work order permissions and notifications](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/work-order-permissions-and-notifications.md): What a user can do with work orders depends on their role. See Roles for the default roles and how to create custom ones.
+
+##### Editing work orders
+
+- [Carrying out a work order: details, status and timer](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/editing-work-orders/using-timer-effectively.md): Path: left sidebar › Work Orders › click a work order
+- [Comments](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/editing-work-orders/comments.md): Path: left sidebar › Work Orders › click a work order › Comments
+- [Adding parts to a work order](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/editing-work-orders/add-parts.md): Path: left sidebar › Work Orders › click a work order › Details › Parts › + Add Parts
+- [Adding an additional cost](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/editing-work-orders/add-additional-cost.md): Path: left sidebar › Work Orders › click a work order › Details › Additional Costs › Add additional Cost
+- [Filling out tasks and checklists](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/editing-work-orders/fill-out-checklists.md): Path: left sidebar › Work Orders › click a work order › Details › Tasks
+- [Adding time (labor)](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/editing-work-orders/add-labor-information.md): Path: left sidebar › Work Orders › click a work order › Details › Labors › Add Time
+- [Linking work orders](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/editing-work-orders/link-work-order.md): Path: left sidebar › Work Orders › click a work order › ⋮ › Link (or Details › Links › Link Work Orders)
+- [Stopping the timer and completing a work order](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/editing-work-orders/stop-timer-and-mark-as-complete.md): Path: left sidebar › Work Orders › click a work order › Timer running / status › Complete
+- [Completing a work order: feedback and signature](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/editing-work-orders/work-order-completion-and-feedback.md): Path: left sidebar › Work Orders › click a work order › status › Complete
+- [Editing and reassigning a work order](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/editing-work-orders/reassign-work-order.md): Path: left sidebar › Work Orders › click a work order › pencil icon
+- [Printing, emailing, copying and archiving a work order](https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/printing-and-archiving-a-work-order.md): Path: left sidebar › Work Orders › click a work order › ⋮ (three dots, top right of the panel)
+
+### Preventive Maintenance
+
+- [What is preventive maintenance?](https://grashjs.github.io/user-guide/workflows-management/preventive-maintenance-pm/definition.md): Preventive maintenance (PM) is maintenance done before a breakdown, at regular intervals: inspect an HVAC unit every quarter, change the oil of a generator
+- [Managing preventive maintenance](https://grashjs.github.io/user-guide/workflows-management/preventive-maintenance-pm/managing-pm.md): Path: left sidebar › Preventive Maintenance
+
+### Meters
+
+- [What is a meter?](https://grashjs.github.io/user-guide/workflows-management/meters/definition.md): A meter is a counter or a gauge that measures the use, the consumption or the condition of an asset: hours of operation, kilometers, pieces produced, fuel
+- [Managing meters](https://grashjs.github.io/user-guide/workflows-management/meters/managing-meters.md): Path: left sidebar › Meters
+
+### Requests
+
+- [What is a request?](https://grashjs.github.io/user-guide/workflows-management/work-requests/introduction.md): A request is a message that says: something needs maintenance. Anyone in the company can send one: a machine operator, a supervisor, office staff… not only the maintenance team.
+- [Accessing Requests](https://grashjs.github.io/user-guide/workflows-management/work-requests/accessing-work-requests.md): Path: left sidebar › Requests
+- [Viewing requests](https://grashjs.github.io/user-guide/workflows-management/work-requests/viewing-work-requests.md): Path: left sidebar › Requests
+- [Creating a request](https://grashjs.github.io/user-guide/workflows-management/work-requests/creating-a-work-request.md): Path: left sidebar › Requests › + Request
+- [Request permissions and notifications](https://grashjs.github.io/user-guide/workflows-management/work-requests/work-requests-permissions-and-notifications.md): What a user can do with requests depends on their role. See Roles.
+- [Editing or deleting a request](https://grashjs.github.io/user-guide/workflows-management/work-requests/editing-a-work-requests.md): Path: left sidebar › Requests › click a pending request › pencil icon
+- [Following a request after the decision](https://grashjs.github.io/user-guide/workflows-management/work-requests/viewing-specific-request-status-and-feedback.md): When a request is approved:
+
+## Statistics
+
+### Work Orders
+
+- [Status Report](https://grashjs.github.io/user-guide/analytics/work-orders/status-report.md): Path: left sidebar › Statistics › Work Orders › Status Report
+- [Work Order analysis](https://grashjs.github.io/user-guide/analytics/work-orders/work-order-analysis-dashboard.md): Path: left sidebar › Statistics › Work Orders › Work Order analysis
+- [Work Order Aging](https://grashjs.github.io/user-guide/analytics/work-orders/work-order-aging-dashboard.md): Path: left sidebar › Statistics › Work Orders › Work Order Aging
+- [Time and Cost](https://grashjs.github.io/user-guide/analytics/work-orders/time-and-cost-dashboard.md): Path: left sidebar › Statistics › Work Orders › Time and Cost
+
+### Assets
+
+- [Reliability Dashboard](https://grashjs.github.io/user-guide/analytics/assets/reliability-dashboard.md): Path: left sidebar › Statistics › Assets › Reliability Dashboard
+- [Total Maintenance Cost](https://grashjs.github.io/user-guide/analytics/assets/asset-cost-analysis.md): Path: left sidebar › Statistics › Assets › Total Maintenance Cost
+
+### Parts
+
+- [Parts Consumption](https://grashjs.github.io/user-guide/analytics/parts/parts-consumption.md): Path: left sidebar › Statistics › Parts › Parts Consumption
+
+### Requests
+
+- [Request Analysis](https://grashjs.github.io/user-guide/analytics/request-analysis-dashboard/request-analysis.md): Path: left sidebar › Statistics › Requests › Request Analysis
+
+## Tips & annexes
+
+- [Tip 1: Choosing the priority of a work order](https://grashjs.github.io/user-guide/tips-annexes/tip-1-priority-assignment.md): Atlas has four priorities: None, Low, Medium and High. To choose consistently, look at two questions:
+- [Tip 2: When to reassign a work order](https://grashjs.github.io/user-guide/tips-annexes/tip-2-reassigning-work-order.md): Reassigning a work order means giving it to another person or team: changing its Primary Worker, Additional Workers or Team. To do it, see Reassign Work Order.
+- [Tip 3: When to link work orders](https://grashjs.github.io/user-guide/tips-annexes/tip-3-linking-work-orders.md): Links show how work orders depend on each other. To create one, open a work order and use ⋮ › Link, or Link Work Orders in the Links block. The steps and the list of link types are in Link Work Order.
+- [Annex 1: Choosing the frequency of a preventive maintenance](https://grashjs.github.io/user-guide/tips-annexes/annex-1-frequency-for-a-pm-task.md): The frequency of a preventive maintenance (every N days, weeks, months or years) is a balance: too often wastes time and parts; not often enough lets breakdowns happen.
+- [Annex 2: Resetting or changing your password](https://grashjs.github.io/user-guide/tips-annexes/annex-2-password-reset.md): On the sign-in page, click Lost password ? under the password field.
+- [Annex 3: What to do when you meet an error](https://grashjs.github.io/user-guide/tips-annexes/annex-3-error-handling.md): If Atlas shows an error message or does not behave as expected:

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://grashjs.github.io/user-guide/sitemap.xml.gz
+Sitemap: https://grashjs.github.io/user-guide/sitemap.xml

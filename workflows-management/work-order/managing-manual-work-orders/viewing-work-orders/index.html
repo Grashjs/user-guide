@@ -3,372 +3,541 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/user-guide">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="3.6.0.794877841565">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850206092191">
 
     <!-- See retype.com -->
-    <meta name="generator" content="Retype 3.6.0">
+    <meta name="generator" content="Retype 4.6.0">
 
     <!-- Primary Meta Tags -->
     <title>Viewing work orders | Atlas CMMS docs</title>
     <meta name="title" content="Viewing work orders | Atlas CMMS docs">
-    <meta name="description" content="Once in the Work Orders section, the user will be presented with a comprehensive table view that displays all the active work orders within the...">
+    <meta name="description" content="Path: left sidebar › Work Orders">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/viewing-work-orders/">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://grashjs.github.io/user-guide/sitemap.xml">
 
-    <!-- Open Graph / Facebook -->
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/viewing-work-orders/">
     <meta property="og:title" content="Viewing work orders | Atlas CMMS docs">
-    <meta property="og:description" content="Once in the Work Orders section, the user will be presented with a comprehensive table view that displays all the active work orders within the...">
+    <meta property="og:description" content="Path: left sidebar › Work Orders">
     <meta property="og:image" content="https://grashjs.github.io/user-guide/static/img/rev6/image94.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Viewing work orders | Atlas CMMS docs">
+    <meta property="og:site_name" content="Atlas CMMS docs">
+    <meta property="og:locale" content="en_US">
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/viewing-work-orders/">
-    <meta property="twitter:title" content="Viewing work orders | Atlas CMMS docs">
-    <meta property="twitter:description" content="Once in the Work Orders section, the user will be presented with a comprehensive table view that displays all the active work orders within the...">
-    <meta property="twitter:image" content="https://grashjs.github.io/user-guide/static/img/rev6/image94.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/viewing-work-orders/">
+    <meta name="twitter:title" content="Viewing work orders | Atlas CMMS docs">
+    <meta name="twitter:description" content="Path: left sidebar › Work Orders">
+    <meta name="twitter:image" content="https://grashjs.github.io/user-guide/static/img/rev6/image94.png">
+    <meta name="twitter:image:alt" content="Viewing work orders | Atlas CMMS docs">
 
-    <script data-cfasync="false">(function () { var el = document.documentElement, m = localStorage.getItem("doc_theme"), wm = window.matchMedia; if (m === "dark" || (!m && wm && wm("(prefers-color-scheme: dark)").matches)) { el.classList.add("dark") } else { el.classList.remove("dark") } })();</script>
+    <!-- Alternate Markdown -->
+    <link rel="alternate" type="text/markdown" href="https://grashjs.github.io/user-guide/workflows-management/work-order/managing-manual-work-orders/viewing-work-orders.md">
 
-    <link href="../../../../resources/css/retype.css?v=3.6.0.794877841565" rel="stylesheet">
+    <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <script data-cfasync="false" src="../../../../resources/js/config.js?v=3.6.0.794877841565" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="../../../../resources/js/retype.js?v=3.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../../resources/js/lunr.js?v=3.6.0.794877841565" data-turbo-eval="false" defer></script>
+    <link href="../../../../resources/css/retype.css?v=4.6.0.850206092191" rel="stylesheet">
 
-    <link rel="stylesheet" href="/pages/Grashjs/user-guide/static/custom.css" />
+    <script data-cfasync="false" src="../../../../resources/js/config.js?v=4.6.0.850206092191" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../../resources/js/lunr.js?v=4.6.0.850206092191" data-turbo-eval="false" defer></script>
+
+    <link rel="stylesheet" href="/user-guide/pages/Grashjs/user-guide/static/custom.css" />
 </head>
 <body>
-    <div id="docs-app" class="relative text-base antialiased text-gray-700 bg-white font-body dark:bg-dark-850 dark:text-dark-300">
-        <div class="absolute bottom-0 left-0 bg-gray-100 dark:bg-dark-800" style="top: 5rem; right: 50%"></div>
+    <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
+    <div class="absolute bottom-0 left-0" style="top: 5rem; right: 50%"></div>
+
+    <header id="retype-header" class="sticky top-0 z-30 flex w-full h-16 bg-header-bg border-b border-header-border md:h-20">
+        <div class="container relative flex items-center justify-between pr-6 grow md:justify-start">
+            <!-- Mobile menu button skeleton -->
+            <button v-cloak class="skeleton retype-mobile-menu-button flex items-center justify-center shrink-0 overflow-hidden dark:text-white focus:outline-hidden rounded-full w-10 h-10 ml-3.5 md:hidden"><svg xmlns="http://www.w3.org/2000/svg" class="mb-px shrink-0" width="24" height="24" viewBox="0 0 24 24" role="presentation" style="margin-bottom: 0px;"><g fill="currentColor"><path d="M2 4h20v2H2zM2 11h20v2H2zM2 18h20v2H2z"></path></g></svg></button>
+            <div v-cloak id="retype-sidebar-left-toggle-button"></div>
     
-        <header id="docs-site-header" class="sticky top-0 z-30 flex w-full h-16 bg-white border-b border-gray-200 md:h-20 dark:bg-dark-850 dark:border-dark-650">
-            <div class="container relative flex items-center justify-between pr-6 grow md:justify-start">
-                <!-- Mobile menu button skeleton -->
-                <button v-cloak class="skeleton docs-mobile-menu-button flex items-center justify-center shrink-0 overflow-hidden dark:text-white focus:outline-none rounded-full w-10 h-10 ml-3.5 md:hidden"><svg xmlns="http://www.w3.org/2000/svg" class="mb-px shrink-0" width="24" height="24" viewBox="0 0 24 24" role="presentation" style="margin-bottom: 0px;"><g fill="currentColor"><path d="M2 4h20v2H2zM2 11h20v2H2zM2 18h20v2H2z"></path></g></svg></button>
-                <div v-cloak id="docs-sidebar-toggle"></div>
-        
-                <!-- Logo -->
-                <div class="flex items-center justify-between h-full py-2 md:w-75">
-                    <div class="flex items-center px-2 md:px-6">
-                        <a id="docs-site-logo" href="../../../../" class="flex items-center leading-snug text-xl">
-                            <span class="w-10 mr-2 grow-0 shrink-0 overflow-hidden">
-                                <img class="max-h-10 dark:hidden md:inline-block" src="../../../../static/img/logo.png">
-                                <img class="max-h-10 hidden dark:inline-block" src="../../../../static/img/logo.png">
-                            </span>
-                            <span class="dark:text-white font-semibold line-clamp-1 md:line-clamp-2">Atlas CMMS docs</span>
-                        </a>
-                    </div>
-        
-                    <span class="hidden h-8 border-r md:inline-block dark:border-dark-650"></span>
+            <!-- Logo -->
+            <div class="flex items-center justify-between h-full py-2 md:w-75">
+                <div class="flex items-center px-2 md:px-6">
+                    <a id="retype-branding-logo" href="https://grashjs.github.io/user-guide/" class="flex items-center leading-snug text-xl">
+                        <span class="w-10 mr-2 grow-0 shrink-0 overflow-hidden">
+                            <img class="max-h-10 md:inline-block" src="../../../../static/img/logo.png" alt="" width="40" height="40">
+                        </span>
+                        <span class="dark:text-white font-bold line-clamp-1 md:line-clamp-2">Atlas CMMS docs</span>
+                    </a>
                 </div>
-        
-                <div class="flex justify-between md:grow">
-                    <!-- Top Nav -->
-                    <nav class="hidden md:flex">
-                        <ul class="flex flex-col mb-4 md:pl-16 md:mb-0 md:flex-row md:items-center">
-                            <li class="mr-6">
-                                <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-blue-500 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-200" href="https://atlas-cmms.com">Atlas CMMS</a>
-                            </li>
-                            <li class="mr-6">
-                                <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-blue-500 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-200" href="../../../../workflows-management/work-order/definition/">Worker Order</a>
-                            </li>
-                            <li class="mr-6">
-                                <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-blue-500 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-200" href="../../../../workflows-management/preventive-maintenance-pm/definition/">Preventive Maintenance</a>
-                            </li>
-                            <li class="mr-6">
-                                <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-blue-500 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-200" href="../../../../analytics/work-orders/status-report/">Analytics</a>
-                            </li>
-        
-                        </ul>
-                    </nav>
-        
-                    <!-- Header Right Skeleton -->
-                    <div v-cloak class="flex justify-end grow skeleton">
-        
-                        <!-- Search input mock -->
-                        <div class="relative hidden w-40 lg:block lg:max-w-sm lg:ml-auto">
-                            <div class="absolute flex items-center justify-center h-full pl-3 dark:text-dark-300">
-                                <svg xmlns="http://www.w3.org/2000/svg" class="icon-base" width="16" height="16" viewBox="0 0 24 24" aria-labelledby="icon" role="presentation" style="margin-bottom: 1px;"><g fill="currentColor" ><path d="M21.71 20.29l-3.68-3.68A8.963 8.963 0 0020 11c0-4.96-4.04-9-9-9s-9 4.04-9 9 4.04 9 9 9c2.12 0 4.07-.74 5.61-1.97l3.68 3.68c.2.19.45.29.71.29s.51-.1.71-.29c.39-.39.39-1.03 0-1.42zM4 11c0-3.86 3.14-7 7-7s7 3.14 7 7c0 1.92-.78 3.66-2.04 4.93-.01.01-.02.01-.02.01-.01.01-.01.01-.01.02A6.98 6.98 0 0111 18c-3.86 0-7-3.14-7-7z" ></path></g></svg>
-                            </div>
-                            <input class="w-full h-10 placeholder-gray-400 transition-colors duration-200 ease-in bg-gray-200 border border-transparent rounded md:text-sm hover:bg-white hover:border-gray-300 focus:outline-none focus:bg-white focus:border-gray-500 dark:bg-dark-600 dark:border-dark-600 dark:placeholder-dark-400" style="padding: 0.625rem 0.75rem 0.625rem 2rem" type="text" placeholder="Search">
-                        </div>
-        
-                        <!-- Mobile search button -->
-                        <div class="flex items-center justify-center w-10 h-10 lg:hidden">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="shrink-0 icon-base" width="20" height="20" viewBox="0 0 24 24" aria-labelledby="icon" role="presentation" style="margin-bottom: 0px;"><g fill="currentColor" ><path d="M21.71 20.29l-3.68-3.68A8.963 8.963 0 0020 11c0-4.96-4.04-9-9-9s-9 4.04-9 9 4.04 9 9 9c2.12 0 4.07-.74 5.61-1.97l3.68 3.68c.2.19.45.29.71.29s.51-.1.71-.29c.39-.39.39-1.03 0-1.42zM4 11c0-3.86 3.14-7 7-7s7 3.14 7 7c0 1.92-.78 3.66-2.04 4.93-.01.01-.02.01-.02.01-.01.01-.01.01-.01.02A6.98 6.98 0 0111 18c-3.86 0-7-3.14-7-7z" ></path></g></svg>
-                        </div>
-        
-                        <!-- Dark mode switch placeholder -->
-                        <div class="w-10 h-10 lg:ml-2"></div>
-        
-                        <!-- History button -->
-                        <div class="flex items-center justify-center w-10 h-10" style="margin-right: -0.625rem;">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="shrink-0 icon-base" width="22" height="22" viewBox="0 0 24 24" aria-labelledby="icon" role="presentation" style="margin-bottom: 0px;"><g fill="currentColor" ><g ><path d="M12.01 6.01c-.55 0-1 .45-1 1V12a1 1 0 00.4.8l3 2.22a.985.985 0 001.39-.2.996.996 0 00-.21-1.4l-2.6-1.92V7.01c.02-.55-.43-1-.98-1z"></path><path d="M12.01 1.91c-5.33 0-9.69 4.16-10.05 9.4l-.29-.26a.997.997 0 10-1.34 1.48l1.97 1.79c.19.17.43.26.67.26s.48-.09.67-.26l1.97-1.79a.997.997 0 10-1.34-1.48l-.31.28c.34-4.14 3.82-7.41 8.05-7.41 4.46 0 8.08 3.63 8.08 8.09s-3.63 8.08-8.08 8.08c-2.18 0-4.22-.85-5.75-2.4a.996.996 0 10-1.42 1.4 10.02 10.02 0 007.17 2.99c5.56 0 10.08-4.52 10.08-10.08.01-5.56-4.52-10.09-10.08-10.09z"></path></g></g></svg>
-                        </div>
-                    </div>
-        
-                    <div v-cloak class="flex justify-end grow">
-                        <div id="docs-mobile-search-button"></div>
-                        <doc-search-desktop></doc-search-desktop>
-        
-                        <doc-theme-switch class="lg:ml-2"></doc-theme-switch>
-                        <doc-history></doc-history>
-                    </div>
+    
+                <span class="hidden h-8 border-r md:inline-block border-base-border"></span>
+            </div>
+    
+            <div class="flex justify-between md:grow">
+                <!-- Top Nav -->
+                <nav id="retype-header-nav" class="hidden md:flex">
+                    <ul class="flex flex-col mb-4 md:pl-16 md:mb-0 md:flex-row md:items-center">
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="https://atlas-cmms.com">Atlas CMMS</a>
+                        </li>
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../../../workflows-management/work-order/definition/">Work Order</a>
+                        </li>
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../../../workflows-management/preventive-maintenance-pm/definition/">Preventive Maintenance</a>
+                        </li>
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../../../analytics/">Statistics</a>
+                        </li>
+    
+                    </ul>
+                </nav>
+    
+                <div v-cloak class="flex justify-end grow">
+                    <div id="retype-mobile-search-button"></div>
+                    <doc-search-desktop></doc-search-desktop>
+    
+                    <doc-theme-switch class="lg:ml-2"></doc-theme-switch>
+                    <doc-history></doc-history>
                 </div>
             </div>
-        </header>
-    
-        <div class="container relative flex bg-white">
-            <!-- Sidebar Skeleton -->
-            <div v-cloak class="fixed flex flex-col shrink-0 duration-300 ease-in-out bg-gray-100 border-gray-200 sidebar top-20 w-75 border-r h-screen md:sticky transition-transform skeleton dark:bg-dark-800 dark:border-dark-650">
-            
-                <!-- Render this div, if config.showSidebarFilter is `true` -->
-                <div class="flex items-center h-16 px-6">
-                    <input class="w-full h-8 px-3 py-2 transition-colors duration-200 ease-linear bg-white border border-gray-200 rounded shadow-none text-sm focus:outline-none focus:border-gray-600 dark:bg-dark-600 dark:border-dark-600" type="text" placeholder="Filter">
-                </div>
-            
-                <div class="pl-6 mt-1 mb-4">
-                    <div class="w-32 h-3 mb-4 bg-gray-200 rounded-full loading dark:bg-dark-600"></div>
-                    <div class="w-48 h-3 mb-4 bg-gray-200 rounded-full loading dark:bg-dark-600"></div>
-                    <div class="w-40 h-3 mb-4 bg-gray-200 rounded-full loading dark:bg-dark-600"></div>
-                    <div class="w-32 h-3 mb-4 bg-gray-200 rounded-full loading dark:bg-dark-600"></div>
-                    <div class="w-48 h-3 mb-4 bg-gray-200 rounded-full loading dark:bg-dark-600"></div>
-                    <div class="w-40 h-3 mb-4 bg-gray-200 rounded-full loading dark:bg-dark-600"></div>
-                </div>
-            
-                <div class="shrink-0 mt-auto bg-transparent dark:border-dark-650">
-                    <a class="flex items-center justify-center flex-nowrap h-16 text-gray-400 dark:text-dark-400 hover:text-gray-700 dark:hover:text-dark-300 transition-colors duration-150 ease-in docs-powered-by" target="_blank" href="https://retype.com/" rel="noopener">
+        </div>
+    </header>
+
+
+    <div id="retype-container" class="container relative flex bg-white">
+        <!-- Sidebar Skeleton -->
+        <div v-cloak class="fixed flex flex-col shrink-0 duration-300 ease-in-out bg-sidebar-left-bg border-sidebar-left-border sidebar top-20 w-75 border-r h-screen md:sticky transition-transform skeleton">
+        
+            <div class="flex items-center h-16 px-6">
+                <input id="retype-filter-input-mock" class="w-full h-10 pl-8 px-3 py-2 transition-colors duration-200 ease-linear bg-filter-bg border border-filter-border rounded-lg shadow-none md:text-sm hover:border-filter-border-hover focus:outline-hidden focus:border-filter-border-focus placeholder-filter-placeholder" type="text">
+            </div>
+        
+            <div class="pl-6 mt-1 mb-4">
+                <div class="w-32 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-48 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-40 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-32 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-48 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-40 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+            </div>
+        
+            <div class="shrink-0 mt-auto bg-transparent dark:border-base-border">
+                <a class="flex items-center justify-center flex-nowrap h-16 text-gray-350 dark:text-dark-400 hover:text-gray-600 dark:hover:text-dark-300 transition-colors duration-150 ease-in docs-powered-by" target="_blank" href="https://retype.com/" rel="noopener">
+                    <span class="text-xs whitespace-nowrap">Powered by</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="ml-2" fill="currentColor" width="96" height="20" overflow="visible"><path d="M0 0v20h13.59V0H0zm11.15 17.54H2.44V2.46h8.71v15.08zM15.8 20h2.44V4.67L15.8 2.22zM20.45 6.89V20h2.44V9.34z"/><g><path d="M40.16 8.44c0 1.49-.59 2.45-1.75 2.88l2.34 3.32h-2.53l-2.04-2.96h-1.43v2.96h-2.06V5.36h3.5c1.43 0 2.46.24 3.07.73s.9 1.27.9 2.35zm-2.48 1.1c.26-.23.38-.59.38-1.09 0-.5-.13-.84-.4-1.03s-.73-.28-1.39-.28h-1.54v2.75h1.5c.72 0 1.2-.12 1.45-.35zM51.56 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92h4.74v1.83h-6.79V5.36h6.64zM60.09 7.15v7.48h-2.06V7.15h-2.61V5.36h7.28v1.79h-2.61zM70.81 14.64h-2.06v-3.66l-3.19-5.61h2.23l1.99 3.45 1.99-3.45H74l-3.19 5.61v3.66zM83.99 6.19c.65.55.97 1.4.97 2.55s-.33 1.98-1 2.51-1.68.8-3.04.8h-1.23v2.59h-2.06V5.36h3.26c1.42 0 2.45.28 3.1.83zm-1.51 3.65c.25-.28.37-.69.37-1.22s-.16-.92-.48-1.14c-.32-.23-.82-.34-1.5-.34H79.7v3.12h1.38c.68 0 1.15-.14 1.4-.42zM95.85 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92H96v1.83h-6.79V5.36h6.64z"/></g></svg>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Sidebar component -->
+        <doc-sidebar v-cloak>
+            <template #sidebar-footer>
+                <div class="shrink-0 mt-auto border-t md:bg-transparent md:border-none dark:border-base-border">
+        
+                    <div class="py-3 px-6 md:hidden border-b dark:border-base-border">
+                        <nav>
+                            <ul class="flex flex-wrap justify-center items-center">
+                                <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="https://atlas-cmms.com">Atlas CMMS</a>
+                                </li>
+                                <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../../../workflows-management/work-order/definition/">Work Order</a>
+                                </li>
+                                <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../../../workflows-management/preventive-maintenance-pm/definition/">Preventive Maintenance</a>
+                                </li>
+                                <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../../../analytics/">Statistics</a>
+                                </li>
+        
+                            </ul>
+                        </nav>
+                    </div>
+        
+                    <a class="flex items-center justify-center flex-nowrap h-16 text-gray-350 dark:text-dark-400 hover:text-gray-600 dark:hover:text-dark-300 transition-colors duration-150 ease-in docs-powered-by" target="_blank" href="https://retype.com/" rel="noopener">
                         <span class="text-xs whitespace-nowrap">Powered by</span>
                         <svg xmlns="http://www.w3.org/2000/svg" class="ml-2" fill="currentColor" width="96" height="20" overflow="visible"><path d="M0 0v20h13.59V0H0zm11.15 17.54H2.44V2.46h8.71v15.08zM15.8 20h2.44V4.67L15.8 2.22zM20.45 6.89V20h2.44V9.34z"/><g><path d="M40.16 8.44c0 1.49-.59 2.45-1.75 2.88l2.34 3.32h-2.53l-2.04-2.96h-1.43v2.96h-2.06V5.36h3.5c1.43 0 2.46.24 3.07.73s.9 1.27.9 2.35zm-2.48 1.1c.26-.23.38-.59.38-1.09 0-.5-.13-.84-.4-1.03s-.73-.28-1.39-.28h-1.54v2.75h1.5c.72 0 1.2-.12 1.45-.35zM51.56 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92h4.74v1.83h-6.79V5.36h6.64zM60.09 7.15v7.48h-2.06V7.15h-2.61V5.36h7.28v1.79h-2.61zM70.81 14.64h-2.06v-3.66l-3.19-5.61h2.23l1.99 3.45 1.99-3.45H74l-3.19 5.61v3.66zM83.99 6.19c.65.55.97 1.4.97 2.55s-.33 1.98-1 2.51-1.68.8-3.04.8h-1.23v2.59h-2.06V5.36h3.26c1.42 0 2.45.28 3.1.83zm-1.51 3.65c.25-.28.37-.69.37-1.22s-.16-.92-.48-1.14c-.32-.23-.82-.34-1.5-.34H79.7v3.12h1.38c.68 0 1.15-.14 1.4-.42zM95.85 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92H96v1.83h-6.79V5.36h6.64z"/></g></svg>
                     </a>
                 </div>
+            </template>
+        </doc-sidebar>
+
+        <div class="grow min-w-0 bg-body-bg">
+            <!-- Render "toolbar" template here on api pages --><!-- Render page content -->
+<div class="flex">
+    <div id="retype-main" class="min-w-0 p-4 grow md:px-16">
+        <main class="relative pb-12 lg:pt-2">
+            <div class="relative retype-markdown" id="retype-content">
+                <!-- Rendered if sidebar right is enabled -->
+                <div id="retype-sidebar-right-toggle"></div>
+                <doc-page-actions></doc-page-actions>
+
+                <!-- Page content  -->
+<h1 id="viewing-work-orders">Viewing work orders</h1>
+<p><strong>Path:</strong> left sidebar › <strong>Work Orders</strong></p>
+<h2 id="toolbar">Toolbar</h2>
+<figure class="content-center">
+    <img src="../../../../static/img/rev6/image94.png" alt="Toolbar of the Work Orders page" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1599" height="449" />
+    <figcaption class="caption">Toolbar of the Work Orders page</figcaption>
+</figure>
+<retype-table copy-text="| Element | What it does |
+|---|---|
+| **List View** / **Calendar View** / **Workload View** | Show the work orders as a table, on a calendar or as a workload plan per user. **Column View** is shown but not available yet. |
+| Funnel icon | Opens **More Filters**. See [More Filters](#more-filters). |
+| **None, Low, Medium, High** | Filters by priority. See [Priority and status filters](#priority-and-status-filters). |
+| **Open, In Progress, On Hold** | Filters by status. By default, complete work orders are hidden. |
+| **Search** | Searches the work orders by the text you type. |
+| **⋮** (three dots) | Opens **Export work orders** and **Export cost and time**. See [Export and import](#export-and-import). |
+| **+ Work Order** | Opens the form to create a work order. See [Creating a Manual Work Order](creating-a-manual-work-order.md). |
+| **▾** (arrow next to + Work Order) | Opens **Import from a spreadsheet or CSV**. |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Element</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>List View</strong> / <strong>Calendar View</strong> / <strong>Workload View</strong></td>
+<td>Show the work orders as a table, on a calendar or as a workload plan per user. <strong>Column View</strong> is shown but not available yet.</td>
+</tr>
+<tr>
+<td>Funnel icon</td>
+<td>Opens <strong>More Filters</strong>. See <doc-anchor-trigger to="#more-filters">More Filters</doc-anchor-trigger>.</td>
+</tr>
+<tr>
+<td><strong>None, Low, Medium, High</strong></td>
+<td>Filters by priority. See <doc-anchor-trigger to="#priority-and-status-filters">Priority and status filters</doc-anchor-trigger>.</td>
+</tr>
+<tr>
+<td><strong>Open, In Progress, On Hold</strong></td>
+<td>Filters by status. By default, complete work orders are hidden.</td>
+</tr>
+<tr>
+<td><strong>Search</strong></td>
+<td>Searches the work orders by the text you type.</td>
+</tr>
+<tr>
+<td><strong>⋮</strong> (three dots)</td>
+<td>Opens <strong>Export work orders</strong> and <strong>Export cost and time</strong>. See <doc-anchor-trigger to="#export-and-import">Export and import</doc-anchor-trigger>.</td>
+</tr>
+<tr>
+<td><strong>+ Work Order</strong></td>
+<td>Opens the form to create a work order. See <a href="../creating-a-manual-work-order/">Creating a Manual Work Order</a>.</td>
+</tr>
+<tr>
+<td><strong>▾</strong> (arrow next to + Work Order)</td>
+<td>Opens <strong>Import from a spreadsheet or CSV</strong>.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<h2 id="list-view">List View</h2>
+<p>The table shows, for each work order: <strong>ID</strong>, <strong>Status</strong>, <strong>Title</strong>, <strong>Priority</strong>, <strong>Description</strong>, <strong>Assigned To</strong>, <strong>Location Name</strong>, <strong>Location Address</strong>, <strong>Category</strong>, <strong>Asset Name</strong>, <strong>Due Date</strong>, <strong>Days Since Creation</strong>, <strong>Files</strong>, <strong>Requested By</strong> and more. Scroll to the right to see all the columns.</p>
+<ul>
+<li>The <strong>status</strong> is shown with a colored dot: grey for <em>Open</em>, green for <em>In Progress</em>, orange for <em>On Hold</em>.</li>
+<li>The <strong>priority</strong> is shown with a colored tag: <em>High</em> (red), <em>Medium</em> (orange), <em>Low</em> (blue), <em>None</em>.</li>
+</ul>
+<p>Click a row to open the work order. See <a href="../editing-work-orders/using-timer-effectively/">Using The Timer and Work Orders Status Effectively</a>.</p>
+<h2 id="priority-and-status-filters">Priority and status filters</h2>
+<p>Click the priority filter (<strong>None, Low, Medium, High</strong>) and check the priorities to show.</p>
+<figure class="content-center">
+    <img src="../../../../static/img/rev6/image100.png" alt="The priority filter" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="414" height="368" />
+    <figcaption class="caption">The priority filter</figcaption>
+</figure>
+<p>Click the status filter (<strong>Open, In Progress, On Hold</strong>) and check the statuses to show. Check <strong>Complete</strong> to see the finished work orders too.</p>
+<figure class="content-center">
+    <img src="../../../../static/img/image266.png" alt="The status filter" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="414" height="368" />
+    <figcaption class="caption">The status filter</figcaption>
+</figure>
+<h2 id="more-filters">More Filters</h2>
+<p>Click the <strong>funnel</strong> icon to open <strong>More Filters</strong>.</p>
+<figure class="content-center">
+    <img src="../../../../static/img/rev6/image101.png" alt="More Filters: Type, Asset, Category, Team, Location, People, Archived" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="550" height="898" />
+    <figcaption class="caption">More Filters: Type, Asset, Category, Team, Location, People, Archived</figcaption>
+</figure>
+<retype-table copy-text="| Group | Filters |
+|---|---|
+| General | **Type**: *All*, *Reactive* (created manually or from a request) or *Preventive* (created by a preventive maintenance), **Asset**, **Category**, **Team**, **Location** |
+| People | **Created By**, **Completed By**, **Primary Worker**, **Additional Workers**, **Contractor** |
+| Archived | Check **Archived** to see the archived work orders, which are hidden by default. See [Archiving a work order](printing-and-archiving-a-work-order.md#archive-a-work-order). |
+| Dates | **Due Date**, **Date created**, **Completed On**, **Updated At** (date ranges) |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Group</th>
+<th>Filters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>General</td>
+<td><strong>Type</strong>: <em>All</em>, <em>Reactive</em> (created manually or from a request) or <em>Preventive</em> (created by a preventive maintenance), <strong>Asset</strong>, <strong>Category</strong>, <strong>Team</strong>, <strong>Location</strong></td>
+</tr>
+<tr>
+<td>People</td>
+<td><strong>Created By</strong>, <strong>Completed By</strong>, <strong>Primary Worker</strong>, <strong>Additional Workers</strong>, <strong>Contractor</strong></td>
+</tr>
+<tr>
+<td>Archived</td>
+<td>Check <strong>Archived</strong> to see the archived work orders, which are hidden by default. See <a href="../printing-and-archiving-a-work-order/#archive-a-work-order">Archiving a work order</a>.</td>
+</tr>
+<tr>
+<td>Dates</td>
+<td><strong>Due Date</strong>, <strong>Date created</strong>, <strong>Completed On</strong>, <strong>Updated At</strong> (date ranges)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<p>Click <strong>Save</strong> to apply the filters, or <strong>Reset</strong> to clear them.</p>
+<figure class="content-center">
+    <img src="../../../../static/img/image265.png" alt="The Dates filters and the Save and Reset buttons" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="544" height="436" />
+    <figcaption class="caption">The Dates filters and the Save and Reset buttons</figcaption>
+</figure>
+<p>You can combine filters. For example: the work orders of the <em>Electrical Team</em>, created last month, on the asset <em>HVAC-001</em>.</p>
+<h2 id="calendar-view">Calendar View</h2>
+<p>Click <strong>Calendar View</strong> to see the work orders on a calendar.</p>
+<figure class="content-center">
+    <img src="../../../../static/img/rev6/image96.png" alt="The Calendar View, week display" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1618" height="700" />
+    <figcaption class="caption">The Calendar View, week display</figcaption>
+</figure>
+<ul>
+<li>Each work order is placed on its <strong>Expected start date</strong>, or on its <strong>Due Date</strong> if it has no expected start date.</li>
+<li>Its color shows its <strong>priority</strong>: red for <em>High</em>, orange for <em>Medium</em>, blue for <em>Low</em>, purple for <em>None</em>. Complete work orders are grey.</li>
+<li>The next occurrences of <a href="../../../preventive-maintenance-pm/definition/">preventive maintenance</a> are shown too.</li>
+<li>Today is highlighted in light yellow.</li>
+</ul>
+<retype-table copy-text="| Control | What it does |
+|---|---|
+| **←** / **→** | Previous or next period. |
+| Calendar icon (between the arrows) | Back to today. |
+| Funnel icon | Filters the calendar. |
+| Four icons (top right) | Choose the display: **month**, **week**, **day** or **list** (agenda of the week). |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>←</strong> / <strong>→</strong></td>
+<td>Previous or next period.</td>
+</tr>
+<tr>
+<td>Calendar icon (between the arrows)</td>
+<td>Back to today.</td>
+</tr>
+<tr>
+<td>Funnel icon</td>
+<td>Filters the calendar.</td>
+</tr>
+<tr>
+<td>Four icons (top right)</td>
+<td>Choose the display: <strong>month</strong>, <strong>week</strong>, <strong>day</strong> or <strong>list</strong> (agenda of the week).</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<p><strong>Click a day or a time slot</strong> to create a work order with this date as its due date.</p>
+<p>Click a work order on the calendar to open it.</p>
+<h2 id="workload-view">Workload View</h2>
+<p>The <strong>Workload View</strong> shows, for each day of the week, how busy each user is, and lets you schedule work orders by drag and drop.</p>
+<figure class="content-center">
+    <img src="../../../../static/img/image268.png" alt="The Workload View" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1619" height="526" />
+    <figcaption class="caption">The Workload View</figcaption>
+</figure>
+<retype-table copy-text="| Block | What it shows |
+|---|---|
+| **This Week**, **←** / **→** | The week displayed (here *7 Dec – 13 Dec, 2026*). |
+| **Users** (top right) | Choose the users or teams to display. |
+| **Total Resource Capacity** | For each day, the percentage of the working time of the displayed users that is already planned. |
+| **Unscheduled Work Orders** | Work orders not complete that have no expected start date, no estimated duration or nobody assigned. The counters show them by status (**On Hold**, **In Progress**, **Open**), plus **Overdue** and **Due Soon** (due within 2 days). Click a counter to see the work orders. |
+| **User Capacity** | For each user and each day, a bar of the planned time and the time left, for example *0h00 left*. |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Block</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>This Week</strong>, <strong>←</strong> / <strong>→</strong></td>
+<td>The week displayed (here <em>7 Dec – 13 Dec, 2026</em>).</td>
+</tr>
+<tr>
+<td><strong>Users</strong> (top right)</td>
+<td>Choose the users or teams to display.</td>
+</tr>
+<tr>
+<td><strong>Total Resource Capacity</strong></td>
+<td>For each day, the percentage of the working time of the displayed users that is already planned.</td>
+</tr>
+<tr>
+<td><strong>Unscheduled Work Orders</strong></td>
+<td>Work orders not complete that have no expected start date, no estimated duration or nobody assigned. The counters show them by status (<strong>On Hold</strong>, <strong>In Progress</strong>, <strong>Open</strong>), plus <strong>Overdue</strong> and <strong>Due Soon</strong> (due within 2 days). Click a counter to see the work orders.</td>
+</tr>
+<tr>
+<td><strong>User Capacity</strong></td>
+<td>For each user and each day, a bar of the planned time and the time left, for example <em>0h00 left</em>.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<p><strong>To schedule a work order:</strong> drag it from <strong>Unscheduled Work Orders</strong> and drop it on a user and a day. Atlas sets this user as <strong>Primary Worker</strong> and this day as <strong>Expected start date</strong>. If the work order has no estimated duration, Atlas asks for one first. If the user does not have enough time left that day, Atlas refuses and shows the minutes available.</p>
+<div class="flex mb-6">
+    <div class="shrink-0 w-1.5 rounded-tl-lg rounded-bl-lg bg-callout-info"></div>
+    <div class="flex w-full py-4 border border-l-0 rounded-tr-lg rounded-br-lg doc-callout bg-callout-base-bg border-callout-base-border" role="alert">
+        <div class="flex items-center ml-4 h-7">
+            <svg xmlns="http://www.w3.org/2000/svg" class="block text-callout-info" width="22" height="22" viewBox="0 0 24 24" role="presentation">
+                <g fill="currentColor"><g>
+                    <path d="M12 1C5.93 1 1 5.93 1 12s4.93 11 11 11 11-4.93 11-11S18.07 1 12 1zm0 20c-4.96 0-9-4.04-9-9s4.04-9 9-9 9 4.04 9 9-4.04 9-9 9z"></path>
+                    <path d="M12 11c-.55 0-1 .45-1 1v4c0 .55.45 1 1 1s1-.45 1-1v-4c0-.55-.45-1-1-1zM12.01 7c-.56 0-1 .45-1 1s.45 1 1 1 1-.45 1-1-.45-1-1-1z"></path>
+                    <path fill="none" d="M0 0h24v24H0z"></path>
+                </g></g>
+            </svg>
+        </div>
+        <div class="pr-5 ml-3 w-full">
+            <h5>Working hours</h5>
+<p>The capacity of each user comes from their <strong>working hours</strong>. A user with no working hours shows <em>0h00 left</em> every day. See <a href="../../../../initial-setup-and-configuration/people-and-teams-configuration/people-configuration/#set-working-hours">Set working hours</a>.</p>
+        </div>
+    </div>
+</div>
+<div class="flex mb-6">
+    <div class="shrink-0 w-1.5 rounded-tl-lg rounded-bl-lg bg-callout-info"></div>
+    <div class="flex w-full py-4 border border-l-0 rounded-tr-lg rounded-br-lg doc-callout bg-callout-base-bg border-callout-base-border" role="alert">
+        <div class="flex items-center ml-4 h-7">
+            <svg xmlns="http://www.w3.org/2000/svg" class="block text-callout-info" width="22" height="22" viewBox="0 0 24 24" role="presentation">
+                <g fill="currentColor"><g>
+                    <path d="M12 1C5.93 1 1 5.93 1 12s4.93 11 11 11 11-4.93 11-11S18.07 1 12 1zm0 20c-4.96 0-9-4.04-9-9s4.04-9 9-9 9 4.04 9 9-4.04 9-9 9z"></path>
+                    <path d="M12 11c-.55 0-1 .45-1 1v4c0 .55.45 1 1 1s1-.45 1-1v-4c0-.55-.45-1-1-1zM12.01 7c-.56 0-1 .45-1 1s.45 1 1 1 1-.45 1-1-.45-1-1-1z"></path>
+                    <path fill="none" d="M0 0h24v24H0z"></path>
+                </g></g>
+            </svg>
+        </div>
+        <div class="pr-5 ml-3 w-full">
+            <h5>Availability</h5>
+<p>The <strong>Workload View</strong> is available only if your plan includes resource planning, and only for users who can view the work orders of others and the <strong>People &amp; Teams</strong>.</p>
+        </div>
+    </div>
+</div>
+<h2 id="export-and-import">Export and import</h2>
+<p>Click <strong>⋮</strong> (three dots) to export:</p>
+<figure class="content-center">
+    <img src="../../../../static/img/image260.png" alt="The export options" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="276" height="177" />
+    <figcaption class="caption">The export options</figcaption>
+</figure>
+<retype-table copy-text="| Option | Result |
+|---|---|
+| **Export work orders** | A CSV file with all the work orders. |
+| **Export cost and time** | A CSV file with the costs and the time logged on the work orders. |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Option</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Export work orders</strong></td>
+<td>A CSV file with all the work orders.</td>
+</tr>
+<tr>
+<td><strong>Export cost and time</strong></td>
+<td>A CSV file with the costs and the time logged on the work orders.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<p>To create many work orders from a spreadsheet, click the <strong>▾</strong> arrow next to <strong>+ Work Order</strong>, then <strong>Import from a spreadsheet or CSV</strong>. The import works like the <a href="../../../../assets-management/adding-new-asset/importing-from-a-template/">import of assets</a>.</p>
+<figure class="content-center">
+    <img src="../../../../static/img/image261.png" alt="The Import from a spreadsheet or CSV option" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="276" height="177" />
+    <figcaption class="caption">The Import from a spreadsheet or CSV option</figcaption>
+</figure>
+
+                
+                <!-- Required only on API pages -->
+                <doc-toolbar-member-filter-no-results></doc-toolbar-member-filter-no-results>
             </div>
+            <footer id="retype-content-footer" class="clear-both">
             
-            <!-- Sidebar component -->
-            <doc-sidebar v-cloak>
-                <template #sidebar-footer>
-                    <div class="shrink-0 mt-auto border-t md:bg-transparent md:border-none dark:border-dark-650">
-            
-                        <div class="py-3 px-6 md:hidden border-b dark:border-dark-650">
-                            <nav>
-                                <ul class="flex flex-wrap justify-center items-center">
-                                    <li class="mr-6">
-                                        <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-blue-500 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-200" href="https://atlas-cmms.com">Atlas CMMS</a>
-                                    </li>
-                                    <li class="mr-6">
-                                        <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-blue-500 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-200" href="../../../../workflows-management/work-order/definition/">Worker Order</a>
-                                    </li>
-                                    <li class="mr-6">
-                                        <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-blue-500 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-200" href="../../../../workflows-management/preventive-maintenance-pm/definition/">Preventive Maintenance</a>
-                                    </li>
-                                    <li class="mr-6">
-                                        <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-blue-500 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-200" href="../../../../analytics/work-orders/status-report/">Analytics</a>
-                                    </li>
-            
-                                </ul>
-                            </nav>
-                        </div>
-            
-                        <a class="flex items-center justify-center flex-nowrap h-16 text-gray-400 dark:text-dark-400 hover:text-gray-700 dark:hover:text-dark-300 transition-colors duration-150 ease-in docs-powered-by" target="_blank" href="https://retype.com/" rel="noopener">
-                            <span class="text-xs whitespace-nowrap">Powered by</span>
-                            <svg xmlns="http://www.w3.org/2000/svg" class="ml-2" fill="currentColor" width="96" height="20" overflow="visible"><path d="M0 0v20h13.59V0H0zm11.15 17.54H2.44V2.46h8.71v15.08zM15.8 20h2.44V4.67L15.8 2.22zM20.45 6.89V20h2.44V9.34z"/><g><path d="M40.16 8.44c0 1.49-.59 2.45-1.75 2.88l2.34 3.32h-2.53l-2.04-2.96h-1.43v2.96h-2.06V5.36h3.5c1.43 0 2.46.24 3.07.73s.9 1.27.9 2.35zm-2.48 1.1c.26-.23.38-.59.38-1.09 0-.5-.13-.84-.4-1.03s-.73-.28-1.39-.28h-1.54v2.75h1.5c.72 0 1.2-.12 1.45-.35zM51.56 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92h4.74v1.83h-6.79V5.36h6.64zM60.09 7.15v7.48h-2.06V7.15h-2.61V5.36h7.28v1.79h-2.61zM70.81 14.64h-2.06v-3.66l-3.19-5.61h2.23l1.99 3.45 1.99-3.45H74l-3.19 5.61v3.66zM83.99 6.19c.65.55.97 1.4.97 2.55s-.33 1.98-1 2.51-1.68.8-3.04.8h-1.23v2.59h-2.06V5.36h3.26c1.42 0 2.45.28 3.1.83zm-1.51 3.65c.25-.28.37-.69.37-1.22s-.16-.92-.48-1.14c-.32-.23-.82-.34-1.5-.34H79.7v3.12h1.38c.68 0 1.15-.14 1.4-.42zM95.85 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92H96v1.83h-6.79V5.36h6.64z"/></g></svg>
+                <nav id="retype-nextprev" class="print:hidden flex mt-14">
+                    <div class="w-1/2">
+                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../../../../workflows-management/work-order/managing-manual-work-orders/">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="mr-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19 11H7.41l5.29-5.29a.996.996 0 10-1.41-1.41l-7 7a1 1 0 000 1.42l7 7a1.024 1.024 0 001.42-.01.996.996 0 000-1.41L7.41 13H19c.55 0 1-.45 1-1s-.45-1-1-1z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
+                            <span>
+                                <span class="block text-xs font-normal text-base-text-muted">Previous</span>
+                                <span class="block mt-1">Managing Manual Work Orders</span>
+                            </span>
                         </a>
                     </div>
-                </template>
-            </doc-sidebar>
-    
-            <div class="grow min-w-0 dark:bg-dark-850">
-                <!-- Render "toolbar" template here on api pages --><!-- Render page content -->
-                <div class="flex">
-                    <div class="min-w-0 p-4 grow md:px-16">
-                        <main class="relative pb-12 lg:pt-2">
-                            <div class="docs-markdown" id="docs-content">
-                                <!-- Rendered if sidebar right is enabled -->
-                                <div id="docs-sidebar-right-toggle"></div>
-                                <!-- Page content  -->
-<doc-anchor-target id="viewing-work-orders" class="break-words">
-    <h1>
-        <doc-anchor-trigger class="header-anchor-trigger" to="#viewing-work-orders">#</doc-anchor-trigger>
-        <span>Viewing work orders</span>
-    </h1>
-</doc-anchor-target>
-<doc-anchor-target id="list-view">
-    <h6>
-        <doc-anchor-trigger class="header-anchor-trigger" to="#list-view">#</doc-anchor-trigger>
-        <span>List View:</span>
-    </h6>
-</doc-anchor-target>
-<p>Once in the Work Orders section, the user will be presented with a comprehensive table view that displays all the active work orders within the system.</p>
-<p><figure class="content-center">
-    <img src="../../../../static/img/rev6/image94.png" alt="">
-    <figcaption class="caption"></figcaption>
-</figure>
-</p>
-<p>This table provides a clear overview of each work order, with columns showing key details such as the work order ID, status (Open, In Progress, On Hold), title, priority level (None, Low, Medium, High), description, assigned worker, associated asset name, location name, location address, and the date the work order was created and last updated. Furthermore, the interface offers different viewing options, such as a Calendar View or Column view.</p>
-<doc-anchor-target id="calendar-view">
-    <h6>
-        <doc-anchor-trigger class="header-anchor-trigger" to="#calendar-view">#</doc-anchor-trigger>
-        <span>Calendar View</span>
-    </h6>
-</doc-anchor-target>
-<p>The Calendar View within the Work Orders module provides a visual representation of scheduled work orders. This view presents work orders in a familiar calendar format:</p>
-<p>Users can navigate through the calendar by clicking on <strong>Daily, Weekly Monthly and Agenda Views</strong></p>
-<p><figure class="content-center">
-    <img src="../../../../static/img/rev6/image95.png" alt="">
-    <figcaption class="caption"></figcaption>
-</figure>
-</p>
-<p>__Monthly: 	__</p>
-<p>Today’s Box is marked in different Color ( Biege).</p>
-<p>You can go throughout past and next Months by using left and right arrows at top left and come back to Current Month any time by clicking the bottom between 🡨 and 🡪</p>
-<p><strong>Weekly:</strong></p>
-<p><figure class="content-center">
-    <img src="../../../../static/img/rev6/image96.png" alt="">
-    <figcaption class="caption"></figcaption>
-</figure>
-</p>
-<p>Today’s Column is marked in different Color ( Biege).</p>
-<p>You can go throughout past and next weeks by using left and right arrows at top left and come back to Current week any time by clicking the bottom between 🡨 and 🡪</p>
-<p><strong>Daily:</strong></p>
-<p><figure class="content-center">
-    <img src="../../../../static/img/rev6/image97.png" alt="">
-    <figcaption class="caption"></figcaption>
-</figure>
-</p>
-<p><strong>Agenda View:</strong></p>
-<p><figure class="content-center">
-    <img src="../../../../static/img/rev6/image98.png" alt="">
-    <figcaption class="caption"></figcaption>
-</figure>
-</p>
-<p>(Daily, Weekly, Monthly) , making it easy to identify task distribution and potential scheduling conflicts at a glance .</p>
-<p><strong>Color-Coded Work Order Blocks</strong></p>
-<p><img src="../../../../static/img/rev6/image99.png" alt="" />Within the calendar grid, work orders are represented by colored blocks spanning the duration of the task. The use of different colors helps to distinguish between various Priorities of work orders quickly.</p>
-<p><strong>Scheduling and Conflict Identification</strong></p>
-<p>The Calendar View allows users to easily identify potential scheduling conflicts or overlaps. For instance, if multiple work orders are scheduled for the same day or time slot, the blocks will overlap, indicating a potential resource constraint or the need for prioritization.</p>
-<p>This visual representation enables maintenance supervisors to proactively address scheduling issues, reallocate resources, or adjust work order timelines to ensure efficient and effective maintenance operations.</p>
-<p>These alternative views enable the user to organize and visualize the work orders in a manner that best suits their preferences and workflow.</p>
-<doc-anchor-target id="filters-deployment">
-    <h6>
-        <doc-anchor-trigger class="header-anchor-trigger" to="#filters-deployment">#</doc-anchor-trigger>
-        <span>Filters deployment:</span>
-    </h6>
-</doc-anchor-target>
-<p>The user can easily filter the work orders based on their __status(3) __or <strong>priority level</strong> using the respective drop-down menus located above the table.</p>
-<p><figure class="content-center">
-    <img src="../../../../static/img/rev6/image100.png" alt="">
-    <figcaption class="caption"></figcaption>
-</figure>
-</p>
-<p>4: a search function is available, allowing the user to quickly find specific work orders by entering relevant keywords.</p>
-<doc-anchor-target id="more-filters">
-    <h6>
-        <doc-anchor-trigger class="header-anchor-trigger" to="#more-filters">#</doc-anchor-trigger>
-        <span><a id="_More_Filters"></a>More Filters</span>
-    </h6>
-</doc-anchor-target>
-<p>Additionally, User can open &quot;More Filters&quot; section by clicking on Filter icon on top left side:</p>
-<p><figure class="content-center">
-    <img src="../../../../static/img/rev6/image101.png" alt="">
-    <figcaption class="caption"></figcaption>
-</figure>
-</p>
-<p>The section offers a comprehensive set of filters to refine and customize the view or search results within the application.Here&#x27;s an explanation of the different filters available:</p>
-<ol>
-<li><strong>All</strong>: This filter allows you to search across all fields or categories.</li>
-<li><strong>Asset</strong>: You can filter the results based on specific assets or equipment.</li>
-<li><strong>Category</strong>: This filter enables you to narrow down the results by different categories Work Orders.</li>
-<li><strong>Team</strong>: If your organization has multiple teams, you can filter the results to show only items associated with a particular team.</li>
-<li><strong>Location</strong>: This filter lets you view results based on specific locations or facilities.</li>
-<li><strong>People</strong>:
-<ul>
-<li><strong>Created By</strong>: Filter the results based on who created the item or record.</li>
-<li><strong>Completed By</strong>: Filter the results by the person who completed or closed the item.</li>
-<li><strong>Primary Worker</strong>: Filter the results by the primary worker assigned to the item.</li>
-<li><strong>Additional Workers</strong>: Filter the results by any additional workers assigned to the item.</li>
-<li><strong>Contractors</strong>: Filter the results by contractors associated with the item.</li>
-</ul>
-</li>
-<li><strong>Dates</strong>:
-<ul>
-<li><strong>Date Created</strong>: Filter the results based on the date range when the items were created.</li>
-<li><strong>Completed On</strong>: Filter the results by the date range when the items were completed or closed.</li>
-<li><strong>Updated At</strong>: Filter the results based on the date range when the items were last updated.</li>
-</ul>
-</li>
-</ol>
-<p>These filters provide a powerful way to narrow down and focus on specific subsets of data within the application. For example, you could filter to view only work orders assigned to a particular team, created within a specific date range, and associated with a certain asset or location.</p>
-<p>By combining multiple filters, you can create highly customized views tailored to your specific needs, making it easier to find and analyze relevant information quickly and efficiently.</p>
+            
+                    <div class="w-1/2">
+                        <a class="px-5 py-4 -mx-px h-full flex items-center justify-end break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-r-lg transition-colors duration-150 relative hover:z-5" href="../../../../workflows-management/work-order/managing-manual-work-orders/creating-a-manual-work-order/">
+                            <span>
+                                <span class="block text-xs font-normal text-right text-base-text-muted">Next</span>
+                                <span class="block mt-1">Creating A Manual Work Order</span>
+                            </span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="ml-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19.92 12.38a1 1 0 00-.22-1.09l-7-7a.996.996 0 10-1.41 1.41l5.3 5.3H5c-.55 0-1 .45-1 1s.45 1 1 1h11.59l-5.29 5.29a.996.996 0 000 1.41c.19.2.44.3.7.3s.51-.1.71-.29l7-7c.09-.09.16-.21.21-.33z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
+                        </a>
+                    </div>
+                </nav>
+            </footer>
+        </main>
 
-                                
-                                <!-- Required only on API pages -->
-                                <doc-toolbar-member-filter-no-results></doc-toolbar-member-filter-no-results>
-                            </div>
-                            <footer class="clear-both">
-                            
-                                <nav class="flex mt-14">
-                                    <div class="w-1/2">
-                                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-blue-500 dark:text-blue-400 border border-gray-300 hover:border-gray-400 dark:border-dark-650 dark:hover:border-dark-450 rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../../../../workflows-management/work-order/managing-manual-work-orders/">
-                                            <svg xmlns="http://www.w3.org/2000/svg" class="mr-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19 11H7.41l5.29-5.29a.996.996 0 10-1.41-1.41l-7 7a1 1 0 000 1.42l7 7a1.024 1.024 0 001.42-.01.996.996 0 000-1.41L7.41 13H19c.55 0 1-.45 1-1s-.45-1-1-1z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
-                                            <span>
-                                                <span class="block text-xs font-normal text-gray-400 dark:text-dark-400">Previous</span>
-                                                <span class="block mt-1">Managing Manual Work Orders</span>
-                                            </span>
-                                        </a>
-                                    </div>
-                            
-                                    <div class="w-1/2">
-                                        <a class="px-5 py-4 -mx-px h-full flex items-center justify-end break-normal font-medium text-blue-500 dark:text-blue-400 border border-gray-300 hover:border-gray-400 dark:border-dark-650 dark:hover:border-dark-450 rounded-r-lg transition-colors duration-150 relative hover:z-5" href="../../../../workflows-management/work-order/managing-manual-work-orders/creating-a-manual-work-order/">
-                                            <span>
-                                                <span class="block text-xs font-normal text-right text-gray-400 dark:text-dark-400">Next</span>
-                                                <span class="block mt-1">Creating a manual work order</span>
-                                            </span>
-                                            <svg xmlns="http://www.w3.org/2000/svg" class="ml-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19.92 12.38a1 1 0 00-.22-1.09l-7-7a.996.996 0 10-1.41 1.41l5.3 5.3H5c-.55 0-1 .45-1 1s.45 1 1 1h11.59l-5.29 5.29a.996.996 0 000 1.41c.19.2.44.3.7.3s.51-.1.71-.29l7-7c.09-.09.16-.21.21-.33z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
-                                        </a>
-                                    </div>
-                                </nav>
-                            </footer>
-                        </main>
-                
-                        <div class="border-t dark:border-dark-650 pt-6 mb-8">
-                            <footer class="flex flex-wrap items-center justify-between">
-                                <div>
-                                    <ul class="flex flex-wrap items-center text-sm">
-                                    </ul>
-                                </div>
-                                <div class="docs-copyright py-2 text-gray-500 dark:text-dark-350 text-sm leading-relaxed"><p>Version 2024-04 - Atlas CMMS User Guide</p></div>
-                            </footer>
-                        </div>
-                    </div>
-                
-                    <!-- Rendered if sidebar right is enabled -->
-                    <!-- Sidebar right skeleton-->
-                    <div v-cloak class="fixed top-0 bottom-0 right-0 translate-x-full bg-white border-gray-200 lg:sticky lg:border-l lg:shrink-0 lg:pt-6 lg:transform-none sm:w-1/2 lg:w-64 lg:z-0 md:w-104 sidebar-right skeleton dark:bg-dark-850 dark:border-dark-650">
-                        <div class="pl-5">
-                            <div class="w-32 h-3 mb-4 bg-gray-200 dark:bg-dark-600 rounded-full loading"></div>
-                            <div class="w-48 h-3 mb-4 bg-gray-200 dark:bg-dark-600 rounded-full loading"></div>
-                            <div class="w-40 h-3 mb-4 bg-gray-200 dark:bg-dark-600 rounded-full loading"></div>
-                        </div>
-                    </div>
-                
-                    <!-- User should be able to hide sidebar right -->
-                    <doc-sidebar-right v-cloak></doc-sidebar-right>
+        <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
+            <footer class="flex flex-wrap items-center justify-between print:justify-center">
+                <div id="retype-footer-links" class="print:hidden">
+                    <ul class="flex flex-wrap items-center text-sm">
+                    </ul>
                 </div>
-
-            </div>
+                <div id="retype-copyright" class="print:justify-center py-2 text-footer-text font-footer-link text-sm leading-relaxed"><p>Version 2026-12 - Atlas CMMS User Guide</p></div>
+            </footer>
         </div>
-    
-        <doc-search-mobile></doc-search-mobile>
-        <doc-back-to-top></doc-back-to-top>
     </div>
 
+    <!-- Rendered if sidebar right is enabled -->
+    <!-- Sidebar right skeleton-->
+    <div v-cloak class="fixed top-0 bottom-0 right-0 translate-x-full bg-sidebar-right-bg border-sidebar-right-border lg:sticky lg:border-l lg:shrink-0 lg:pt-6 lg:translate-x-0 sm:w-1/2 lg:w-64 lg:z-0 md:w-104 sidebar-right skeleton">
+        <div class="pl-5">
+            <div class="w-32 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+            <div class="w-48 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+            <div class="w-40 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+        </div>
+    </div>
 
-    <div id="docs-overlay-target"></div>
+    <!-- User should be able to hide sidebar right -->
+    <doc-sidebar-right v-cloak></doc-sidebar-right>
+</div>
 
-    <script data-cfasync="false">window.__DOCS__ = { "title": "Viewing work orders", level: 4, icon: "file", hasPrism: false, hasMermaid: false, hasMath: false, tocDepth: 23 }</script>
+        </div>
+    </div>
+
+    <doc-search-mobile></doc-search-mobile>
+    <doc-back-to-top></doc-back-to-top>
+</div>
+
+
+    <div id="retype-overlay-target"></div>
+
+        <script data-cfasync="false">window.__DOCS__ = { "title": "Viewing Work Orders", level: 4, icon: "file", hasPrism: false, hasInstagram: false, hasMermaid: false, hasMath: false, tocDepth: 23, "md": "/workflows-management/work-order/managing-manual-work-orders/viewing-work-orders.md" }</script>
 </body>
 </html>

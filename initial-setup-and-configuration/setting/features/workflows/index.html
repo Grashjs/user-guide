@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="turbo-root" content="/user-guide">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850206092191">
+
+    <!-- See retype.com -->
+    <meta name="generator" content="Retype 4.6.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Workflows | Atlas CMMS docs</title>
+    <meta name="title" content="Workflows | Atlas CMMS docs">
+    <meta name="description" content="A workflow is an automatic rule that Atlas applies for you, built like a sentence: If something happens, And some conditions are met, Then Atlas does an action.">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/workflows/">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://grashjs.github.io/user-guide/sitemap.xml">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/workflows/">
+    <meta property="og:title" content="Workflows | Atlas CMMS docs">
+    <meta property="og:description" content="A workflow is an automatic rule that Atlas applies for you, built like a sentence: If something happens, And some conditions are met, Then Atlas does an action.">
+    <meta property="og:image" content="https://grashjs.github.io/user-guide/static/img/image206.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Workflows | Atlas CMMS docs">
+    <meta property="og:site_name" content="Atlas CMMS docs">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/workflows/">
+    <meta name="twitter:title" content="Workflows | Atlas CMMS docs">
+    <meta name="twitter:description" content="A workflow is an automatic rule that Atlas applies for you, built like a sentence: If something happens, And some conditions are met, Then Atlas does an action.">
+    <meta name="twitter:image" content="https://grashjs.github.io/user-guide/static/img/image206.png">
+    <meta name="twitter:image:alt" content="Workflows | Atlas CMMS docs">
+
+    <!-- Alternate Markdown -->
+    <link rel="alternate" type="text/markdown" href="https://grashjs.github.io/user-guide/initial-setup-and-configuration/setting/features/workflows.md">
+
+    <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
+
+    <link href="../../../../resources/css/retype.css?v=4.6.0.850206092191" rel="stylesheet">
+
+    <script data-cfasync="false" src="../../../../resources/js/config.js?v=4.6.0.850206092191" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../../resources/js/lunr.js?v=4.6.0.850206092191" data-turbo-eval="false" defer></script>
+
+    <link rel="stylesheet" href="/user-guide/pages/Grashjs/user-guide/static/custom.css" />
+</head>
+<body>
+    <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
+    <div class="absolute bottom-0 left-0" style="top: 5rem; right: 50%"></div>
+
+    <header id="retype-header" class="sticky top-0 z-30 flex w-full h-16 bg-header-bg border-b border-header-border md:h-20">
+        <div class="container relative flex items-center justify-between pr-6 grow md:justify-start">
+            <!-- Mobile menu button skeleton -->
+            <button v-cloak class="skeleton retype-mobile-menu-button flex items-center justify-center shrink-0 overflow-hidden dark:text-white focus:outline-hidden rounded-full w-10 h-10 ml-3.5 md:hidden"><svg xmlns="http://www.w3.org/2000/svg" class="mb-px shrink-0" width="24" height="24" viewBox="0 0 24 24" role="presentation" style="margin-bottom: 0px;"><g fill="currentColor"><path d="M2 4h20v2H2zM2 11h20v2H2zM2 18h20v2H2z"></path></g></svg></button>
+            <div v-cloak id="retype-sidebar-left-toggle-button"></div>
+    
+            <!-- Logo -->
+            <div class="flex items-center justify-between h-full py-2 md:w-75">
+                <div class="flex items-center px-2 md:px-6">
+                    <a id="retype-branding-logo" href="https://grashjs.github.io/user-guide/" class="flex items-center leading-snug text-xl">
+                        <span class="w-10 mr-2 grow-0 shrink-0 overflow-hidden">
+                            <img class="max-h-10 md:inline-block" src="../../../../static/img/logo.png" alt="" width="40" height="40">
+                        </span>
+                        <span class="dark:text-white font-bold line-clamp-1 md:line-clamp-2">Atlas CMMS docs</span>
+                    </a>
+                </div>
+    
+                <span class="hidden h-8 border-r md:inline-block border-base-border"></span>
+            </div>
+    
+            <div class="flex justify-between md:grow">
+                <!-- Top Nav -->
+                <nav id="retype-header-nav" class="hidden md:flex">
+                    <ul class="flex flex-col mb-4 md:pl-16 md:mb-0 md:flex-row md:items-center">
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="https://atlas-cmms.com">Atlas CMMS</a>
+                        </li>
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../../../workflows-management/work-order/definition/">Work Order</a>
+                        </li>
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../../../workflows-management/preventive-maintenance-pm/definition/">Preventive Maintenance</a>
+                        </li>
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../../../analytics/">Statistics</a>
+                        </li>
+    
+                    </ul>
+                </nav>
+    
+                <div v-cloak class="flex justify-end grow">
+                    <div id="retype-mobile-search-button"></div>
+                    <doc-search-desktop></doc-search-desktop>
+    
+                    <doc-theme-switch class="lg:ml-2"></doc-theme-switch>
+                    <doc-history></doc-history>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <div id="retype-container" class="container relative flex bg-white">
+        <!-- Sidebar Skeleton -->
+        <div v-cloak class="fixed flex flex-col shrink-0 duration-300 ease-in-out bg-sidebar-left-bg border-sidebar-left-border sidebar top-20 w-75 border-r h-screen md:sticky transition-transform skeleton">
+        
+            <div class="flex items-center h-16 px-6">
+                <input id="retype-filter-input-mock" class="w-full h-10 pl-8 px-3 py-2 transition-colors duration-200 ease-linear bg-filter-bg border border-filter-border rounded-lg shadow-none md:text-sm hover:border-filter-border-hover focus:outline-hidden focus:border-filter-border-focus placeholder-filter-placeholder" type="text">
+            </div>
+        
+            <div class="pl-6 mt-1 mb-4">
+                <div class="w-32 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-48 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-40 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-32 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-48 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-40 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+            </div>
+        
+            <div class="shrink-0 mt-auto bg-transparent dark:border-base-border">
+                <a class="flex items-center justify-center flex-nowrap h-16 text-gray-350 dark:text-dark-400 hover:text-gray-600 dark:hover:text-dark-300 transition-colors duration-150 ease-in docs-powered-by" target="_blank" href="https://retype.com/" rel="noopener">
+                    <span class="text-xs whitespace-nowrap">Powered by</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="ml-2" fill="currentColor" width="96" height="20" overflow="visible"><path d="M0 0v20h13.59V0H0zm11.15 17.54H2.44V2.46h8.71v15.08zM15.8 20h2.44V4.67L15.8 2.22zM20.45 6.89V20h2.44V9.34z"/><g><path d="M40.16 8.44c0 1.49-.59 2.45-1.75 2.88l2.34 3.32h-2.53l-2.04-2.96h-1.43v2.96h-2.06V5.36h3.5c1.43 0 2.46.24 3.07.73s.9 1.27.9 2.35zm-2.48 1.1c.26-.23.38-.59.38-1.09 0-.5-.13-.84-.4-1.03s-.73-.28-1.39-.28h-1.54v2.75h1.5c.72 0 1.2-.12 1.45-.35zM51.56 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92h4.74v1.83h-6.79V5.36h6.64zM60.09 7.15v7.48h-2.06V7.15h-2.61V5.36h7.28v1.79h-2.61zM70.81 14.64h-2.06v-3.66l-3.19-5.61h2.23l1.99 3.45 1.99-3.45H74l-3.19 5.61v3.66zM83.99 6.19c.65.55.97 1.4.97 2.55s-.33 1.98-1 2.51-1.68.8-3.04.8h-1.23v2.59h-2.06V5.36h3.26c1.42 0 2.45.28 3.1.83zm-1.51 3.65c.25-.28.37-.69.37-1.22s-.16-.92-.48-1.14c-.32-.23-.82-.34-1.5-.34H79.7v3.12h1.38c.68 0 1.15-.14 1.4-.42zM95.85 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92H96v1.83h-6.79V5.36h6.64z"/></g></svg>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Sidebar component -->
+        <doc-sidebar v-cloak>
+            <template #sidebar-footer>
+                <div class="shrink-0 mt-auto border-t md:bg-transparent md:border-none dark:border-base-border">
+        
+                    <div class="py-3 px-6 md:hidden border-b dark:border-base-border">
+                        <nav>
+                            <ul class="flex flex-wrap justify-center items-center">
+                                <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="https://atlas-cmms.com">Atlas CMMS</a>
+                                </li>
+                                <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../../../workflows-management/work-order/definition/">Work Order</a>
+                                </li>
+                                <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../../../workflows-management/preventive-maintenance-pm/definition/">Preventive Maintenance</a>
+                                </li>
+                                <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../../../analytics/">Statistics</a>
+                                </li>
+        
+                            </ul>
+                        </nav>
+                    </div>
+        
+                    <a class="flex items-center justify-center flex-nowrap h-16 text-gray-350 dark:text-dark-400 hover:text-gray-600 dark:hover:text-dark-300 transition-colors duration-150 ease-in docs-powered-by" target="_blank" href="https://retype.com/" rel="noopener">
+                        <span class="text-xs whitespace-nowrap">Powered by</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="ml-2" fill="currentColor" width="96" height="20" overflow="visible"><path d="M0 0v20h13.59V0H0zm11.15 17.54H2.44V2.46h8.71v15.08zM15.8 20h2.44V4.67L15.8 2.22zM20.45 6.89V20h2.44V9.34z"/><g><path d="M40.16 8.44c0 1.49-.59 2.45-1.75 2.88l2.34 3.32h-2.53l-2.04-2.96h-1.43v2.96h-2.06V5.36h3.5c1.43 0 2.46.24 3.07.73s.9 1.27.9 2.35zm-2.48 1.1c.26-.23.38-.59.38-1.09 0-.5-.13-.84-.4-1.03s-.73-.28-1.39-.28h-1.54v2.75h1.5c.72 0 1.2-.12 1.45-.35zM51.56 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92h4.74v1.83h-6.79V5.36h6.64zM60.09 7.15v7.48h-2.06V7.15h-2.61V5.36h7.28v1.79h-2.61zM70.81 14.64h-2.06v-3.66l-3.19-5.61h2.23l1.99 3.45 1.99-3.45H74l-3.19 5.61v3.66zM83.99 6.19c.65.55.97 1.4.97 2.55s-.33 1.98-1 2.51-1.68.8-3.04.8h-1.23v2.59h-2.06V5.36h3.26c1.42 0 2.45.28 3.1.83zm-1.51 3.65c.25-.28.37-.69.37-1.22s-.16-.92-.48-1.14c-.32-.23-.82-.34-1.5-.34H79.7v3.12h1.38c.68 0 1.15-.14 1.4-.42zM95.85 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92H96v1.83h-6.79V5.36h6.64z"/></g></svg>
+                    </a>
+                </div>
+            </template>
+        </doc-sidebar>
+
+        <div class="grow min-w-0 bg-body-bg">
+            <!-- Render "toolbar" template here on api pages --><!-- Render page content -->
+<div class="flex">
+    <div id="retype-main" class="min-w-0 p-4 grow md:px-16">
+        <main class="relative pb-12 lg:pt-2">
+            <div class="relative retype-markdown" id="retype-content">
+                <!-- Rendered if sidebar right is enabled -->
+                <div id="retype-sidebar-right-toggle"></div>
+                <doc-page-actions></doc-page-actions>
+
+                <!-- Page content  -->
+<h1 id="workflows">Workflows</h1>
+<p>A <strong>workflow</strong> is an automatic rule that Atlas applies for you, built like a sentence: <strong>If</strong> something happens, <strong>And</strong> some conditions are met, <strong>Then</strong> Atlas does an action.</p>
+<p>For example: <em>If a work order is created, and its priority is High, then assign it to the Maintenance team.</em> Once saved, the rule runs on its own every time the event happens: nobody has to think about it.</p>
+<p><strong>To open the workflows:</strong> click <strong>Settings</strong> in the side menu, open the <strong>Features</strong> tab, then click <strong>Set Preferences</strong> on the <strong>Workflows</strong> line.</p>
+<p><span class="no-link inline-flex align-middle items-center justify-center font-medium leading-none whitespace-nowrap text-badge-warning-text bg-badge-warning border border-badge-warning-border h-6 px-2 text-xs rounded-md">
+    <span>Administrators only</span>
+</span></p>
+<figure class="content-center">
+    <img src="../../../../static/img/image206.png" alt="The Workflows page" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1632" height="236" />
+    <figcaption class="caption">The Workflows page</figcaption>
+</figure>
+<div class="flex mb-6">
+    <div class="shrink-0 w-1.5 rounded-tl-lg rounded-bl-lg bg-callout-info"></div>
+    <div class="flex w-full py-4 border border-l-0 rounded-tr-lg rounded-br-lg doc-callout bg-callout-base-bg border-callout-base-border" role="alert">
+        <div class="flex items-center ml-4 h-7">
+            <svg xmlns="http://www.w3.org/2000/svg" class="block text-callout-info" width="22" height="22" viewBox="0 0 24 24" role="presentation">
+                <g fill="currentColor"><g>
+                    <path d="M12 1C5.93 1 1 5.93 1 12s4.93 11 11 11 11-4.93 11-11S18.07 1 12 1zm0 20c-4.96 0-9-4.04-9-9s4.04-9 9-9 9 4.04 9 9-4.04 9-9 9z"></path>
+                    <path d="M12 11c-.55 0-1 .45-1 1v4c0 .55.45 1 1 1s1-.45 1-1v-4c0-.55-.45-1-1-1zM12.01 7c-.56 0-1 .45-1 1s.45 1 1 1 1-.45 1-1-.45-1-1-1z"></path>
+                    <path fill="none" d="M0 0h24v24H0z"></path>
+                </g></g>
+            </svg>
+        </div>
+        <div class="pr-5 ml-3 w-full">
+            <h5>Number of workflows per plan</h5>
+<p>All plans can create <strong>1 workflow</strong>. To create more, your company needs the <strong>Business</strong> plan.</p>
+        </div>
+    </div>
+</div>
+<h2 id="how-a-workflow-is-built">How a workflow is built</h2>
+<p>A workflow has four parts:</p>
+<retype-table copy-text="| Part | Required | What it is |
+|---|:---:|---|
+| **Title** | Yes | The name of the workflow, to recognize it in the list. Describe what it does, for example *High priority work orders to Maintenance team*. |
+| **If** | Yes | The **event** that starts the workflow, for example *A Work Order is created*. |
+| **And (Optional)** | No | One or more **conditions**. The workflow only runs if **all** the conditions are met. Without condition, it runs every time the event happens. |
+| **Then** | Yes | The **action** Atlas performs, with its value, for example *Assign the team* → a team. |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Part</th>
+<th style="text-align: center;">Required</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Title</strong></td>
+<td style="text-align: center;">Yes</td>
+<td>The name of the workflow, to recognize it in the list. Describe what it does, for example <em>High priority work orders to Maintenance team</em>.</td>
+</tr>
+<tr>
+<td><strong>If</strong></td>
+<td style="text-align: center;">Yes</td>
+<td>The <strong>event</strong> that starts the workflow, for example <em>A Work Order is created</em>.</td>
+</tr>
+<tr>
+<td><strong>And (Optional)</strong></td>
+<td style="text-align: center;">No</td>
+<td>One or more <strong>conditions</strong>. The workflow only runs if <strong>all</strong> the conditions are met. Without condition, it runs every time the event happens.</td>
+</tr>
+<tr>
+<td><strong>Then</strong></td>
+<td style="text-align: center;">Yes</td>
+<td>The <strong>action</strong> Atlas performs, with its value, for example <em>Assign the team</em> → a team.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<figure class="content-center">
+    <img src="../../../../static/img/image207.png" alt="The workflow creation form" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1609" height="403" />
+    <figcaption class="caption">The workflow creation form</figcaption>
+</figure>
+<h2 id="create-a-workflow">Create a workflow</h2>
+<p>This example automatically assigns every new <strong>High priority</strong> work order to a team.</p>
+<ol>
+<li>Click <strong>Create Workflow</strong>.</li>
+<li>In <strong>Title</strong>, type a name, for example <em>High priority work orders to Maintenance team</em>.</li>
+<li>Under <strong>If</strong>, choose the event: <strong>A Work Order is created</strong>.</li>
+</ol>
+<figure class="content-center">
+    <img src="../../../../static/img/image208.png" alt="The If list, with the ten events" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1570" height="556" />
+    <figcaption class="caption">The If list, with the ten events</figcaption>
+</figure>
+<ol start="4">
+<li>Under <strong>And (Optional)</strong>, click <strong>Add condition</strong>, then choose <strong>The priority is</strong>.</li>
+</ol>
+<figure class="content-center">
+    <img src="../../../../static/img/image209.png" alt="The list of conditions for work orders" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1575" height="577" />
+    <figcaption class="caption">The list of conditions for work orders</figcaption>
+</figure>
+<ol start="5">
+<li>In the list that appears below the condition, choose the value: <strong>High</strong>.</li>
+</ol>
+<figure class="content-center">
+    <img src="../../../../static/img/image210.png" alt="The values of the priority condition" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1575" height="577" />
+    <figcaption class="caption">The values of the priority condition</figcaption>
+</figure>
+<ol start="6">
+<li>Under <strong>Then</strong>, choose the action: <strong>Assign the team</strong>.</li>
+</ol>
+<figure class="content-center">
+    <img src="../../../../static/img/image211.png" alt="The list of actions for work orders" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1588" height="514" />
+    <figcaption class="caption">The list of actions for work orders</figcaption>
+</figure>
+<ol start="7">
+<li>In the list that appears below the action, choose the team.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<figure class="content-center">
+    <img src="../../../../static/img/image212.png" alt="The completed workflow, ready to be saved" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1568" height="433" />
+    <figcaption class="caption">The completed workflow, ready to be saved</figcaption>
+</figure>
+<p>Atlas shows <em>Workflow created successfully</em> and the new workflow appears in the list.</p>
+<figure class="content-center">
+    <img src="../../../../static/img/image213.png" alt="The new workflow in the list, with the success message" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1645" height="322" />
+    <figcaption class="caption">The new workflow in the list, with the success message</figcaption>
+</figure>
+<p>To add more conditions, click <strong>Add condition</strong> again. To remove a condition, click the red bin icon next to it.</p>
+<h2 id="manage-your-workflows">Manage your workflows</h2>
+<ul>
+<li><strong>Edit</strong> a workflow: click its title in the list, change it, then click <strong>Save</strong>.</li>
+<li><strong>Delete</strong> a workflow: click <strong>Delete</strong> on its line, then confirm.</li>
+</ul>
+<div class="flex mb-6">
+    <div class="shrink-0 w-1.5 rounded-tl-lg rounded-bl-lg bg-callout-warning"></div>
+    <div class="flex w-full py-4 border border-l-0 rounded-tr-lg rounded-br-lg doc-callout bg-callout-base-bg border-callout-base-border" role="alert">
+        <div class="flex items-center ml-4 h-7">
+            <svg xmlns="http://www.w3.org/2000/svg" class="block text-callout-warning" width="22" height="22" viewBox="0 0 24 24" role="presentation">
+                <g fill="currentColor"><g>
+                    <path d="M22.48 15.59L14.01 1.45A2.968 2.968 0 0012.16.09c-.78-.19-1.58-.07-2.27.35-.41.25-.76.6-1.01 1.01v.01L.4 15.6c-.83 1.43-.33 3.27 1.1 4.1.45.26.95.4 1.48.4h16.95c.8-.01 1.55-.33 2.11-.9.56-.57.87-1.33.86-2.13a3.04 3.04 0 00-.42-1.48zm-1.87 2.21c-.19.19-.44.3-.69.3H2.99c-.17 0-.34-.05-.49-.13a.992.992 0 01-.37-1.35L10.6 2.48c.08-.14.2-.25.34-.33a.992.992 0 011.37.33l8.46 14.13c.09.15.13.32.13.49 0 .26-.1.51-.29.7z"></path>
+                    <path d="M11.45 12.1c.55 0 1-.45 1-1v-4c0-.55-.45-1-1-1s-1 .45-1 1v4c0 .56.45 1 1 1zM11.46 14.1c-.56 0-1 .45-1 1s.45 1 1 1 1-.45 1-1-.45-1-1-1z"></path>
+                </g></g>
+            </svg>
+        </div>
+        <div class="pr-5 ml-3 w-full">
+            <h5>Disabled workflows</h5>
+<p>If your company moves from the Business plan to a plan that allows only 1 workflow, Atlas keeps the <strong>first workflow you created</strong> active and <strong>disables the others</strong>. A disabled workflow shows the label <strong>Disabled</strong> in the list and can&#x27;t be opened. It becomes active again if you return to the Business plan.</p>
+        </div>
+    </div>
+</div>
+<h2 id="all-events-conditions-and-actions">All events, conditions and actions</h2>
+<p>The conditions and actions you can choose depend on the event chosen under <strong>If</strong>.</p>
+<h3 id="work-order-events">Work order events</h3>
+<p><strong>If:</strong> <em>A Work Order is created</em>, <em>A Work Order is closed</em> or <em>A Work Order is archived</em>.</p>
+<retype-table copy-text="| And (conditions) | Then (actions) |
+|---|---|
+| The priority is · The asset is · The location is · The user is · The team is · The category is · Is created between · The Due date is between · The Due date is after · The status is · The title contains | Assign the priority · Assign the Asset · Assign the Location · Assign the user · Assign the team · Assign the category · Add checklist · Send reminder email |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>And (conditions)</th>
+<th>Then (actions)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The priority is · The asset is · The location is · The user is · The team is · The category is · Is created between · The Due date is between · The Due date is after · The status is · The title contains</td>
+<td>Assign the priority · Assign the Asset · Assign the Location · Assign the user · Assign the team · Assign the category · Add checklist · Send reminder email</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<h3 id="request-events">Request events</h3>
+<p><strong>If:</strong> <em>A request is created</em>, <em>A request is approved</em> or <em>A request is rejected</em>.</p>
+<retype-table copy-text="| And (conditions) | Then (actions) |
+|---|---|
+| The priority is · The asset is · The location is · The user is · The team is · The category is · Is created between · The Due date is between · The Due date is after · The title contains | Assign the priority · Assign the Asset · Assign the Location · Assign the user · Assign the team · Assign the category · Add checklist · **Approve** · Send reminder email |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>And (conditions)</th>
+<th>Then (actions)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The priority is · The asset is · The location is · The user is · The team is · The category is · Is created between · The Due date is between · The Due date is after · The title contains</td>
+<td>Assign the priority · Assign the Asset · Assign the Location · Assign the user · Assign the team · Assign the category · Add checklist · <strong>Approve</strong> · Send reminder email</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<p>For <em>A request is rejected</em>, the condition <strong>The status is</strong> is also available.</p>
+<h3 id="purchase-request-events">Purchase request events</h3>
+<p><strong>If:</strong> <em>A purchase request is created</em> or <em>A purchase request is updated</em>.</p>
+<retype-table copy-text="| And (conditions) | Then (actions) |
+|---|---|
+| The vendor is · The category is · The status is · The Due date is between · The Due date is after | Assign the vendor · Assign the category · Approve · Reject · Send reminder email |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>And (conditions)</th>
+<th>Then (actions)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The vendor is · The category is · The status is · The Due date is between · The Due date is after</td>
+<td>Assign the vendor · Assign the category · Approve · Reject · Send reminder email</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<h3 id="task-event">Task event</h3>
+<p><strong>If:</strong> <em>A task is updated</em>. A task is a line of a work order checklist.</p>
+<retype-table copy-text="| And (conditions) | Then (actions) |
+|---|---|
+| The name is · The name contains · The value is · The value contains · The value is superior to · The value is inferior to | Create a request · Create a Work Order · Set asset status |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>And (conditions)</th>
+<th>Then (actions)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The name is · The name contains · The value is · The value contains · The value is superior to · The value is inferior to</td>
+<td>Create a request · Create a Work Order · Set asset status</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<h3 id="part-event">Part event</h3>
+<p><strong>If:</strong> <em>A part is updated</em>.</p>
+<retype-table copy-text="| And (conditions) | Then (actions) |
+|---|---|
+| The Part is · The quantity is inferior to | Create a Purchase Request |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>And (conditions)</th>
+<th>Then (actions)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The Part is · The quantity is inferior to</td>
+<td>Create a Purchase Request</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<h2 id="workflow-ideas">Workflow ideas</h2>
+<retype-table copy-text="| Need | If | And | Then |
+|---|---|---|---|
+| Send urgent work to the right person | A Work Order is created | The priority is → High | Assign the user → a senior technician |
+| Route requests by location | A request is created | The location is → Building A | Assign the team → Building A team |
+| Approve trusted requests automatically | A request is created | The category is → Cleaning | Approve |
+| Never run out of a critical part | A part is updated | The Part is → Filter X · The quantity is inferior to → 5 | Create a Purchase Request → 10 |
+| React to an abnormal inspection value | A task is updated | The name is → Temperature · The value is superior to → 80 | Create a Work Order |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Need</th>
+<th>If</th>
+<th>And</th>
+<th>Then</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Send urgent work to the right person</td>
+<td>A Work Order is created</td>
+<td>The priority is → High</td>
+<td>Assign the user → a senior technician</td>
+</tr>
+<tr>
+<td>Route requests by location</td>
+<td>A request is created</td>
+<td>The location is → Building A</td>
+<td>Assign the team → Building A team</td>
+</tr>
+<tr>
+<td>Approve trusted requests automatically</td>
+<td>A request is created</td>
+<td>The category is → Cleaning</td>
+<td>Approve</td>
+</tr>
+<tr>
+<td>Never run out of a critical part</td>
+<td>A part is updated</td>
+<td>The Part is → Filter X · The quantity is inferior to → 5</td>
+<td>Create a Purchase Request → 10</td>
+</tr>
+<tr>
+<td>React to an abnormal inspection value</td>
+<td>A task is updated</td>
+<td>The name is → Temperature · The value is superior to → 80</td>
+<td>Create a Work Order</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+
+                
+                <!-- Required only on API pages -->
+                <doc-toolbar-member-filter-no-results></doc-toolbar-member-filter-no-results>
+            </div>
+            <footer id="retype-content-footer" class="clear-both">
+            
+                <nav id="retype-nextprev" class="print:hidden flex mt-14">
+                    <div class="w-1/2">
+                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../../../../initial-setup-and-configuration/setting/features/vendors/">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="mr-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19 11H7.41l5.29-5.29a.996.996 0 10-1.41-1.41l-7 7a1 1 0 000 1.42l7 7a1.024 1.024 0 001.42-.01.996.996 0 000-1.41L7.41 13H19c.55 0 1-.45 1-1s-.45-1-1-1z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
+                            <span>
+                                <span class="block text-xs font-normal text-base-text-muted">Previous</span>
+                                <span class="block mt-1">Vendors</span>
+                            </span>
+                        </a>
+                    </div>
+            
+                    <div class="w-1/2">
+                        <a class="px-5 py-4 -mx-px h-full flex items-center justify-end break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-r-lg transition-colors duration-150 relative hover:z-5" href="../../../../initial-setup-and-configuration/setting/checklist-setting/">
+                            <span>
+                                <span class="block text-xs font-normal text-right text-base-text-muted">Next</span>
+                                <span class="block mt-1">Checklist Setting</span>
+                            </span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="ml-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19.92 12.38a1 1 0 00-.22-1.09l-7-7a.996.996 0 10-1.41 1.41l5.3 5.3H5c-.55 0-1 .45-1 1s.45 1 1 1h11.59l-5.29 5.29a.996.996 0 000 1.41c.19.2.44.3.7.3s.51-.1.71-.29l7-7c.09-.09.16-.21.21-.33z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
+                        </a>
+                    </div>
+                </nav>
+            </footer>
+        </main>
+
+        <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
+            <footer class="flex flex-wrap items-center justify-between print:justify-center">
+                <div id="retype-footer-links" class="print:hidden">
+                    <ul class="flex flex-wrap items-center text-sm">
+                    </ul>
+                </div>
+                <div id="retype-copyright" class="print:justify-center py-2 text-footer-text font-footer-link text-sm leading-relaxed"><p>Version 2026-12 - Atlas CMMS User Guide</p></div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Rendered if sidebar right is enabled -->
+    <!-- Sidebar right skeleton-->
+    <div v-cloak class="fixed top-0 bottom-0 right-0 translate-x-full bg-sidebar-right-bg border-sidebar-right-border lg:sticky lg:border-l lg:shrink-0 lg:pt-6 lg:translate-x-0 sm:w-1/2 lg:w-64 lg:z-0 md:w-104 sidebar-right skeleton">
+        <div class="pl-5">
+            <div class="w-32 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+            <div class="w-48 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+            <div class="w-40 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+        </div>
+    </div>
+
+    <!-- User should be able to hide sidebar right -->
+    <doc-sidebar-right v-cloak></doc-sidebar-right>
+</div>
+
+        </div>
+    </div>
+
+    <doc-search-mobile></doc-search-mobile>
+    <doc-back-to-top></doc-back-to-top>
+</div>
+
+
+    <div id="retype-overlay-target"></div>
+
+        <script data-cfasync="false">window.__DOCS__ = { "title": "Workflows", level: 4, icon: "file", hasPrism: false, hasInstagram: false, hasMermaid: false, hasMath: false, tocDepth: 23, "md": "/initial-setup-and-configuration/setting/features/workflows.md" }</script>
+</body>
+</html>
