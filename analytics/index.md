@@ -1,6 +1,6 @@
 ---
 label: Statistics
-order: 993
+order: 994
 icon: graph
 ---
 
