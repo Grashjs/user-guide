@@ -4,8 +4,8 @@
 
 - [User Guide](https://grashjs.github.io/user-guide/readme.md): User Guide
 - [Training Matrix](https://grashjs.github.io/user-guide/atlas-cmms-training-matrix.md): You don't need to read the whole guide. The Training Matrix tells each user which chapters matter for their role, in the order to read them.
-- [Purchase Requests](https://grashjs.github.io/user-guide/purchase-requests.md): Path: left sidebar › Purchase Requests
 - [Statistics](https://grashjs.github.io/user-guide/analytics/index.md): Path: left sidebar › Statistics
+- [Purchase Requests](https://grashjs.github.io/user-guide/purchase-requests.md): Path: left sidebar › Purchase Requests
 - [Doing your own analytics with exported data](https://grashjs.github.io/user-guide/doing-own-analytics-using-exported-data.md): The Statistics dashboards answer the most common questions. For other questions, or to build your own reports, export the data of Atlas to a spreadsheet (Excel, Google Sheets, LibreOffice) or a business intelligence tool (Power BI, Looker Studio…).
 - [Conclusion and main takeaways](https://grashjs.github.io/user-guide/conclusion-and-main-take-away.md): Thank you for choosing Atlas CMMS, and congratulations on completing this user guide.
 
@@ -18,16 +18,6 @@
 - [Joining your company on Atlas CMMS](https://grashjs.github.io/user-guide/getting-started/subscription-process/company-already-using-atlas-cmms.md): This page is for users whose company already uses Atlas CMMS. You don't create a company: an administrator adds you to the existing one, with a role (for example Technician or Requester) that defines what you can see and do.
 - [First time using Atlas CMMS](https://grashjs.github.io/user-guide/getting-started/subscription-process/first-time-atlas-implementation.md): This page is for the first person in your company to sign up for Atlas CMMS. By creating the account, you also create your company's workspace, and you become its administrator: the user with full access to settings, users and data.
 - [Navigating Atlas CMMS](https://grashjs.github.io/user-guide/getting-started/general-navigation-tips.md): This page explains how the Atlas CMMS screen is organized and gives a few tips to move around efficiently.
-
-## Getting started
-
-- [User roles](https://grashjs.github.io/user-guide/getting-started-(copie)/user-roles-and-benefits.md): In Atlas CMMS, every user has a role. The role defines what the user can see, create, edit and delete in each module (work orders, assets, parts, settings…).
-
-### Subscription process
-
-- [Joining your company on Atlas CMMS](https://grashjs.github.io/user-guide/getting-started-(copie)/subscription-process/company-already-using-atlas-cmms.md): This page is for users whose company already uses Atlas CMMS. You don't create a company: an administrator adds you to the existing one, with a role (for example Technician or Requester) that defines what you can see and do.
-- [First time using Atlas CMMS](https://grashjs.github.io/user-guide/getting-started-(copie)/subscription-process/first-time-atlas-implementation.md): This page is for the first person in your company to sign up for Atlas CMMS. By creating the account, you also create your company's workspace, and you become its administrator: the user with full access to settings, users and data.
-- [Navigating Atlas CMMS](https://grashjs.github.io/user-guide/getting-started-(copie)/general-navigation-tips.md): This page explains how the Atlas CMMS screen is organized and gives a few tips to move around efficiently.
 
 ## Initial setup and configuration
 
@@ -79,22 +69,6 @@
 - [Location views](https://grashjs.github.io/user-guide/locations-management/viewing-locations/views.md): Path: left sidebar › Locations
 - [Managing locations](https://grashjs.github.io/user-guide/locations-management/viewing-locations/managing-locations.md): Path: left sidebar › Locations
 
-## Parts/Inventory management
-
-- [Accessing Parts/Inventory](https://grashjs.github.io/user-guide/parts-inventory-management/accessing-parts-inventory.md): Path: left sidebar › Parts/Inventory › Parts or Sets of Parts
-
-### Parts
-
-- [Viewing the parts inventory](https://grashjs.github.io/user-guide/parts-inventory-management/parts/viewing-parts-inventory.md): Path: left sidebar › Parts/Inventory › Parts
-- [Adding new parts](https://grashjs.github.io/user-guide/parts-inventory-management/parts/adding-new-parts.md): Path: left sidebar › Parts/Inventory › Parts › + Parts
-- [Modifying part details](https://grashjs.github.io/user-guide/parts-inventory-management/parts/modifying-part-details.md): Path: left sidebar › Parts/Inventory › Parts › click a part
-- [Sets of parts](https://grashjs.github.io/user-guide/parts-inventory-management/sets-of-parts.md): Path: left sidebar › Parts/Inventory › Sets of Parts (or the Sets Of Parts tab of the Parts & Inventory page)
-
-### Updating inventory quantities
-
-- [Updating quantities manually](https://grashjs.github.io/user-guide/parts-inventory-management/updating-inventory-quantities/manual-update.md): Path: left sidebar › Parts/Inventory › Parts › click a part › Restock (cart icon)
-- [Automatic stock updates](https://grashjs.github.io/user-guide/parts-inventory-management/updating-inventory-quantities/automatic-update.md): Atlas updates the stock of a part as soon as it is added to a work order, not when the work order is completed.
-
 ## Assets management
 
 ### Introduction to assets
@@ -111,6 +85,44 @@
 - [Modifying an asset](https://grashjs.github.io/user-guide/assets-management/modifying-existing-assets-details.md): Path: left sidebar › Assets › click an asset › Edit
 - [Asset details](https://grashjs.github.io/user-guide/assets-management/asset-details.md): Path: left sidebar › Assets › click an asset
 - [Asset status and downtimes](https://grashjs.github.io/user-guide/assets-management/asset-status-and-downtimes.md): Path: left sidebar › Assets › click an asset › status menu (Details tab) or Downtimes tab
+
+## Parts/Inventory management
+
+- [Accessing Parts/Inventory](https://grashjs.github.io/user-guide/parts-inventory-management/accessing-parts-inventory.md): Path: left sidebar › Parts/Inventory › Parts or Sets of Parts
+
+### Parts
+
+- [Viewing the parts inventory](https://grashjs.github.io/user-guide/parts-inventory-management/parts/viewing-parts-inventory.md): Path: left sidebar › Parts/Inventory › Parts
+- [Adding new parts](https://grashjs.github.io/user-guide/parts-inventory-management/parts/adding-new-parts.md): Path: left sidebar › Parts/Inventory › Parts › + Parts
+- [Modifying part details](https://grashjs.github.io/user-guide/parts-inventory-management/parts/modifying-part-details.md): Path: left sidebar › Parts/Inventory › Parts › click a part
+- [Sets of parts](https://grashjs.github.io/user-guide/parts-inventory-management/sets-of-parts.md): Path: left sidebar › Parts/Inventory › Sets of Parts (or the Sets Of Parts tab of the Parts & Inventory page)
+
+### Updating inventory quantities
+
+- [Updating quantities manually](https://grashjs.github.io/user-guide/parts-inventory-management/updating-inventory-quantities/manual-update.md): Path: left sidebar › Parts/Inventory › Parts › click a part › Restock (cart icon)
+- [Automatic stock updates](https://grashjs.github.io/user-guide/parts-inventory-management/updating-inventory-quantities/automatic-update.md): Atlas updates the stock of a part as soon as it is added to a work order, not when the work order is completed.
+
+## Statistics
+
+### Work Orders
+
+- [Status Report](https://grashjs.github.io/user-guide/analytics/work-orders/status-report.md): Path: left sidebar › Statistics › Work Orders › Status Report
+- [Work Order analysis](https://grashjs.github.io/user-guide/analytics/work-orders/work-order-analysis-dashboard.md): Path: left sidebar › Statistics › Work Orders › Work Order analysis
+- [Work Order Aging](https://grashjs.github.io/user-guide/analytics/work-orders/work-order-aging-dashboard.md): Path: left sidebar › Statistics › Work Orders › Work Order Aging
+- [Time and Cost](https://grashjs.github.io/user-guide/analytics/work-orders/time-and-cost-dashboard.md): Path: left sidebar › Statistics › Work Orders › Time and Cost
+
+### Assets
+
+- [Reliability Dashboard](https://grashjs.github.io/user-guide/analytics/assets/reliability-dashboard.md): Path: left sidebar › Statistics › Assets › Reliability Dashboard
+- [Total Maintenance Cost](https://grashjs.github.io/user-guide/analytics/assets/asset-cost-analysis.md): Path: left sidebar › Statistics › Assets › Total Maintenance Cost
+
+### Parts
+
+- [Parts Consumption](https://grashjs.github.io/user-guide/analytics/parts/parts-consumption.md): Path: left sidebar › Statistics › Parts › Parts Consumption
+
+### Requests
+
+- [Request Analysis](https://grashjs.github.io/user-guide/analytics/request-analysis-dashboard/request-analysis.md): Path: left sidebar › Statistics › Requests › Request Analysis
 
 ## Workflows management
 
@@ -160,28 +172,6 @@
 - [Request permissions and notifications](https://grashjs.github.io/user-guide/workflows-management/work-requests/work-requests-permissions-and-notifications.md): What a user can do with requests depends on their role. See Roles.
 - [Editing or deleting a request](https://grashjs.github.io/user-guide/workflows-management/work-requests/editing-a-work-requests.md): Path: left sidebar › Requests › click a pending request › pencil icon
 - [Following a request after the decision](https://grashjs.github.io/user-guide/workflows-management/work-requests/viewing-specific-request-status-and-feedback.md): When a request is approved:
-
-## Statistics
-
-### Work Orders
-
-- [Status Report](https://grashjs.github.io/user-guide/analytics/work-orders/status-report.md): Path: left sidebar › Statistics › Work Orders › Status Report
-- [Work Order analysis](https://grashjs.github.io/user-guide/analytics/work-orders/work-order-analysis-dashboard.md): Path: left sidebar › Statistics › Work Orders › Work Order analysis
-- [Work Order Aging](https://grashjs.github.io/user-guide/analytics/work-orders/work-order-aging-dashboard.md): Path: left sidebar › Statistics › Work Orders › Work Order Aging
-- [Time and Cost](https://grashjs.github.io/user-guide/analytics/work-orders/time-and-cost-dashboard.md): Path: left sidebar › Statistics › Work Orders › Time and Cost
-
-### Assets
-
-- [Reliability Dashboard](https://grashjs.github.io/user-guide/analytics/assets/reliability-dashboard.md): Path: left sidebar › Statistics › Assets › Reliability Dashboard
-- [Total Maintenance Cost](https://grashjs.github.io/user-guide/analytics/assets/asset-cost-analysis.md): Path: left sidebar › Statistics › Assets › Total Maintenance Cost
-
-### Parts
-
-- [Parts Consumption](https://grashjs.github.io/user-guide/analytics/parts/parts-consumption.md): Path: left sidebar › Statistics › Parts › Parts Consumption
-
-### Requests
-
-- [Request Analysis](https://grashjs.github.io/user-guide/analytics/request-analysis-dashboard/request-analysis.md): Path: left sidebar › Statistics › Requests › Request Analysis
 
 ## Tips & annexes
 
