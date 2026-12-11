@@ -1,7 +1,7 @@
 ---
 label: Purchase Requests
 icon: checklist
-order: 996
+order: 992
 ---
 
 # Purchase Requests

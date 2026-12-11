@@ -1,7 +1,7 @@
 ---
 label: Conclusion And Main Take Away
 icon: trophy
-order: 990
+order: 989
 ---
 
 # Conclusion and main takeaways
