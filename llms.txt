@@ -181,3 +181,8 @@
 - [Annex 1: Choosing the frequency of a preventive maintenance](https://docs.atlas-cmms.com/tips-annexes/annex-1-frequency-for-a-pm-task.md): The frequency of a preventive maintenance (every N days, weeks, months or years) is a balance: too often wastes time and parts; not often enough lets breakdowns happen.
 - [Annex 2: Resetting or changing your password](https://docs.atlas-cmms.com/tips-annexes/annex-2-password-reset.md): On the sign-in page, click Lost password ? under the password field.
 - [Annex 3: What to do when you meet an error](https://docs.atlas-cmms.com/tips-annexes/annex-3-error-handling.md): If Atlas shows an error message or does not behave as expected:
+
+## Mobile App
+
+- [The Atlas CMMS mobile app](https://docs.atlas-cmms.com/mobile-app/home-screen.md): The mobile app gives you Atlas on your phone, for the work done on site: open a work order, fill in its tasks, take photos, scan an asset. You sign in with the same email address and password as on the web version, and you find the same data.
+- [Working offline with the mobile app](https://docs.atlas-cmms.com/mobile-app/offline-mode.md): Path: mobile app › Home › gear icon (Settings) › Use offline mode
